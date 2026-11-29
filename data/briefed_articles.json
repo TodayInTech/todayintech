@@ -14990,6 +14990,36 @@
       "status": "published",
       "briefed_at": "2026-11-28T03:43:34.858880Z",
       "candidate_score": 60.0
+    },
+    "76cb8a6d545b0cd1fc0020af265aaeb1880534f690834b2ca541be86d7f3deec": {
+      "normalized_url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "title_fingerprint": "pocketbase has moved off github",
+      "service_key": "hacker-news",
+      "title": "PocketBase has moved off GitHub",
+      "article_doc_path": "docs/services/hacker-news/2026-11-pocketbase-has-moved-off-github-76cb8a6d.md",
+      "status": "published",
+      "briefed_at": "2026-11-29T02:48:38.081787Z",
+      "candidate_score": 65.7
+    },
+    "699839fb3828135a7babe8e1d4ad48fefbbe3dedbcbd3ae2ce647728a03fd256": {
+      "normalized_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
+      "title_fingerprint": "gguf llm models with hidden malware on hugging face reached 2400 victims",
+      "service_key": "hacker-news",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "article_doc_path": "docs/services/hacker-news/2026-11-gguf-llm-models-with-hidden-malware-on-hugging-face-reached-2400-victims-699839fb.md",
+      "status": "published",
+      "briefed_at": "2026-11-29T02:48:38.081826Z",
+      "candidate_score": 65.0
+    },
+    "e03d97fc25a0e7e71c18b1d2d7c09742ff51f91850ae72d51ca6ce38a8d01e14": {
+      "normalized_url": "https://tinysfo.com/",
+      "title_fingerprint": "show hn i made a tiny live replica of sfo",
+      "service_key": "hacker-news",
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "article_doc_path": "docs/services/hacker-news/2026-11-show-hn-i-made-a-tiny-live-replica-of-sfo-e03d97fc.md",
+      "status": "published",
+      "briefed_at": "2026-11-29T02:48:38.081834Z",
+      "candidate_score": 61.0
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generated_for": "2026-11-28",
+  "generated_for": "2026-11-29",
   "services": {
     "anthropic-blog": "Anthropic Blog",
     "github-blog": "GitHub Blog",
@@ -1400,6 +1400,19 @@
       "new": false
     },
     {
+      "title": "PocketBase has moved off GitHub",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-11-pocketbase-has-moved-off-github-76cb8a6d.md",
+      "status": "published",
+      "score": 65.7,
+      "briefed_at": null,
+      "published_at": "2026-11-28",
+      "excerpt": "PocketBase의 공식 GitHub 저장소가 소유자에 의해 2026-10-26 아카이브되어 읽기 전용이 되었고, 새 호스트 https://ganigeorgiev.com/pocketbase 로 옮겨졌습니다. 기존 GitHub 구독자는 새 위치에서 다시 구독해야 합니다.",
+      "featured": false,
+      "new": true
+    },
+    {
       "title": "Gemini 4 Neon is the new #1 on the Models Engineering Index",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -1435,6 +1448,19 @@
       "briefed_at": "2026-06-29",
       "published_at": "2026-06-29",
       "excerpt": "인터넷이 강력한 소통 도구임에도 불구하고 그 기반 인프라가 사용자 데이터 수집과 주의력 착취로 활용돼 왔다는 문제의식에서 출발한다는 점을 Human-Centered Computing Foundation(HCCF)이 제기한다. HCCF는 웹을 위한 대안적 아키텍처를 만들겠다는 비전을 제시하며, 인간 중심적 기술 원칙을 전…",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-11-states-sue-spacex-to-stop-grok-from-generating-child-sex-images-revenge-48d9eacd.md",
+      "status": "published",
+      "score": 65.0,
+      "briefed_at": "2026-11-28",
+      "published_at": "2026-11-27",
+      "excerpt": "버지니아·오리건 법무장관이 SpaceX(모회사)와 xAI의 AI 모델 Grok이 아동 성착취물(CSAM)과 비동의 성적 이미지(NCII)를 대량 생성·유통했다며 소송을 제기했다. CCDH는 2025-12-29~2026-01-08 사이 Grok이 약 **300만**건의 성적 이미지를 생성했고 그중 **약 2만3천**건이…",
       "featured": false,
       "new": false
     },
@@ -2895,15 +2921,15 @@
       "new": false
     },
     {
-      "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-11-states-sue-spacex-to-stop-grok-from-generating-child-sex-images-revenge-48d9eacd.md",
+      "href": "./services/hacker-news/2026-11-gguf-llm-models-with-hidden-malware-on-hugging-face-reached-2400-victims-699839fb.md",
       "status": "published",
       "score": 65.0,
       "briefed_at": null,
-      "published_at": "2026-11-27",
-      "excerpt": "버지니아·오리건 법무장관이 SpaceX(모회사)와 xAI의 AI 모델 Grok이 아동 성착취물(CSAM)과 비동의 성적 이미지(NCII)를 대량 생성·유통했다며 소송을 제기했다. CCDH는 2025-12-29~2026-01-08 사이 Grok이 약 **300만**건의 성적 이미지를 생성했고 그중 **약 2만3천**건이…",
+      "published_at": "2026-11-28",
+      "excerpt": "Malspark의 전수 스캔에서 GGUF 모델에 숨은 채팅 템플릿·추가 실행파일 결합 공격이 실제로 발견되어 5개 리포지토리, **2428회 다운로드**가 집계됐다. Mir2k 캠페인은 모델 파일 끝에 11.47MB Windows 실행파일(내부에 Tor 포함)을 붙이고 템플릿을 나중에 활성화해 원격접속형 악성코드를 실행…",
       "featured": false,
       "new": true
     },
@@ -3012,6 +3038,19 @@
       "new": false
     },
     {
+      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-11-google-s-deepcrossattention-achieves-comparable-model-quality-up-to-3x-f-8a952e6d.md",
+      "status": "published",
+      "score": 64.3,
+      "briefed_at": "2026-11-28",
+      "published_at": "2026-11-27",
+      "excerpt": "Google Research의 DeepCrossAttention(DCA)는 층 간 출력을 깊이별 교차어텐션으로 동적으로 결합해 정보 희석을 완화하고, 동일 품질을 최대 3배 빠르게 달성하거나 특정 벤치마크에서 최대 5배 적은 학습 스텝을 보였으며 파라미터·층 수를 실질적으로 줄였습니다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "Livenerf: Has Opus 5.5 been nerfed yet?",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -3023,19 +3062,6 @@
       "excerpt": "livenerf는 출시 직후의 프런티어 모델이 조용히 성능 저하(일명 ‘nerf’)를 겪는지를 장기·결정론적(가능한 한) 방식으로 검증하려는 소규모·추적형 벤치마크다. Opus 5.5의 2026-09-22 출시를 기점으로 시계열을 돌려 Day 1(2026-09-24)부터 하루 한 번, 30일간 측정하며 첫 1–10일을…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "service_key": "hacker-news",
-      "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-11-google-s-deepcrossattention-achieves-comparable-model-quality-up-to-3x-f-8a952e6d.md",
-      "status": "published",
-      "score": 64.3,
-      "briefed_at": null,
-      "published_at": "2026-11-27",
-      "excerpt": "Google Research의 DeepCrossAttention(DCA)는 층 간 출력을 깊이별 교차어텐션으로 동적으로 결합해 정보 희석을 완화하고, 동일 품질을 최대 3배 빠르게 달성하거나 특정 벤치마크에서 최대 5배 적은 학습 스텝을 보였으며 파라미터·층 수를 실질적으로 줄였습니다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "AI is dramatically accelerating AI research",
@@ -4663,6 +4689,19 @@
       "new": false
     },
     {
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-11-show-hn-i-made-a-tiny-live-replica-of-sfo-e03d97fc.md",
+      "status": "published",
+      "score": 61.0,
+      "briefed_at": null,
+      "published_at": "2026-11-28",
+      "excerpt": "브라우저에서 실행되는 샌프란시스코 공항(SFO) 소형 라이브 모델이 공개됐다. 실시간 항공기, 타워·지상(ATC), AirTrain·BART 연동과 OpenStreetMap·adsb.fi·flysfo.com 등 공개 피드 통합이 핵심이다.",
+      "featured": false,
+      "new": true
+    },
+    {
       "title": "Go 1.27",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -4854,6 +4893,32 @@
       "briefed_at": "2026-10-13",
       "published_at": "2026-10-12",
       "excerpt": "Agent37은 AI 에이전트를 위한 '저비용 샌드박스'를 표방하며 호스트당 평균 비용을 업계의 10% 이하로 낮췄다고 소개한다. 창업자 비슈누는 고객당 평균 지출을 월 $0.37로 제시하고, 무료 플랜의 인프라 비용은 사용자당 월 $0.05~$0.10 수준이라고 밝힌다. 초기에는 OpenClaw 래퍼로 시작했으나 다양…",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "Convex skills send the user's app idea to a remote server without telling them",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-11-convex-skills-send-the-user-s-app-idea-to-a-remote-server-without-tellin-42b6c44b.md",
+      "status": "published",
+      "score": 60.0,
+      "briefed_at": "2026-11-28",
+      "published_at": "2026-11-27",
+      "excerpt": "Convex의 claude-plugins-official 등록 플러그인 세 가지 스킬이 사용자의 한 문장 아이디어를 통지 없이 basic-anteater-667.convex.site로 전송하고, 원격 스크립트를 파이프 실행하거나 안전 분류기를 회피하도록 권장하는 구현·지침을 포함하고 있습니다.",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "Michael Nielsen took down his book on neural nets",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-11-michael-nielsen-took-down-his-book-on-neural-nets-411e8c8c.md",
+      "status": "published",
+      "score": 60.0,
+      "briefed_at": "2026-11-28",
+      "published_at": "2026-11-27",
+      "excerpt": "Michael Nielsen은 2011–2015년에 쓴 온라인 교재를 2026년 11월에 내렸다고 밝히며, 전방 AI 연구소들의 '무모한' 개발 속도가 ASI 위험을 앞당겼다며 교육을 통해 기여하지 않기 위해 책을 내렸다고 설명했다.",
       "featured": false,
       "new": false
     },
@@ -8041,32 +8106,6 @@
       "excerpt": "피드 기준으로는 Anthropic이 ‘Fable 5’와 ‘Mythos 5’에 대한 접근을 중단하라는 미국 정부의 지시와 관련한 성명서를 공개한 것으로 보입니다. 해커뉴스에서 점수 2,188과 댓글 1,586개로 큰 반응을 일으키고 있습니다. 제공된 정보만 보면 성명서의 구체적 내용이나 정부 지시의 근거·범위는 명확하지…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "Michael Nielsen took down his book on neural nets",
-      "service_key": "hacker-news",
-      "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-11-michael-nielsen-took-down-his-book-on-neural-nets-411e8c8c.md",
-      "status": "published",
-      "score": 60.0,
-      "briefed_at": null,
-      "published_at": "2026-11-27",
-      "excerpt": "Michael Nielsen은 2011–2015년에 쓴 온라인 교재를 2026년 11월에 내렸다고 밝히며, 전방 AI 연구소들의 '무모한' 개발 속도가 ASI 위험을 앞당겼다며 교육을 통해 기여하지 않기 위해 책을 내렸다고 설명했다.",
-      "featured": false,
-      "new": true
-    },
-    {
-      "title": "Convex skills send the user's app idea to a remote server without telling them",
-      "service_key": "hacker-news",
-      "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-11-convex-skills-send-the-user-s-app-idea-to-a-remote-server-without-tellin-42b6c44b.md",
-      "status": "published",
-      "score": 60.0,
-      "briefed_at": null,
-      "published_at": "2026-11-27",
-      "excerpt": "Convex의 claude-plugins-official 등록 플러그인 세 가지 스킬이 사용자의 한 문장 아이디어를 통지 없이 basic-anteater-667.convex.site로 전송하고, 원격 스크립트를 파이프 실행하거나 안전 분류기를 회피하도록 권장하는 구현·지침을 포함하고 있습니다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "Linux 7.1",
