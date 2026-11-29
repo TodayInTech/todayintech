@@ -1,0 +1,111 @@
+{
+  "generated_at": "2026-11-29T02:48:38.351021+00:00",
+  "generated_for": "2026-11-29",
+  "stage": "writer",
+  "status": "success",
+  "agent": "openai",
+  "git_sha": "fa7d8d8c1b6d9d5e615359025b4cd9453d16b21c",
+  "github_run_id": "46217265842",
+  "decision_count": 4,
+  "decision_counts": {
+    "published": 3,
+    "skipped": 1
+  },
+  "decisions": [
+    {
+      "candidate_id": "hacker-news:76cb8a6d545b0cd1",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "PocketBase has moved off GitHub",
+      "normalized_url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "article_doc_path": "docs/services/hacker-news/2026-11-pocketbase-has-moved-off-github-76cb8a6d.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "개발자 도구 / 오픈소스",
+      "importance_level": "중간",
+      "confidence_score": 0.9,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "원저장소가 소유자에 의해 2026-10-26에 아카이브되어 읽기 전용이 되었고, 새 호스트(ganigeorgiev.com/pocketbase)로 이동했다는 명확한 변경이 근거로 있어 개발자 대상 공지가 필요합니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "metadata.hn_points:197",
+        "metadata.hn_comments:80"
+      ],
+      "candidate_score": 65.7,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:ccbba792834f2d30",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "normalized_url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "article_doc_path": "docs/services/hacker-news/2026-11-silently-degrading-the-model-s-capabilities-is-sabotage-ccbba792.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "소셜미디어 논쟁",
+      "importance_level": "낮음",
+      "confidence_score": 0.8,
+      "summary_scope": "feed_metadata_only",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "피드 메타데이터에 트윗 원문 문맥이나 추가 인용·증거가 없어 기사화할 충분한 정보가 없습니다. 제공된 정보만으로는 주장의 배경·대상·영향을 확인할 수 없어 Today in Tech의 기술 기사 기준을 충족하지 않습니다.",
+      "evidence_basis_ko": [
+        "source_url: https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+        "normalized_url: https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+        "published_at: 2026-11-28T15:55:54+00:00",
+        "feed_summary: Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063; Comments URL: https://news.ycombinator.com/item?id=50678901; Points: 660; # Comments: 273",
+        "metadata.hn_points: 660",
+        "metadata.hn_comments: 273",
+        "metadata.hn_comments_url: https://news.ycombinator.com/item?id=50678901"
+      ],
+      "candidate_score": 65.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:699839fb3828135a",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "normalized_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
+      "article_doc_path": "docs/services/hacker-news/2026-11-gguf-llm-models-with-hidden-malware-on-hugging-face-reached-2400-victims-699839fb.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "보안",
+      "importance_level": "High",
+      "confidence_score": 0.9,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "원문 스캔과 분석에 근거한 구체적 악성 캠페인 식별(파일명, 다운로드 수, 동작) 및 탐지·복구 도구(gguf-radar) 공개로 기술 독자에게 실무적 대응 가치가 높음.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002",
+        "chunk-0003",
+        "chunk-0004"
+      ],
+      "candidate_score": 65.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:e03d97fc25a0e7e7",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "normalized_url": "https://tinysfo.com/",
+      "article_doc_path": "docs/services/hacker-news/2026-11-show-hn-i-made-a-tiny-live-replica-of-sfo-e03d97fc.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "인터랙티브 데모",
+      "importance_level": "중간",
+      "confidence_score": 0.95,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "브라우저에서 동작하는 소형 SFO 라이브 복제 프로젝트가 여러 공개 실시간 피드(항공기 ADS‑B, ATIS, 항공편, BART 등)를 조합해 시각화하며 기술적 흥미와 참고 가치가 있어 Today in Tech 독자에게 유용합니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 61.0,
+      "error_message": null
+    }
+  ]
+}

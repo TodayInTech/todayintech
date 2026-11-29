@@ -1,0 +1,226 @@
+{
+  "generated_at": "2026-11-29T02:46:44.156742+00:00",
+  "generated_for": "2026-11-29",
+  "stage": "preprocessing",
+  "status": "success",
+  "git_sha": "fa7d8d8c1b6d9d5e615359025b4cd9453d16b21c",
+  "github_run_id": "46217265842",
+  "service_count": 5,
+  "duration_ms": 7,
+  "raw_count": 120,
+  "candidate_count": 10,
+  "excluded_count": 110,
+  "step_metrics": [
+    {
+      "step_name": "validation",
+      "input_count": 0,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 0,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "url_normalization",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 2,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "candidate_identity",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 1,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "run_deduplication",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 0,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "briefed_article_filter",
+      "input_count": 120,
+      "output_count": 22,
+      "excluded_count": 98,
+      "duration_ms": 3,
+      "reason_counts": {
+        "already_briefed": 98
+      }
+    },
+    {
+      "step_name": "candidate_scoring",
+      "input_count": 22,
+      "output_count": 22,
+      "excluded_count": 0,
+      "duration_ms": 0,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "candidate_quality_gate",
+      "input_count": 22,
+      "output_count": 20,
+      "excluded_count": 2,
+      "duration_ms": 0,
+      "reason_counts": {
+        "low_quality": 2
+      }
+    },
+    {
+      "step_name": "candidate_limiting",
+      "input_count": 20,
+      "output_count": 10,
+      "excluded_count": 10,
+      "duration_ms": 0,
+      "reason_counts": {
+        "service_candidate_limit": 10
+      }
+    }
+  ],
+  "services": [
+    {
+      "service_key": "anthropic-blog",
+      "service_name": "Anthropic Blog",
+      "raw_count": 20,
+      "candidate_count": 0,
+      "excluded_count": 20,
+      "top_candidates": [],
+      "excluded_reasons": {
+        "already_briefed": 20
+      }
+    },
+    {
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "raw_count": 10,
+      "candidate_count": 0,
+      "excluded_count": 10,
+      "top_candidates": [],
+      "excluded_reasons": {
+        "already_briefed": 10
+      }
+    },
+    {
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "raw_count": 20,
+      "candidate_count": 0,
+      "excluded_count": 20,
+      "top_candidates": [],
+      "excluded_reasons": {
+        "already_briefed": 20
+      }
+    },
+    {
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "raw_count": 20,
+      "candidate_count": 10,
+      "excluded_count": 10,
+      "top_candidates": [
+        {
+          "candidate_id": "hacker-news:76cb8a6d545b0cd1",
+          "title": "PocketBase has moved off GitHub",
+          "normalized_url": "https://github.com/pocketbase/pocketbase/issues/7872",
+          "url_hash": "76cb8a6d545b0cd1fc0020af265aaeb1880534f690834b2ca541be86d7f3deec",
+          "suggested_doc_key": "2026-11-pocketbase-has-moved-off-github-76cb8a6d",
+          "suggested_article_path": "docs/services/hacker-news/2026-11-pocketbase-has-moved-off-github-76cb8a6d.md",
+          "candidate_score": 65.7,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 197점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 80개를 토론 신호로 반영했습니다.",
+            "RSS 순위 4위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:ccbba792834f2d30",
+          "title": "Silently degrading the model's capabilities is sabotage",
+          "normalized_url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+          "url_hash": "ccbba792834f2d30dc25db2fb9d29a23afb700effed3893d45b6ca7db4399cd2",
+          "suggested_doc_key": "2026-11-silently-degrading-the-model-s-capabilities-is-sabotage-ccbba792",
+          "suggested_article_path": "docs/services/hacker-news/2026-11-silently-degrading-the-model-s-capabilities-is-sabotage-ccbba792.md",
+          "candidate_score": 65.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "Hacker News 점수 660점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 273개를 토론 신호로 반영했습니다.",
+            "RSS 순위 15위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:699839fb3828135a",
+          "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+          "normalized_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
+          "url_hash": "699839fb3828135a7babe8e1d4ad48fefbbe3dedbcbd3ae2ce647728a03fd256",
+          "suggested_doc_key": "2026-11-gguf-llm-models-with-hidden-malware-on-hugging-face-reached-2400-victims-699839fb",
+          "suggested_article_path": "docs/services/hacker-news/2026-11-gguf-llm-models-with-hidden-malware-on-hugging-face-reached-2400-victims-699839fb.md",
+          "candidate_score": 65.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "Hacker News 점수 264점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 88개를 토론 신호로 반영했습니다.",
+            "RSS 순위 19위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:e03d97fc25a0e7e7",
+          "title": "Show HN: I made a tiny live replica of SFO",
+          "normalized_url": "https://tinysfo.com/",
+          "url_hash": "e03d97fc25a0e7e71c18b1d2d7c09742ff51f91850ae72d51ca6ce38a8d01e14",
+          "suggested_doc_key": "2026-11-show-hn-i-made-a-tiny-live-replica-of-sfo-e03d97fc",
+          "suggested_article_path": "docs/services/hacker-news/2026-11-show-hn-i-made-a-tiny-live-replica-of-sfo-e03d97fc.md",
+          "candidate_score": 61.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 314점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 105개를 토론 신호로 반영했습니다.",
+            "RSS 순위 9위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:e85bddad496113ad",
+          "title": "Gmail \"Send as\" ends January 2027",
+          "normalized_url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+          "url_hash": "e85bddad496113adefd6790acd261eb322b4c68bffec1c5cb6cab9cf04abdd46",
+          "suggested_doc_key": "2026-11-gmail-send-as-ends-january-2027-e85bddad",
+          "suggested_article_path": "docs/services/hacker-news/2026-11-gmail-send-as-ends-january-2027-e85bddad.md",
+          "candidate_score": 60.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 285점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 185개를 토론 신호로 반영했습니다.",
+            "RSS 순위 10위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "service_candidate_limit": 10
+      }
+    },
+    {
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "raw_count": 50,
+      "candidate_count": 0,
+      "excluded_count": 50,
+      "top_candidates": [],
+      "excluded_reasons": {
+        "already_briefed": 48,
+        "low_quality": 2
+      }
+    }
+  ]
+}
