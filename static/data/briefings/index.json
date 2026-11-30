@@ -1,5 +1,5 @@
 {
-  "generated_for": "2026-11-29",
+  "generated_for": "2026-11-30",
   "services": {
     "anthropic-blog": "Anthropic Blog",
     "github-blog": "GitHub Blog",
@@ -1387,6 +1387,19 @@
       "new": false
     },
     {
+      "title": "PocketBase has moved off GitHub",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-11-pocketbase-has-moved-off-github-76cb8a6d.md",
+      "status": "published",
+      "score": 65.7,
+      "briefed_at": "2026-11-29",
+      "published_at": "2026-11-28",
+      "excerpt": "PocketBase의 공식 GitHub 저장소가 소유자에 의해 2026-10-26 아카이브되어 읽기 전용이 되었고, 새 호스트 https://ganigeorgiev.com/pocketbase 로 옮겨졌습니다. 기존 GitHub 구독자는 새 위치에서 다시 구독해야 합니다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "Launch HN: Rivet (YC W23) – Scale and Orchestrate Agents on S3",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -1398,19 +1411,6 @@
       "excerpt": "Rivet은 S3에 데이터를 두고 메모리·실행을 경량 액터로 처리하는 오픈소스 액터 플랫폼입니다. 문서상 **액터당 72KB**, **p99 콜드스타트 4.99ms**, SQLite를 S3에 저장해 내구성을 확보하는 아키텍처를 표준 런타임(Node/Bun)으로 제공합니다.",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "PocketBase has moved off GitHub",
-      "service_key": "hacker-news",
-      "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-11-pocketbase-has-moved-off-github-76cb8a6d.md",
-      "status": "published",
-      "score": 65.7,
-      "briefed_at": null,
-      "published_at": "2026-11-28",
-      "excerpt": "PocketBase의 공식 GitHub 저장소가 소유자에 의해 2026-10-26 아카이브되어 읽기 전용이 되었고, 새 호스트 https://ganigeorgiev.com/pocketbase 로 옮겨졌습니다. 기존 GitHub 구독자는 새 위치에서 다시 구독해야 합니다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "Gemini 4 Neon is the new #1 on the Models Engineering Index",
@@ -1448,6 +1448,19 @@
       "briefed_at": "2026-06-29",
       "published_at": "2026-06-29",
       "excerpt": "인터넷이 강력한 소통 도구임에도 불구하고 그 기반 인프라가 사용자 데이터 수집과 주의력 착취로 활용돼 왔다는 문제의식에서 출발한다는 점을 Human-Centered Computing Foundation(HCCF)이 제기한다. HCCF는 웹을 위한 대안적 아키텍처를 만들겠다는 비전을 제시하며, 인간 중심적 기술 원칙을 전…",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-11-gguf-llm-models-with-hidden-malware-on-hugging-face-reached-2400-victims-699839fb.md",
+      "status": "published",
+      "score": 65.0,
+      "briefed_at": "2026-11-29",
+      "published_at": "2026-11-28",
+      "excerpt": "Malspark의 전수 스캔에서 GGUF 모델에 숨은 채팅 템플릿·추가 실행파일 결합 공격이 실제로 발견되어 5개 리포지토리, **2428회 다운로드**가 집계됐다. Mir2k 캠페인은 모델 파일 끝에 11.47MB Windows 실행파일(내부에 Tor 포함)을 붙이고 템플릿을 나중에 활성화해 원격접속형 악성코드를 실행…",
       "featured": false,
       "new": false
     },
@@ -2921,19 +2934,6 @@
       "new": false
     },
     {
-      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "service_key": "hacker-news",
-      "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-11-gguf-llm-models-with-hidden-malware-on-hugging-face-reached-2400-victims-699839fb.md",
-      "status": "published",
-      "score": 65.0,
-      "briefed_at": null,
-      "published_at": "2026-11-28",
-      "excerpt": "Malspark의 전수 스캔에서 GGUF 모델에 숨은 채팅 템플릿·추가 실행파일 결합 공격이 실제로 발견되어 5개 리포지토리, **2428회 다운로드**가 집계됐다. Mir2k 캠페인은 모델 파일 끝에 11.47MB Windows 실행파일(내부에 Tor 포함)을 붙이고 템플릿을 나중에 활성화해 원격접속형 악성코드를 실행…",
-      "featured": false,
-      "new": true
-    },
-    {
       "title": "Genie 4 is now available",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -3844,6 +3844,19 @@
       "new": false
     },
     {
+      "title": "Claude and I found a dwarf planet candidate",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-11-claude-and-i-found-a-dwarf-planet-candidate-cc172987.md",
+      "status": "published",
+      "score": 62.7,
+      "briefed_at": null,
+      "published_at": "2026-11-29",
+      "excerpt": "글쓴이는 Claude(Fable 5.2)가 궤도 코드의 버그를 찾아 수정한 뒤 50 billion(500억) 궤도 검사를 통해 루빈 관측과 아카이브에서 태양계 약 50번째 규모의 왜소행성 후보(지름 추정 약 590km)를 확인했다고 밝혔다.",
+      "featured": false,
+      "new": true
+    },
+    {
       "title": "Amazon vs. Perplexity – U.S. Court of Appeals for the Ninth Circuit",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -4364,6 +4377,19 @@
       "new": false
     },
     {
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-11-show-hn-i-made-a-tiny-live-replica-of-sfo-e03d97fc.md",
+      "status": "published",
+      "score": 61.0,
+      "briefed_at": "2026-11-29",
+      "published_at": "2026-11-28",
+      "excerpt": "브라우저에서 실행되는 샌프란시스코 공항(SFO) 소형 라이브 모델이 공개됐다. 실시간 항공기, 타워·지상(ATC), AirTrain·BART 연동과 OpenStreetMap·adsb.fi·flysfo.com 등 공개 피드 통합이 핵심이다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "Inkling-2-Mini in 5.4 GB Memory",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -4687,19 +4713,6 @@
       "excerpt": "피드 기준으로는 Sky News가 더비셔 경찰관이 여러 사건에서 증거를 ‘생성’하기 위해 AI를 사용한 혐의로 조사를 받고 있다고 보도했습니다. 제공된 정보만 보면 해당 사안은 다수 사건에 관련된 조사이며 구체적 내용은 원문 확인이 필요합니다. 해커뉴스에서 반향이 큰 기사로 보입니다(포인트 258, 댓글 122). 법집…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "Show HN: I made a tiny live replica of SFO",
-      "service_key": "hacker-news",
-      "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-11-show-hn-i-made-a-tiny-live-replica-of-sfo-e03d97fc.md",
-      "status": "published",
-      "score": 61.0,
-      "briefed_at": null,
-      "published_at": "2026-11-28",
-      "excerpt": "브라우저에서 실행되는 샌프란시스코 공항(SFO) 소형 라이브 모델이 공개됐다. 실시간 항공기, 타워·지상(ATC), AirTrain·BART 연동과 OpenStreetMap·adsb.fi·flysfo.com 등 공개 피드 통합이 핵심이다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "Go 1.27",
@@ -8106,6 +8119,45 @@
       "excerpt": "피드 기준으로는 Anthropic이 ‘Fable 5’와 ‘Mythos 5’에 대한 접근을 중단하라는 미국 정부의 지시와 관련한 성명서를 공개한 것으로 보입니다. 해커뉴스에서 점수 2,188과 댓글 1,586개로 큰 반응을 일으키고 있습니다. 제공된 정보만 보면 성명서의 구체적 내용이나 정부 지시의 근거·범위는 명확하지…",
       "featured": false,
       "new": false
+    },
+    {
+      "title": "Banned from Google?",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-11-banned-from-google-5ce53e2d.md",
+      "status": "published",
+      "score": 60.0,
+      "briefed_at": null,
+      "published_at": "2026-11-29",
+      "excerpt": "bannedfromgoogle은 구글 계정 정지에 대비한 단계별 이주 가이드를 제시한다. Google Takeout·서비스별 내보내기로 독립 백업을 만들고, Google 로그인 의존 계정 목록화와 대체 계획 수립을 우선 권장한다.",
+      "featured": false,
+      "new": true
+    },
+    {
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-11-anthropic-has-made-a-major-breakthrough-in-theoretical-cryptanalysis-090d8ba2.md",
+      "status": "published",
+      "score": 60.0,
+      "briefed_at": null,
+      "published_at": "2026-11-29",
+      "excerpt": "Andrew Curran의 X 스레드에 따르면 Anthropic이 11월17일 MIT CSAIL의 비공개 'Lattice Frontier Workshop'에서 이론적 암호분석의 중대한 돌파를 발표했고, 이어 21명으로 구성된 'Cryptography Incident Review Group'이 구성되어 '곧 발표될 성명'…",
+      "featured": false,
+      "new": true
+    },
+    {
+      "title": "Why I can't sell you a €1 email inbox",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-11-why-i-can-t-sell-you-a-1-email-inbox-d08af9f8.md",
+      "status": "published",
+      "score": 60.0,
+      "briefed_at": null,
+      "published_at": "2026-11-29",
+      "excerpt": "작성자는 유럽에서 월 €1짜리 도메인 이메일 인박스를 직접 구축했으나, NIS2·EECC 해석상 이메일이 ‘공개 전자통신 서비스’로 분류되어 회원국별(최대 25개) 등록·보고 의무가 발생해 판매할 수 없다고 설명합니다.",
+      "featured": false,
+      "new": true
     },
     {
       "title": "Linux 7.1",

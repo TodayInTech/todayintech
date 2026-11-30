@@ -15020,6 +15020,46 @@
       "status": "published",
       "briefed_at": "2026-11-29T02:48:38.081834Z",
       "candidate_score": 61.0
+    },
+    "cc1729875938751b41a662f6f73a168222d3c2ab4cc10cddab2e906b165b8b92": {
+      "normalized_url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "title_fingerprint": "claude and i found a dwarf planet candidate",
+      "service_key": "hacker-news",
+      "title": "Claude and I found a dwarf planet candidate",
+      "article_doc_path": "docs/services/hacker-news/2026-11-claude-and-i-found-a-dwarf-planet-candidate-cc172987.md",
+      "status": "published",
+      "briefed_at": "2026-11-30T03:07:23.363245Z",
+      "candidate_score": 62.7
+    },
+    "5ce53e2da3ef14f0861a57d6360d5e638c0a885615522762f4b24027518f9528": {
+      "normalized_url": "https://bannedfromgoogle.com/",
+      "title_fingerprint": "banned from google",
+      "service_key": "hacker-news",
+      "title": "Banned from Google?",
+      "article_doc_path": "docs/services/hacker-news/2026-11-banned-from-google-5ce53e2d.md",
+      "status": "published",
+      "briefed_at": "2026-11-30T03:07:23.363275Z",
+      "candidate_score": 60.0
+    },
+    "090d8ba26feb9723a93200355401563f0c513cc5b4c286201b578a9d163d4ec2": {
+      "normalized_url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "title_fingerprint": "anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "service_key": "hacker-news",
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "article_doc_path": "docs/services/hacker-news/2026-11-anthropic-has-made-a-major-breakthrough-in-theoretical-cryptanalysis-090d8ba2.md",
+      "status": "published",
+      "briefed_at": "2026-11-30T03:07:23.363284Z",
+      "candidate_score": 60.0
+    },
+    "d08af9f81f26e42b3f3aac85262542d67d2199b9b62c5f19be963c85aa049eae": {
+      "normalized_url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox",
+      "title_fingerprint": "why i can t sell you a 1 email inbox",
+      "service_key": "hacker-news",
+      "title": "Why I can't sell you a €1 email inbox",
+      "article_doc_path": "docs/services/hacker-news/2026-11-why-i-can-t-sell-you-a-1-email-inbox-d08af9f8.md",
+      "status": "published",
+      "briefed_at": "2026-11-30T03:07:23.363289Z",
+      "candidate_score": 60.0
     }
   }
 }
