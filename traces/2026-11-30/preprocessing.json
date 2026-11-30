@@ -1,0 +1,224 @@
+{
+  "generated_at": "2026-11-30T03:05:35.384552+00:00",
+  "generated_for": "2026-11-30",
+  "stage": "preprocessing",
+  "status": "success",
+  "git_sha": "475ef309e9a836e5eb4d351c0b90c02c3eb55fe5",
+  "github_run_id": "46344697342",
+  "service_count": 5,
+  "duration_ms": 12,
+  "raw_count": 120,
+  "candidate_count": 10,
+  "excluded_count": 110,
+  "step_metrics": [
+    {
+      "step_name": "validation",
+      "input_count": 0,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 1,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "url_normalization",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 3,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "candidate_identity",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 2,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "run_deduplication",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 0,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "briefed_article_filter",
+      "input_count": 120,
+      "output_count": 22,
+      "excluded_count": 98,
+      "duration_ms": 5,
+      "reason_counts": {
+        "already_briefed": 98
+      }
+    },
+    {
+      "step_name": "candidate_scoring",
+      "input_count": 22,
+      "output_count": 22,
+      "excluded_count": 0,
+      "duration_ms": 1,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "candidate_quality_gate",
+      "input_count": 22,
+      "output_count": 20,
+      "excluded_count": 2,
+      "duration_ms": 0,
+      "reason_counts": {
+        "low_quality": 2
+      }
+    },
+    {
+      "step_name": "candidate_limiting",
+      "input_count": 20,
+      "output_count": 10,
+      "excluded_count": 10,
+      "duration_ms": 0,
+      "reason_counts": {
+        "service_candidate_limit": 10
+      }
+    }
+  ],
+  "services": [
+    {
+      "service_key": "anthropic-blog",
+      "service_name": "Anthropic Blog",
+      "raw_count": 20,
+      "candidate_count": 0,
+      "excluded_count": 20,
+      "top_candidates": [],
+      "excluded_reasons": {
+        "already_briefed": 20
+      }
+    },
+    {
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "raw_count": 10,
+      "candidate_count": 0,
+      "excluded_count": 10,
+      "top_candidates": [],
+      "excluded_reasons": {
+        "already_briefed": 10
+      }
+    },
+    {
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "raw_count": 20,
+      "candidate_count": 0,
+      "excluded_count": 20,
+      "top_candidates": [],
+      "excluded_reasons": {
+        "already_briefed": 20
+      }
+    },
+    {
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "raw_count": 20,
+      "candidate_count": 10,
+      "excluded_count": 10,
+      "top_candidates": [
+        {
+          "candidate_id": "hacker-news:cc1729875938751b",
+          "title": "Claude and I found a dwarf planet candidate",
+          "normalized_url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+          "url_hash": "cc1729875938751b41a662f6f73a168222d3c2ab4cc10cddab2e906b165b8b92",
+          "suggested_doc_key": "2026-11-claude-and-i-found-a-dwarf-planet-candidate-cc172987",
+          "suggested_article_path": "docs/services/hacker-news/2026-11-claude-and-i-found-a-dwarf-planet-candidate-cc172987.md",
+          "candidate_score": 62.7,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 167점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 80개를 토론 신호로 반영했습니다.",
+            "RSS 순위 4위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:5ce53e2da3ef14f0",
+          "title": "Banned from Google?",
+          "normalized_url": "https://bannedfromgoogle.com/",
+          "url_hash": "5ce53e2da3ef14f0861a57d6360d5e638c0a885615522762f4b24027518f9528",
+          "suggested_doc_key": "2026-11-banned-from-google-5ce53e2d",
+          "suggested_article_path": "docs/services/hacker-news/2026-11-banned-from-google-5ce53e2d.md",
+          "candidate_score": 60.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 303점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 136개를 토론 신호로 반영했습니다.",
+            "RSS 순위 11위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:090d8ba26feb9723",
+          "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+          "normalized_url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+          "url_hash": "090d8ba26feb9723a93200355401563f0c513cc5b4c286201b578a9d163d4ec2",
+          "suggested_doc_key": "2026-11-anthropic-has-made-a-major-breakthrough-in-theoretical-cryptanalysis-090d8ba2",
+          "suggested_article_path": "docs/services/hacker-news/2026-11-anthropic-has-made-a-major-breakthrough-in-theoretical-cryptanalysis-090d8ba2.md",
+          "candidate_score": 60.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 259점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 194개를 토론 신호로 반영했습니다.",
+            "RSS 순위 13위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:d08af9f81f26e42b",
+          "title": "Why I can't sell you a €1 email inbox",
+          "normalized_url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox",
+          "url_hash": "d08af9f81f26e42b3f3aac85262542d67d2199b9b62c5f19be963c85aa049eae",
+          "suggested_doc_key": "2026-11-why-i-can-t-sell-you-a-1-email-inbox-d08af9f8",
+          "suggested_article_path": "docs/services/hacker-news/2026-11-why-i-can-t-sell-you-a-1-email-inbox-d08af9f8.md",
+          "candidate_score": 60.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 694점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 325개를 토론 신호로 반영했습니다.",
+            "RSS 순위 14위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:400c8653c5003f6b",
+          "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+          "normalized_url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+          "url_hash": "400c8653c5003f6b1cdadcaab1332ff4fdb0e19ccf8a04ce74b6f321c3d8454a",
+          "suggested_doc_key": "2026-11-four-federal-cases-trace-974m-in-nvidia-chips-and-servers-to-china-400c8653",
+          "suggested_article_path": "docs/services/hacker-news/2026-11-four-federal-cases-trace-974m-in-nvidia-chips-and-servers-to-china-400c8653.md",
+          "candidate_score": 60.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 240점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 101개를 토론 신호로 반영했습니다.",
+            "RSS 순위 15위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "service_candidate_limit": 10
+      }
+    },
+    {
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "raw_count": 50,
+      "candidate_count": 0,
+      "excluded_count": 50,
+      "top_candidates": [],
+      "excluded_reasons": {
+        "already_briefed": 48,
+        "low_quality": 2
+      }
+    }
+  ]
+}
