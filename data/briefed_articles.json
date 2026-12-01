@@ -15060,6 +15060,116 @@
       "status": "published",
       "briefed_at": "2026-11-30T03:07:23.363289Z",
       "candidate_score": 60.0
+    },
+    "dfe6a727ca343e6a0e4bac8c71fdc7a4abdb4978c769d8bafbb253b34c8106a7": {
+      "normalized_url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
+      "title_fingerprint": "private vulnerability reporting is reshaping open source security on github",
+      "service_key": "github-blog",
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "article_doc_path": "docs/services/github-blog/2026-11-private-vulnerability-reporting-is-reshaping-open-source-security-on-git-dfe6a727.md",
+      "status": "published",
+      "briefed_at": "2026-12-01T10:26:50.482516Z",
+      "candidate_score": 56.0
+    },
+    "d62724b66bea12e59e6f677bca8c26ae5437d6438c5426a8de82c77b59462693": {
+      "normalized_url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+      "title_fingerprint": "more agents fewer blind spots inside github copilot code review",
+      "service_key": "github-blog",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "article_doc_path": "docs/services/github-blog/2026-11-more-agents-fewer-blind-spots-inside-github-copilot-code-review-d62724b6.md",
+      "status": "published",
+      "briefed_at": "2026-12-01T10:26:50.482564Z",
+      "candidate_score": 42.0
+    },
+    "af6f245f558be2b21504846203abc704c0ee00251e198d5b3306d209db619988": {
+      "normalized_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+      "title_fingerprint": "how agents are reshaping software engineering",
+      "service_key": "google-blog",
+      "title": "How agents are reshaping software engineering",
+      "article_doc_path": "docs/services/google-blog/2026-11-how-agents-are-reshaping-software-engineering-af6f245f.md",
+      "status": "published",
+      "briefed_at": "2026-12-01T10:26:50.482579Z",
+      "candidate_score": 46.0
+    },
+    "2e598992e77a1b9f2b8c981f98cd892d8973669d6e9d87b6a11298074d1f85a0": {
+      "normalized_url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+      "title_fingerprint": "we re rolling out a new model training control for search services history",
+      "service_key": "google-blog",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "article_doc_path": "docs/services/google-blog/2026-11-we-re-rolling-out-a-new-model-training-control-for-search-services-histo-2e598992.md",
+      "status": "published",
+      "briefed_at": "2026-12-01T10:26:50.482585Z",
+      "candidate_score": 41.0
+    },
+    "bb047c710046aaa9e14514161ac46c0e5b5d42018dddd39b5b5e5f94fadbd715": {
+      "normalized_url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "title_fingerprint": "galactic quasi polynomial quantum algorithms for integral and module lattices pdf",
+      "service_key": "hacker-news",
+      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+      "article_doc_path": "docs/services/hacker-news/2026-11-galactic-quasi-polynomial-quantum-algorithms-for-integral-and-module-lat-bb047c71.md",
+      "status": "published",
+      "briefed_at": "2026-12-01T10:26:50.482590Z",
+      "candidate_score": 60.0
+    },
+    "3a9665ad40c202a2d308d6bef0305194c5447b16b2df331a2a90038a352e011b": {
+      "normalized_url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves",
+      "title_fingerprint": "best buy putting 4k uhd discs back on store shelves",
+      "service_key": "hacker-news",
+      "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+      "article_doc_path": "docs/services/hacker-news/2026-11-best-buy-putting-4k-uhd-discs-back-on-store-shelves-3a9665ad.md",
+      "status": "published",
+      "briefed_at": "2026-12-01T10:26:50.482595Z",
+      "candidate_score": 60.0
+    },
+    "35b3e4ba8375d32be3bf5237d5b3b41e24a3eb9e9d01c0f1dcedbdf33202e72c": {
+      "normalized_url": "https://cirg.org/statements/1",
+      "title_fingerprint": "initial assessment of anthropic s findings on lattice cryptography",
+      "service_key": "hacker-news",
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "article_doc_path": "docs/services/hacker-news/2026-11-initial-assessment-of-anthropic-s-findings-on-lattice-cryptography-35b3e4ba.md",
+      "status": "published",
+      "briefed_at": "2026-12-01T10:26:50.482620Z",
+      "candidate_score": 60.0
+    },
+    "79d15108b91f76f3daa7b554ce55f5e3de5e797bb7b0fde82fa05e45a5fa2797": {
+      "normalized_url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal",
+      "title_fingerprint": "writing a paper is no longer a signal",
+      "service_key": "hacker-news",
+      "title": "Writing a paper is no longer a signal",
+      "article_doc_path": "docs/services/hacker-news/2026-11-writing-a-paper-is-no-longer-a-signal-79d15108.md",
+      "status": "published",
+      "briefed_at": "2026-12-01T10:26:50.482628Z",
+      "candidate_score": 60.0
+    },
+    "c342853d324ffd162b14ad2e77a0fa01f01bc6f58a982a244e76c0e3d36110a1": {
+      "normalized_url": "https://openai.com/business/customer-stories/netomi-2026",
+      "title_fingerprint": "netomi unlocks the agentic web for the enterprise",
+      "service_key": "openai-blog",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "article_doc_path": "docs/services/openai-blog/2026-11-netomi-unlocks-the-agentic-web-for-the-enterprise-c342853d.md",
+      "status": "published",
+      "briefed_at": "2026-12-01T10:26:50.482633Z",
+      "candidate_score": 44.0
+    },
+    "ed36a6f663ddfbb00cf66c5ea155123e0c362fe627cd1ee28cf1d218f61ef9d1": {
+      "normalized_url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "title_fingerprint": "people must remain in control of the future",
+      "service_key": "openai-blog",
+      "title": "People must remain in control of the future",
+      "article_doc_path": "docs/services/openai-blog/2026-11-people-must-remain-in-control-of-the-future-ed36a6f6.md",
+      "status": "published",
+      "briefed_at": "2026-12-01T10:26:50.482638Z",
+      "candidate_score": 37.0
+    },
+    "a435f3dde9cf1dba2e55951e5b0b173db97d11c9f0f8da78e1f2921b3b8e2df3": {
+      "normalized_url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "title_fingerprint": "smart biz it builds a cyber coach for small businesses with dots",
+      "service_key": "openai-blog",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "article_doc_path": "docs/services/openai-blog/2026-11-smart-biz-it-builds-a-cyber-coach-for-small-businesses-with-dots-a435f3dd.md",
+      "status": "published",
+      "briefed_at": "2026-12-01T10:26:50.482642Z",
+      "candidate_score": 36.0
     }
   }
 }
