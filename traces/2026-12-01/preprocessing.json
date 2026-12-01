@@ -1,0 +1,331 @@
+{
+  "generated_at": "2026-12-01T10:20:46.616354+00:00",
+  "generated_for": "2026-12-01",
+  "stage": "preprocessing",
+  "status": "success",
+  "git_sha": "a4adb5642ef928ade36058d7a9795a3ddb5b7d63",
+  "github_run_id": "46625429491",
+  "service_count": 5,
+  "duration_ms": 8,
+  "raw_count": 120,
+  "candidate_count": 17,
+  "excluded_count": 103,
+  "step_metrics": [
+    {
+      "step_name": "validation",
+      "input_count": 0,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 0,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "url_normalization",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 2,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "candidate_identity",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 1,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "run_deduplication",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 0,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "briefed_article_filter",
+      "input_count": 120,
+      "output_count": 28,
+      "excluded_count": 92,
+      "duration_ms": 3,
+      "reason_counts": {
+        "already_briefed": 92
+      }
+    },
+    {
+      "step_name": "candidate_scoring",
+      "input_count": 28,
+      "output_count": 28,
+      "excluded_count": 0,
+      "duration_ms": 0,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "candidate_quality_gate",
+      "input_count": 28,
+      "output_count": 27,
+      "excluded_count": 1,
+      "duration_ms": 0,
+      "reason_counts": {
+        "low_quality": 1
+      }
+    },
+    {
+      "step_name": "candidate_limiting",
+      "input_count": 27,
+      "output_count": 17,
+      "excluded_count": 10,
+      "duration_ms": 0,
+      "reason_counts": {
+        "service_candidate_limit": 10
+      }
+    }
+  ],
+  "services": [
+    {
+      "service_key": "anthropic-blog",
+      "service_name": "Anthropic Blog",
+      "raw_count": 20,
+      "candidate_count": 0,
+      "excluded_count": 20,
+      "top_candidates": [],
+      "excluded_reasons": {
+        "already_briefed": 20
+      }
+    },
+    {
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "raw_count": 10,
+      "candidate_count": 2,
+      "excluded_count": 8,
+      "top_candidates": [
+        {
+          "candidate_id": "github-blog:dfe6a727ca343e6a",
+          "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+          "normalized_url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
+          "url_hash": "dfe6a727ca343e6a0e4bac8c71fdc7a4abdb4978c769d8bafbb253b34c8106a7",
+          "suggested_doc_key": "2026-11-private-vulnerability-reporting-is-reshaping-open-source-security-on-git-dfe6a727",
+          "suggested_article_path": "docs/services/github-blog/2026-11-private-vulnerability-reporting-is-reshaping-open-source-security-on-git-dfe6a727.md",
+          "candidate_score": 56.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 8점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 4개를 감지해 가산했습니다.",
+            "RSS 순위 2위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "github-blog:d62724b66bea12e5",
+          "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+          "normalized_url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+          "url_hash": "d62724b66bea12e59e6f677bca8c26ae5437d6438c5426a8de82c77b59462693",
+          "suggested_doc_key": "2026-11-more-agents-fewer-blind-spots-inside-github-copilot-code-review-d62724b6",
+          "suggested_article_path": "docs/services/github-blog/2026-11-more-agents-fewer-blind-spots-inside-github-copilot-code-review-d62724b6.md",
+          "candidate_score": 42.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 8점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "RSS 순위 1위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "already_briefed": 8
+      }
+    },
+    {
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "raw_count": 20,
+      "candidate_count": 2,
+      "excluded_count": 18,
+      "top_candidates": [
+        {
+          "candidate_id": "google-blog:af6f245f558be2b2",
+          "title": "How agents are reshaping software engineering",
+          "normalized_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+          "url_hash": "af6f245f558be2b21504846203abc704c0ee00251e198d5b3306d209db619988",
+          "suggested_doc_key": "2026-11-how-agents-are-reshaping-software-engineering-af6f245f",
+          "suggested_article_path": "docs/services/google-blog/2026-11-how-agents-are-reshaping-software-engineering-af6f245f.md",
+          "candidate_score": 46.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 2개를 감지해 가산했습니다.",
+            "RSS 순위 1위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "google-blog:2e598992e77a1b9f",
+          "title": "We're rolling out a new model training control for Search Services History.",
+          "normalized_url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+          "url_hash": "2e598992e77a1b9f2b8c981f98cd892d8973669d6e9d87b6a11298074d1f85a0",
+          "suggested_doc_key": "2026-11-we-re-rolling-out-a-new-model-training-control-for-search-services-histo-2e598992",
+          "suggested_article_path": "docs/services/google-blog/2026-11-we-re-rolling-out-a-new-model-training-control-for-search-services-histo-2e598992.md",
+          "candidate_score": 41.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 2개를 감지해 가산했습니다.",
+            "낮은 신호 키워드 1개를 감지해 감점했습니다.",
+            "RSS 순위 2위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "already_briefed": 18
+      }
+    },
+    {
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "raw_count": 20,
+      "candidate_count": 10,
+      "excluded_count": 10,
+      "top_candidates": [
+        {
+          "candidate_id": "hacker-news:bb047c710046aaa9",
+          "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+          "normalized_url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+          "url_hash": "bb047c710046aaa9e14514161ac46c0e5b5d42018dddd39b5b5e5f94fadbd715",
+          "suggested_doc_key": "2026-11-galactic-quasi-polynomial-quantum-algorithms-for-integral-and-module-lat-bb047c71",
+          "suggested_article_path": "docs/services/hacker-news/2026-11-galactic-quasi-polynomial-quantum-algorithms-for-integral-and-module-lat-bb047c71.md",
+          "candidate_score": 60.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 270점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 131개를 토론 신호로 반영했습니다.",
+            "RSS 순위 11위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:3a9665ad40c202a2",
+          "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+          "normalized_url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves",
+          "url_hash": "3a9665ad40c202a2d308d6bef0305194c5447b16b2df331a2a90038a352e011b",
+          "suggested_doc_key": "2026-11-best-buy-putting-4k-uhd-discs-back-on-store-shelves-3a9665ad",
+          "suggested_article_path": "docs/services/hacker-news/2026-11-best-buy-putting-4k-uhd-discs-back-on-store-shelves-3a9665ad.md",
+          "candidate_score": 60.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 420점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 279개를 토론 신호로 반영했습니다.",
+            "RSS 순위 12위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:35b3e4ba8375d32b",
+          "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+          "normalized_url": "https://cirg.org/statements/1",
+          "url_hash": "35b3e4ba8375d32be3bf5237d5b3b41e24a3eb9e9d01c0f1dcedbdf33202e72c",
+          "suggested_doc_key": "2026-11-initial-assessment-of-anthropic-s-findings-on-lattice-cryptography-35b3e4ba",
+          "suggested_article_path": "docs/services/hacker-news/2026-11-initial-assessment-of-anthropic-s-findings-on-lattice-cryptography-35b3e4ba.md",
+          "candidate_score": 60.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 643점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 324개를 토론 신호로 반영했습니다.",
+            "RSS 순위 13위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:79d15108b91f76f3",
+          "title": "Writing a paper is no longer a signal",
+          "normalized_url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal",
+          "url_hash": "79d15108b91f76f3daa7b554ce55f5e3de5e797bb7b0fde82fa05e45a5fa2797",
+          "suggested_doc_key": "2026-11-writing-a-paper-is-no-longer-a-signal-79d15108",
+          "suggested_article_path": "docs/services/hacker-news/2026-11-writing-a-paper-is-no-longer-a-signal-79d15108.md",
+          "candidate_score": 60.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 234점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 212개를 토론 신호로 반영했습니다.",
+            "RSS 순위 15위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:c6785fa13be97c03",
+          "title": "Usb2shell: Root on Linux from a USB Plug-In",
+          "normalized_url": "https://usb2shell.com/",
+          "url_hash": "c6785fa13be97c03e4305bc8848131a3fad2b6613044d2b22f059a445d5eaeaa",
+          "suggested_doc_key": "2026-11-usb2shell-root-on-linux-from-a-usb-plug-in-c6785fa1",
+          "suggested_article_path": "docs/services/hacker-news/2026-11-usb2shell-root-on-linux-from-a-usb-plug-in-c6785fa1.md",
+          "candidate_score": 60.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 270점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 115개를 토론 신호로 반영했습니다.",
+            "RSS 순위 16위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "service_candidate_limit": 10
+      }
+    },
+    {
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "raw_count": 50,
+      "candidate_count": 3,
+      "excluded_count": 47,
+      "top_candidates": [
+        {
+          "candidate_id": "openai-blog:c342853d324ffd16",
+          "title": "Netomi unlocks the agentic web for the enterprise",
+          "normalized_url": "https://openai.com/business/customer-stories/netomi-2026",
+          "url_hash": "c342853d324ffd162b14ad2e77a0fa01f01bc6f58a982a244e76c0e3d36110a1",
+          "suggested_doc_key": "2026-11-netomi-unlocks-the-agentic-web-for-the-enterprise-c342853d",
+          "suggested_article_path": "docs/services/openai-blog/2026-11-netomi-unlocks-the-agentic-web-for-the-enterprise-c342853d.md",
+          "candidate_score": 44.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "RSS 순위 1위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "openai-blog:ed36a6f663ddfbb0",
+          "title": "People must remain in control of the future",
+          "normalized_url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+          "url_hash": "ed36a6f663ddfbb00cf66c5ea155123e0c362fe627cd1ee28cf1d218f61ef9d1",
+          "suggested_doc_key": "2026-11-people-must-remain-in-control-of-the-future-ed36a6f6",
+          "suggested_article_path": "docs/services/openai-blog/2026-11-people-must-remain-in-control-of-the-future-ed36a6f6.md",
+          "candidate_score": 37.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 1일이 지난 글로 최신성 19점을 반영했습니다.",
+            "RSS 순위 2위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "openai-blog:a435f3dde9cf1dba",
+          "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+          "normalized_url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+          "url_hash": "a435f3dde9cf1dba2e55951e5b0b173db97d11c9f0f8da78e1f2921b3b8e2df3",
+          "suggested_doc_key": "2026-11-smart-biz-it-builds-a-cyber-coach-for-small-businesses-with-dots-a435f3dd",
+          "suggested_article_path": "docs/services/openai-blog/2026-11-smart-biz-it-builds-a-cyber-coach-for-small-businesses-with-dots-a435f3dd.md",
+          "candidate_score": 36.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 1일이 지난 글로 최신성 19점을 반영했습니다.",
+            "RSS 순위 3위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "already_briefed": 46,
+        "low_quality": 1
+      }
+    }
+  ]
+}
