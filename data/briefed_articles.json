@@ -15170,6 +15170,106 @@
       "status": "published",
       "briefed_at": "2026-12-01T10:26:50.482642Z",
       "candidate_score": 36.0
+    },
+    "52bae99b017f46c009b35b7dd3307f46b2e11a079610750e7eeb45b0c9d84291": {
+      "normalized_url": "https://blog.google/products-and-platforms/platforms/android/android-17-december-2026-release",
+      "title_fingerprint": "4 new updates in the android 17 december release",
+      "service_key": "google-blog",
+      "title": "4 new updates in the Android 17 December release",
+      "article_doc_path": "docs/services/google-blog/2026-12-4-new-updates-in-the-android-17-december-release-52bae99b.md",
+      "status": "published",
+      "briefed_at": "2026-12-02T17:18:38.819279Z",
+      "candidate_score": 41.0
+    },
+    "78c71abb22e8c65f823ca4e9e147cef93647dd2a8f1000a59c0135adcc824b49": {
+      "normalized_url": "https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls",
+      "title_fingerprint": "ask family link makes managing parental controls easier",
+      "service_key": "google-blog",
+      "title": "Ask Family Link makes managing parental controls easier",
+      "article_doc_path": "docs/services/google-blog/2026-12-ask-family-link-makes-managing-parental-controls-easier-78c71abb.md",
+      "status": "published",
+      "briefed_at": "2026-12-02T17:18:38.819332Z",
+      "candidate_score": 35.0
+    },
+    "aefb1c9234289f7ff7c5148a74bae923c4f74426f97bc97ba31cdad4cc8f658e": {
+      "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma",
+      "title_fingerprint": "cellgemma predicting cell responses to help accelerate cancer research",
+      "service_key": "google-blog",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "article_doc_path": "docs/services/google-blog/2026-12-cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research-aefb1c92.md",
+      "status": "published",
+      "briefed_at": "2026-12-02T17:18:38.819344Z",
+      "candidate_score": 34.0
+    },
+    "d20088f2053ef74b38b3e6309a9b7b53c701fa126eb0d2699b4c14dba68c71e4": {
+      "normalized_url": "https://blog.google/products/ads-commerce/how-to-spot-scam-ads",
+      "title_fingerprint": "6 tips to stay safe online and spot modern advertising scams",
+      "service_key": "google-blog",
+      "title": "6 tips to stay safe online and spot modern advertising scams",
+      "article_doc_path": "docs/services/google-blog/2026-12-6-tips-to-stay-safe-online-and-spot-modern-advertising-scams-d20088f2.md",
+      "status": "published",
+      "briefed_at": "2026-12-02T17:18:38.819350Z",
+      "candidate_score": 33.0
+    },
+    "e74771603d843f39ac7d85544ede84d5aec8e97f9b7ece4f86e643d04cda4abf": {
+      "normalized_url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation",
+      "title_fingerprint": "nsa advises immediate transition to post quantum cryptography",
+      "service_key": "hacker-news",
+      "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
+      "article_doc_path": "docs/services/hacker-news/2026-12-nsa-advises-immediate-transition-to-post-quantum-cryptography-e7477160.md",
+      "status": "published",
+      "briefed_at": "2026-12-02T17:18:38.819356Z",
+      "candidate_score": 71.0
+    },
+    "5602d635d71be48b1319fc8ec36e20dcd97eefbcdd6633b2c367454514b36850": {
+      "normalized_url": "https://deepmind.google/models/gemma/cellgemma",
+      "title_fingerprint": "cellgemma model built to help accelerate discovery of new cancer therapies",
+      "service_key": "hacker-news",
+      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "article_doc_path": "docs/services/hacker-news/2026-12-cellgemma-model-built-to-help-accelerate-discovery-of-new-cancer-therapi-5602d635.md",
+      "status": "published",
+      "briefed_at": "2026-12-02T17:18:38.819362Z",
+      "candidate_score": 70.0
+    },
+    "e9d4642a1f7c3555a5a6fbde81b844dba6d68f7a2d86340a428e40dfa8435358": {
+      "normalized_url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "title_fingerprint": "code driven ai illustrations are more useful than images from image models",
+      "service_key": "hacker-news",
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "article_doc_path": "docs/services/hacker-news/2026-12-code-driven-ai-illustrations-are-more-useful-than-images-from-image-mode-e9d4642a.md",
+      "status": "published",
+      "briefed_at": "2026-12-02T17:18:38.819366Z",
+      "candidate_score": 65.0
+    },
+    "0cf6ad0d8f69882f8727e4c8ff0b3be6f72b053d92f54d9d4436cb6b77bc874b": {
+      "normalized_url": "https://eugenrochko.com/robots",
+      "title_fingerprint": "objections to ai",
+      "service_key": "hacker-news",
+      "title": "Objections to \"AI\"",
+      "article_doc_path": "docs/services/hacker-news/2026-12-objections-to-ai-0cf6ad0d.md",
+      "status": "published",
+      "briefed_at": "2026-12-02T17:18:38.819371Z",
+      "candidate_score": 63.0
+    },
+    "02aec8b53abe4b2322f6e84cf3beb16ab4a8484d81fea958fd4b652c70698d3b": {
+      "normalized_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "title_fingerprint": "bringing dots to more people in chatgpt",
+      "service_key": "openai-blog",
+      "title": "Bringing dots to more people in ChatGPT",
+      "article_doc_path": "docs/services/openai-blog/2026-12-bringing-dots-to-more-people-in-chatgpt-02aec8b5.md",
+      "status": "published",
+      "briefed_at": "2026-12-02T17:18:38.819376Z",
+      "candidate_score": 39.0
+    },
+    "0578a492dd719d53474689d402ba623e79d85df83188781961e71fd8f4015862": {
+      "normalized_url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "title_fingerprint": "openai and aws expand partnership at re invent",
+      "service_key": "openai-blog",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "article_doc_path": "docs/services/openai-blog/2026-12-openai-and-aws-expand-partnership-at-re-invent-0578a492.md",
+      "status": "published",
+      "briefed_at": "2026-12-02T17:18:38.819380Z",
+      "candidate_score": 38.0
     }
   }
 }

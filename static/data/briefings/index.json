@@ -1,5 +1,5 @@
 {
-  "generated_for": "2026-12-01",
+  "generated_for": "2026-12-02",
   "services": {
     "anthropic-blog": "Anthropic Blog",
     "github-blog": "GitHub Blog",
@@ -243,6 +243,19 @@
       "new": false
     },
     {
+      "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-nsa-advises-immediate-transition-to-post-quantum-cryptography-e7477160.md",
+      "status": "published",
+      "score": 71.0,
+      "briefed_at": null,
+      "published_at": "2026-12-02",
+      "excerpt": "피드 기준으로는 NSA가 2026-12-02에 즉시 포스트-양자 암호(PQC)로 전환할 것을 권고했다고 나옵니다. 해당 보도는 Hacker News에서 높은 관심(351점·235댓글)을 받았습니다.",
+      "featured": true,
+      "new": true
+    },
+    {
       "title": "Zig v0.17.0",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -265,7 +278,7 @@
       "briefed_at": "2026-11-03",
       "published_at": "2026-11-02",
       "excerpt": "Subvocal(창업자 Aarush·Arnav)은 RF 안테나를 안경 프레임에 넣어 입 내부에서 생기는 RF 변화를 학습된 모델로 텍스트로 디코딩하는 스마트 글라스를 개발했습니다. EMG 한계를 극복하고 데이터 스케일링으로 크로스-유저 성능을 확보했으며, 500대 선주문(할인)으로 Q1 2027 출하를 목표로 합니다.",
-      "featured": true,
+      "featured": false,
       "new": false
     },
     {
@@ -410,6 +423,19 @@
       "excerpt": "Meta Superintelligence Labs가 발표한 Muse Spark 1.1은 에이전트형 작업을 겨냥한 멀티모달 추론 모델로, 이전 버전 대비 툴 사용·컴퓨터 제어·코딩·멀티모달 이해에서 주요 개선을 이뤘다고 소개된다. 본문은 Muse Spark 1.1이 에이전트로서 복수의 서브에이전트를 병렬 조율해 지연시간을…",
       "featured": false,
       "new": false
+    },
+    {
+      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-cellgemma-model-built-to-help-accelerate-discovery-of-new-cancer-therapi-5602d635.md",
+      "status": "published",
+      "score": 70.0,
+      "briefed_at": null,
+      "published_at": "2026-12-02",
+      "excerpt": "DeepMind의 CellGemma는 Gemma 4 E4B 기반의 소형 모델로, 약 2만 개 유전자 전용 토큰으로 각 세포를 'cell sentence'로 표현하고 약물 구조·단백질 네트워크를 결합해 치료 특이적 유전자 변화를 추출한다. 단일 워크스테이션 GPU에서 대규모 가상 스크리닝이 가능하며 32개 벤치마크에서 인…",
+      "featured": false,
+      "new": true
     },
     {
       "title": "United Airlines bans AI agents from booking flights on behalf of travelers",
@@ -2934,6 +2960,19 @@
       "new": false
     },
     {
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-code-driven-ai-illustrations-are-more-useful-than-images-from-image-mode-e9d4642a.md",
+      "status": "published",
+      "score": 65.0,
+      "briefed_at": null,
+      "published_at": "2026-12-02",
+      "excerpt": "Simon Willison은 2026년 하반기 공개된 최첨단 LLM들이 SVG·Blender 스크립트·HTML/CSS 등 코드를 생성해 이미지 요소를 직접 제어함으로써 포스터·다이어그램·게임 에셋 등에서 전통 이미지 모델보다 편집·재사용 측면에서 실무적 우위를 갖게 됐다고 분석했다.",
+      "featured": false,
+      "new": true
+    },
+    {
       "title": "Genie 4 is now available",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -3764,6 +3803,19 @@
       "excerpt": "피드 기준으로는 SXX가 'Apple is about to make Hide My Email useless'라는 글을 올렸습니다. 제목은 애플이 Hide My Email 기능을 사실상 무력화할 변화가 임박했다고 주장합니다. Hacker News에서 높은 관심을 받았고 포인트 330, 댓글 194를 기록했습니다. 제공된…",
       "featured": false,
       "new": false
+    },
+    {
+      "title": "Objections to \"AI\"",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-objections-to-ai-0cf6ad0d.md",
+      "status": "published",
+      "score": 63.0,
+      "briefed_at": null,
+      "published_at": "2026-12-02",
+      "excerpt": "저자는 'AI'라는 용어를 경계하며 대형언어모델(LLM)을 대상으로 저작권 침해·에너지 낭비·권력 집중·디지털 오염·기술 의존과 세대별 역량 저하 등을 윤리·개인·사회 관점에서 비판한다.",
+      "featured": false,
+      "new": true
     },
     {
       "title": "A family tree of software job titles",
@@ -4906,6 +4958,58 @@
       "briefed_at": "2026-10-13",
       "published_at": "2026-10-12",
       "excerpt": "Agent37은 AI 에이전트를 위한 '저비용 샌드박스'를 표방하며 호스트당 평균 비용을 업계의 10% 이하로 낮췄다고 소개한다. 창업자 비슈누는 고객당 평균 지출을 월 $0.37로 제시하고, 무료 플랜의 인프라 비용은 사용자당 월 $0.05~$0.10 수준이라고 밝힌다. 초기에는 OpenClaw 래퍼로 시작했으나 다양…",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "Writing a paper is no longer a signal",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-11-writing-a-paper-is-no-longer-a-signal-79d15108.md",
+      "status": "published",
+      "score": 60.0,
+      "briefed_at": "2026-12-01",
+      "published_at": "2026-11-30",
+      "excerpt": "저자는 자신을 학술지 편집자라고 밝히며 AI 에이전트로 PDF·도표·표·논의를 포함한 논문을 거의 매일 생성할 수 있게 되어 '논문 쓰기'가 더 이상 능력의 신호가 아니며 학술 출판이 근본적으로 붕괴·재편되고 있다고 주장합니다.",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-11-initial-assessment-of-anthropic-s-findings-on-lattice-cryptography-35b3e4ba.md",
+      "status": "published",
+      "score": 60.0,
+      "briefed_at": "2026-12-01",
+      "published_at": "2026-11-30",
+      "excerpt": "CIRG는 Anthropic이 모듈 격자(module-lattice)에 대해 양자 준다항식 시간 공격을 보고했으나, 현재 NIST ML-KEM·ML-DSA 파라미터를 깨기에는 계산량이 ‘galactic’하며 실용적 위협은 아니라고 평가했다. 문서는 PQC 전환 지속과 높은 보안레벨·하이브리드 채택을 권고한다.",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-11-best-buy-putting-4k-uhd-discs-back-on-store-shelves-3a9665ad.md",
+      "status": "published",
+      "score": 60.0,
+      "briefed_at": "2026-12-01",
+      "published_at": "2026-11-30",
+      "excerpt": "Best Buy가 3년 만에 4K UHD 블루레이를 매장에 재진열하기로 결정했고, CEO 언급·타이틀 목록·DEG의 판매 통계에 따르면 4K UHD는 소장용 프리미엄 상품으로 수요가 회복되는 중입니다.",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-11-galactic-quasi-polynomial-quantum-algorithms-for-integral-and-module-lat-bb047c71.md",
+      "status": "published",
+      "score": 60.0,
+      "briefed_at": "2026-12-01",
+      "published_at": "2026-11-30",
+      "excerpt": "피드 기준으로는 Skrillor의 'Galactic quasi-polynomial quantum algorithms for integral and module lattices' 논문(PDF)이 Anthropic/formal-math GitHub에 게시되었고, Hacker News에서 270점·131댓글로 활발히 논의되고…",
       "featured": false,
       "new": false
     },
@@ -8160,58 +8264,6 @@
       "new": false
     },
     {
-      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
-      "service_key": "hacker-news",
-      "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-11-galactic-quasi-polynomial-quantum-algorithms-for-integral-and-module-lat-bb047c71.md",
-      "status": "published",
-      "score": 60.0,
-      "briefed_at": null,
-      "published_at": "2026-11-30",
-      "excerpt": "피드 기준으로는 Skrillor의 'Galactic quasi-polynomial quantum algorithms for integral and module lattices' 논문(PDF)이 Anthropic/formal-math GitHub에 게시되었고, Hacker News에서 270점·131댓글로 활발히 논의되고…",
-      "featured": false,
-      "new": true
-    },
-    {
-      "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
-      "service_key": "hacker-news",
-      "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-11-best-buy-putting-4k-uhd-discs-back-on-store-shelves-3a9665ad.md",
-      "status": "published",
-      "score": 60.0,
-      "briefed_at": null,
-      "published_at": "2026-11-30",
-      "excerpt": "Best Buy가 3년 만에 4K UHD 블루레이를 매장에 재진열하기로 결정했고, CEO 언급·타이틀 목록·DEG의 판매 통계에 따르면 4K UHD는 소장용 프리미엄 상품으로 수요가 회복되는 중입니다.",
-      "featured": false,
-      "new": true
-    },
-    {
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-      "service_key": "hacker-news",
-      "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-11-initial-assessment-of-anthropic-s-findings-on-lattice-cryptography-35b3e4ba.md",
-      "status": "published",
-      "score": 60.0,
-      "briefed_at": null,
-      "published_at": "2026-11-30",
-      "excerpt": "CIRG는 Anthropic이 모듈 격자(module-lattice)에 대해 양자 준다항식 시간 공격을 보고했으나, 현재 NIST ML-KEM·ML-DSA 파라미터를 깨기에는 계산량이 ‘galactic’하며 실용적 위협은 아니라고 평가했다. 문서는 PQC 전환 지속과 높은 보안레벨·하이브리드 채택을 권고한다.",
-      "featured": false,
-      "new": true
-    },
-    {
-      "title": "Writing a paper is no longer a signal",
-      "service_key": "hacker-news",
-      "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-11-writing-a-paper-is-no-longer-a-signal-79d15108.md",
-      "status": "published",
-      "score": 60.0,
-      "briefed_at": null,
-      "published_at": "2026-11-30",
-      "excerpt": "저자는 자신을 학술지 편집자라고 밝히며 AI 에이전트로 PDF·도표·표·논의를 포함한 논문을 거의 매일 생성할 수 있게 되어 '논문 쓰기'가 더 이상 능력의 신호가 아니며 학술 출판이 근본적으로 붕괴·재편되고 있다고 주장합니다.",
-      "featured": false,
-      "new": true
-    },
-    {
       "title": "Linux 7.1",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -8550,6 +8602,19 @@
       "new": false
     },
     {
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "href": "./services/github-blog/2026-11-private-vulnerability-reporting-is-reshaping-open-source-security-on-git-dfe6a727.md",
+      "status": "published",
+      "score": 56.0,
+      "briefed_at": "2026-12-01",
+      "published_at": "2026-11-30",
+      "excerpt": "GitHub의 사적 취약점 보고(PVR) 사용이 급증해 2026년 1–8월에 85,520건이 접수됐고 PVR 활성 저장소는 약 1.9M에 이르렀다. 유지관리자의 트리아지 결정은 늘었지만 대기 보고서와 지연도 함께 확대됐다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "Coding expertise is going to collapse from AI reliance",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -8561,19 +8626,6 @@
       "excerpt": "저자는 AI 기반 코드 생성 도구가 개발자의 장기적 전문성 형성에 필요한 ‘마찰(friction)’을 없애 결과적으로 전문성 붕괴를 초래할 수 있다고 경고한다. 경험 많은 엔지니어들이 현재 모델의 최대 수혜자라는 관찰에서 출발해, LLM과 코파일럿류 도구를 효과적으로 활용하려면 이미 숙련된 판단력과 문제 해결 능력이 필…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
-      "service_key": "github-blog",
-      "service_name": "GitHub Blog",
-      "href": "./services/github-blog/2026-11-private-vulnerability-reporting-is-reshaping-open-source-security-on-git-dfe6a727.md",
-      "status": "published",
-      "score": 56.0,
-      "briefed_at": null,
-      "published_at": "2026-11-30",
-      "excerpt": "GitHub의 사적 취약점 보고(PVR) 사용이 급증해 2026년 1–8월에 85,520건이 접수됐고 PVR 활성 저장소는 약 1.9M에 이르렀다. 유지관리자의 트리아지 결정은 늘었지만 대기 보고서와 지연도 함께 확대됐다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "Steel Bank Common Lisp version 2.6.7",
@@ -9603,6 +9655,19 @@
       "new": false
     },
     {
+      "title": "How agents are reshaping software engineering",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-11-how-agents-are-reshaping-software-engineering-af6f245f.md",
+      "status": "published",
+      "score": 46.0,
+      "briefed_at": "2026-12-01",
+      "published_at": "2026-11-30",
+      "excerpt": "Google Antigravity가 Gemini 4 Neon·Hydrogen·Carbon과 Orchestrator, /swarm, Remote Agents를 결합해 장기·병렬 코딩·테스트 워크플로를 데스크톱 앱·CLI·IDE에서 지원하며, Orchestrator는 모델 간 동적 전환으로 작업을 19% 빠르게 완료하고 쿼…",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "We’re launching Humanity’s First Exam and a Kaggle hackathon to test LLM reliability.",
       "service_key": "google-blog",
       "service_name": "Google Blog",
@@ -9798,19 +9863,6 @@
       "new": false
     },
     {
-      "title": "How agents are reshaping software engineering",
-      "service_key": "google-blog",
-      "service_name": "Google Blog",
-      "href": "./services/google-blog/2026-11-how-agents-are-reshaping-software-engineering-af6f245f.md",
-      "status": "published",
-      "score": 46.0,
-      "briefed_at": null,
-      "published_at": "2026-11-30",
-      "excerpt": "Google Antigravity가 Gemini 4 Neon·Hydrogen·Carbon과 Orchestrator, /swarm, Remote Agents를 결합해 장기·병렬 코딩·테스트 워크플로를 데스크톱 앱·CLI·IDE에서 지원하며, Orchestrator는 모델 간 동적 전환으로 작업을 19% 빠르게 완료하고 쿼…",
-      "featured": false,
-      "new": true
-    },
-    {
       "title": "New AI tutor achieves 0.71-1.30 SD effect size in Dartmouth course [pdf]",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -9937,6 +9989,19 @@
       "briefed_at": "2026-07-07",
       "published_at": "2026-07-07",
       "excerpt": "미 캘리포니아 반덴버그 우주군 기지에서 세 대의 추가 FireSat 위성이 성공적으로 발사되며 FireSat 프로그램이 확장됐다. 이 프로그램은 비영리 단체 Earth Fire Alliance(EFA)가 주도하는 글로벌 이니셔티브로, 소방 기관이 산불이 번지기 전에 감지할 수 있도록 연속적인 관측을 제공하는 목적형 성층…",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-11-netomi-unlocks-the-agentic-web-for-the-enterprise-c342853d.md",
+      "status": "published",
+      "score": 44.0,
+      "briefed_at": "2026-12-01",
+      "published_at": "2026-11-30",
+      "excerpt": "Netomi는 OpenAI 모델로 작동하는 Agentic Digital Experience(ADX) Studio를 공개했다. 핵심은 **스트림 기반 런타임**, **그래프 구조 디지털 월드 모델**, **프라이밍(reasoning)**이며 GPT‑Live로 페이지 내 음성·대화 상호작용도 지원한다.",
       "featured": false,
       "new": false
     },
@@ -10422,19 +10487,6 @@
       "new": false
     },
     {
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "service_key": "openai-blog",
-      "service_name": "OpenAI Blog",
-      "href": "./services/openai-blog/2026-11-netomi-unlocks-the-agentic-web-for-the-enterprise-c342853d.md",
-      "status": "published",
-      "score": 44.0,
-      "briefed_at": null,
-      "published_at": "2026-11-30",
-      "excerpt": "Netomi는 OpenAI 모델로 작동하는 Agentic Digital Experience(ADX) Studio를 공개했다. 핵심은 **스트림 기반 런타임**, **그래프 구조 디지털 월드 모델**, **프라이밍(reasoning)**이며 GPT‑Live로 페이지 내 음성·대화 상호작용도 지원한다.",
-      "featured": false,
-      "new": true
-    },
-    {
       "title": "Research acceleration: The jagged frontier",
       "service_key": "openai-blog",
       "service_name": "OpenAI Blog",
@@ -10730,6 +10782,19 @@
       "briefed_at": "2026-06-15",
       "published_at": "2026-06-14",
       "excerpt": "피드 기준으로는 OpenAI가 2026-06-14자 공지로 ‘OpenAI Partner Network’를 출범하고 1억5천만 달러를 투자한다고 전합니다. 이 네트워크는 전 세계 파트너들이 기업용 AI의 채택, 배포, 전환을 가속화하도록 지원하기 위한 목적이라고 요약됩니다. 제공된 정보만 보면 대규모 자금 투입을 통한 파…",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "href": "./services/github-blog/2026-11-more-agents-fewer-blind-spots-inside-github-copilot-code-review-d62724b6.md",
+      "status": "published",
+      "score": 42.0,
+      "briefed_at": "2026-12-01",
+      "published_at": "2026-11-30",
+      "excerpt": "GitHub은 Copilot code review를 다중 독립 AI 리뷰어 조합과 에이전트 집계로 재설계하고, 최종 심사용 새 'Max' 티어를 도입했다. 모델 혼용으로 특정 가격대에서 치명적 버그 포착률이 개선됐고, 티어별 비용·지연·발견 수 차이를 제시했다.",
       "featured": false,
       "new": false
     },
@@ -11384,17 +11449,17 @@
       "new": false
     },
     {
-      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-      "service_key": "github-blog",
-      "service_name": "GitHub Blog",
-      "href": "./services/github-blog/2026-11-more-agents-fewer-blind-spots-inside-github-copilot-code-review-d62724b6.md",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-11-we-re-rolling-out-a-new-model-training-control-for-search-services-histo-2e598992.md",
       "status": "published",
-      "score": 42.0,
-      "briefed_at": null,
+      "score": 41.0,
+      "briefed_at": "2026-12-01",
       "published_at": "2026-11-30",
-      "excerpt": "GitHub은 Copilot code review를 다중 독립 AI 리뷰어 조합과 에이전트 집계로 재설계하고, 최종 심사용 새 'Max' 티어를 도입했다. 모델 혼용으로 특정 가격대에서 치명적 버그 포착률이 개선됐고, 티어별 비용·지연·발견 수 차이를 제시했다.",
+      "excerpt": "Google이 Search Services History에 대해 AI 모델 학습 참여를 선택해제(opt-out)할 수 있는 새 설정을 배포한다. 이 설정은 검색·지도·쇼핑 기록을 유지하면서 AI 학습에서 제외할 수 있게 해준다.",
       "featured": false,
-      "new": true
+      "new": false
     },
     {
       "title": "How to choose the next safe step in application modernization",
@@ -11865,15 +11930,15 @@
       "new": false
     },
     {
-      "title": "We're rolling out a new model training control for Search Services History.",
+      "title": "4 new updates in the Android 17 December release",
       "service_key": "google-blog",
       "service_name": "Google Blog",
-      "href": "./services/google-blog/2026-11-we-re-rolling-out-a-new-model-training-control-for-search-services-histo-2e598992.md",
+      "href": "./services/google-blog/2026-12-4-new-updates-in-the-android-17-december-release-52bae99b.md",
       "status": "published",
       "score": 41.0,
       "briefed_at": null,
-      "published_at": "2026-11-30",
-      "excerpt": "Google이 Search Services History에 대해 AI 모델 학습 참여를 선택해제(opt-out)할 수 있는 새 설정을 배포한다. 이 설정은 검색·지도·쇼핑 기록을 유지하면서 AI 학습에서 제외할 수 있게 해준다.",
+      "published_at": "2026-12-01",
+      "excerpt": "Android 17 12월 릴리스는 색상 슬라이더와 강도 옵션( natural/soft/bright/bold )으로 화면 개인화 범위를 넓히고, Auracast™ 음성 방송 프리뷰와 실시간 온디바이스 캡션·번역, Advanced Protection의 USB·Wi‑Fi 차단 등 새로운 보안·보청기 제어 기능을 추가합니다.",
       "featured": false,
       "new": true
     },
@@ -13256,6 +13321,19 @@
       "new": false
     },
     {
+      "title": "Bringing dots to more people in ChatGPT",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-12-bringing-dots-to-more-people-in-chatgpt-02aec8b5.md",
+      "status": "published",
+      "score": 39.0,
+      "briefed_at": null,
+      "published_at": "2026-12-02",
+      "excerpt": "OpenAI는 ‘dots’(지속적·사전대응 개인비서)를 전 세계 ChatGPT Plus와 여러 요금제로 확장하고 Enterprise 기본 활성화 및 결제·로그인 통합(1Password·ChatGPT Wallet), Slack·CarPlay·문자 연동 등 실사용 통합을 발표했다.",
+      "featured": false,
+      "new": true
+    },
+    {
       "title": "The future of the firm",
       "service_key": "openai-blog",
       "service_name": "OpenAI Blog",
@@ -13785,6 +13863,32 @@
       "briefed_at": "2026-06-13",
       "published_at": "2026-06-11",
       "excerpt": "피드 기준으로는 OpenAI가 Ona를 인수할 계획이라고 발표했습니다. 인수 목적은 Codex를 보강해 보안되고 지속적인 클라우드 환경을 제공하는 것으로 보입니다. 제공된 정보만 보면 이 변화는 장기 실행형 AI 에이전트를 기업 워크플로에 통합하는 것을 목표로 합니다. 구체적인 조건이나 일정은 피드에 포함되어 있지 않습…",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-12-openai-and-aws-expand-partnership-at-re-invent-0578a492.md",
+      "status": "published",
+      "score": 38.0,
+      "briefed_at": null,
+      "published_at": "2026-12-01",
+      "excerpt": "OpenAI와 AWS는 re:Invent에서 사이버용 Daybreak 모델을 Amazon Bedrock에 통합하고, 최대 2,500만 달러 규모의 AWS 크레딧(기업당 최대 5만 달러, 만료 2027-03-31)을 제공하며 AWS Continuum 연동과 공동 엔지니어링 프로그램을 발표했다.",
+      "featured": false,
+      "new": true
+    },
+    {
+      "title": "People must remain in control of the future",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-11-people-must-remain-in-control-of-the-future-ed36a6f6.md",
+      "status": "published",
+      "score": 37.0,
+      "briefed_at": "2026-12-01",
+      "published_at": "2026-11-30",
+      "excerpt": "OpenAI는 초지능의 능력을 사람과의 상대적 수준으로 '진화하는 제한'을 두고, 능력 임계값을 넘기려면 충분한 안전 장치 입증을 요구하는 **두 원칙**을 제안했다. 퍼플렉시티를 모델 IQ 근사치로 사용하고 첫 임계값은 '모니터 가능성'을 중심으로 삼겠다고 밝혔다.",
       "featured": false,
       "new": false
     },
@@ -14621,17 +14725,17 @@
       "new": false
     },
     {
-      "title": "People must remain in control of the future",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
       "service_key": "openai-blog",
       "service_name": "OpenAI Blog",
-      "href": "./services/openai-blog/2026-11-people-must-remain-in-control-of-the-future-ed36a6f6.md",
+      "href": "./services/openai-blog/2026-11-smart-biz-it-builds-a-cyber-coach-for-small-businesses-with-dots-a435f3dd.md",
       "status": "published",
-      "score": 37.0,
-      "briefed_at": null,
+      "score": 36.0,
+      "briefed_at": "2026-12-01",
       "published_at": "2026-11-30",
-      "excerpt": "OpenAI는 초지능의 능력을 사람과의 상대적 수준으로 '진화하는 제한'을 두고, 능력 임계값을 넘기려면 충분한 안전 장치 입증을 요구하는 **두 원칙**을 제안했다. 퍼플렉시티를 모델 IQ 근사치로 사용하고 첫 임계값은 '모니터 가능성'을 중심으로 삼겠다고 밝혔다.",
+      "excerpt": "OpenAI 블로그에 따르면 Smart Biz iT는 ChatGPT Business Premium의 'dot' Alfred를 치프 오브 스태프로 활용해 고객 작업과 SecuriNav 개발을 조율하고, 증거 수집과 결제 흐름 버그를 사전 포착해 베타 출시를 지원했다.",
       "featured": false,
-      "new": true
+      "new": false
     },
     {
       "title": "How Intentful uses dots to make more time for growth",
@@ -15674,19 +15778,6 @@
       "new": false
     },
     {
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "service_key": "openai-blog",
-      "service_name": "OpenAI Blog",
-      "href": "./services/openai-blog/2026-11-smart-biz-it-builds-a-cyber-coach-for-small-businesses-with-dots-a435f3dd.md",
-      "status": "published",
-      "score": 36.0,
-      "briefed_at": null,
-      "published_at": "2026-11-30",
-      "excerpt": "OpenAI 블로그에 따르면 Smart Biz iT는 ChatGPT Business Premium의 'dot' Alfred를 치프 오브 스태프로 활용해 고객 작업과 SecuriNav 개발을 조율하고, 증거 수집과 결제 흐름 버그를 사전 포착해 베타 출시를 지원했다.",
-      "featured": false,
-      "new": true
-    },
-    {
       "title": "Introducing Claude 3.5 Sonnet",
       "service_key": "anthropic-blog",
       "service_name": "Anthropic Blog",
@@ -16493,6 +16584,19 @@
       "new": false
     },
     {
+      "title": "Ask Family Link makes managing parental controls easier",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-12-ask-family-link-makes-managing-parental-controls-easier-78c71abb.md",
+      "status": "published",
+      "score": 35.0,
+      "briefed_at": null,
+      "published_at": "2026-12-01",
+      "excerpt": "Google이 Family Link 앱에 대화형 보조 'Ask Family Link'를 도입해 채팅으로 자녀의 사용 현황을 확인하고 기기 설정(예: 잠금, 다운타임, 보너스 시간)을 즉시 변경할 수 있게 했습니다. 미국(영어)에서 먼저 출시되며 Gemini로 동작하지만 스크린타임 데이터는 생성 AI 학습에 사용되지 않습…",
+      "featured": false,
+      "new": true
+    },
+    {
       "title": "Put Gemini to work for you",
       "service_key": "google-blog",
       "service_name": "Google Blog",
@@ -16779,6 +16883,19 @@
       "new": false
     },
     {
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-12-cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research-aefb1c92.md",
+      "status": "published",
+      "score": 34.0,
+      "briefed_at": null,
+      "published_at": "2026-12-01",
+      "excerpt": "Google DeepMind가 세포의 약물·유전자 반응을 예측하는 오픈 모델 CellGemma을 발표했다. **5.64억** 개 세포 상태로 학습했고, 소형화 설계로 단일 워크스테이션 GPU에서 대규모 가상 스크리닝과 실험실 검증(암세포의 GPNMB 증가 및 CAR T 감작)을 지원한다.",
+      "featured": false,
+      "new": true
+    },
+    {
       "title": "Holiday Extras is rethinking what it can build with Codex",
       "service_key": "openai-blog",
       "service_name": "OpenAI Blog",
@@ -16946,6 +17063,19 @@
       "excerpt": "피드 기준으로는 BBVA가 OpenAI와 협력해 ChatGPT Enterprise를 은행 핵심에 도입했고, 이를 100,000명 규모로 확장했다는 내용입니다. 제공된 정보만 보면 이 파트너십은 전 세계적으로 AI 기반 은행 혁신을 가속하는 목적을 강조합니다. 원문에서 구체적 도입 방식이나 운영·보안 세부사항은 확인이 필…",
       "featured": false,
       "new": false
+    },
+    {
+      "title": "6 tips to stay safe online and spot modern advertising scams",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-12-6-tips-to-stay-safe-online-and-spot-modern-advertising-scams-d20088f2.md",
+      "status": "published",
+      "score": 33.0,
+      "briefed_at": null,
+      "published_at": "2026-12-01",
+      "excerpt": "Google은 Gemini가 지난해 정책 위반 광고의 **99% 이상을 서비스 전 차단**했다고 밝히며, AI 사칭 인식·광고주 확인(My Ad Center·Ads Transparency Center)·의심광고 신고·패스키 사용 등 6가지 안전 수칙을 제시했습니다.",
+      "featured": false,
+      "new": true
     },
     {
       "title": "OpenAI and Cisco introduce Shirudo",

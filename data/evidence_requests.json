@@ -2915,13 +2915,13 @@
       ],
       "excluded_reason": null
     },
-    "status": "pending",
-    "attempts": 1,
-    "next_attempt_at": "2026-11-17T01:31:54.188627Z",
-    "last_failure": "access_denied",
-    "recovered_at": null,
-    "extraction_method": null,
-    "token_count": 0
+    "status": "ready",
+    "attempts": 2,
+    "next_attempt_at": "2026-12-06T17:12:55.244448Z",
+    "last_failure": null,
+    "recovered_at": "2026-12-02T17:12:55.244448Z",
+    "extraction_method": "precision",
+    "token_count": 5967
   },
   "https://openai.com/index/scaling-git-at-openai": {
     "candidate": {
@@ -2967,13 +2967,13 @@
       ],
       "excluded_reason": null
     },
-    "status": "pending",
-    "attempts": 1,
-    "next_attempt_at": "2026-11-17T01:31:54.188627Z",
-    "last_failure": "access_denied",
-    "recovered_at": null,
-    "extraction_method": null,
-    "token_count": 0
+    "status": "ready",
+    "attempts": 2,
+    "next_attempt_at": "2026-12-06T17:12:55.244448Z",
+    "last_failure": null,
+    "recovered_at": "2026-12-02T17:12:55.244448Z",
+    "extraction_method": "precision",
+    "token_count": 5907
   },
   "https://www.axios.com/2026/11/08/nvidia-ceo-jensen-huang-affair-email-to-company": {
     "candidate": {
@@ -4518,8 +4518,8 @@
       "excluded_reason": null
     },
     "status": "pending",
-    "attempts": 0,
-    "next_attempt_at": "2026-11-17T01:32:31.982081Z",
+    "attempts": 1,
+    "next_attempt_at": "2026-12-04T17:12:55.244448Z",
     "last_failure": "access_denied",
     "recovered_at": null,
     "extraction_method": null,
@@ -4570,13 +4570,13 @@
       ],
       "excluded_reason": null
     },
-    "status": "pending",
-    "attempts": 0,
-    "next_attempt_at": "2026-11-17T01:32:31.982081Z",
-    "last_failure": "access_denied",
-    "recovered_at": null,
-    "extraction_method": null,
-    "token_count": 0
+    "status": "ready",
+    "attempts": 1,
+    "next_attempt_at": "2026-12-04T17:12:55.244448Z",
+    "last_failure": null,
+    "recovered_at": "2026-12-02T17:12:55.244448Z",
+    "extraction_method": "precision",
+    "token_count": 3138
   },
   "https://openai.com/index/our-new-blog-for-science": {
     "candidate": {
@@ -4622,13 +4622,13 @@
       ],
       "excluded_reason": null
     },
-    "status": "pending",
-    "attempts": 0,
-    "next_attempt_at": "2026-11-17T01:32:31.982081Z",
-    "last_failure": "access_denied",
-    "recovered_at": null,
-    "extraction_method": null,
-    "token_count": 0
+    "status": "ready",
+    "attempts": 1,
+    "next_attempt_at": "2026-12-04T17:12:55.244448Z",
+    "last_failure": null,
+    "recovered_at": "2026-12-02T17:12:55.244448Z",
+    "extraction_method": "precision",
+    "token_count": 766
   },
   "https://www.cs.cmu.edu/learn": {
     "candidate": {
@@ -6364,6 +6364,64 @@
     "attempts": 0,
     "next_attempt_at": "2026-12-02T10:20:59.984230Z",
     "last_failure": "policy_rejected",
+    "recovered_at": null,
+    "extraction_method": null,
+    "token_count": 0
+  },
+  "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation": {
+    "candidate": {
+      "candidate_id": "hacker-news:e74771603d843f39",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "article": {
+        "source": "Hacker News",
+        "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+        "published_at": "2026-12-02T15:52:27Z",
+        "collected_at": "2026-12-02T17:12:50.977939Z",
+        "summary": "<p>Article URL: <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\">https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50730738\">https://news.ycombinator.com/item?id=50730738</a></p>\n<p>Points: 351</p>\n<p># Comments: 235</p>",
+        "authors": [
+          "intunderflow"
+        ],
+        "tags": [],
+        "metadata": {
+          "rss_rank": 4,
+          "hn_points": 351,
+          "hn_comments": 235,
+          "hn_comments_url": "https://news.ycombinator.com/item?id=50730738"
+        }
+      },
+      "normalized_url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation",
+      "url_hash": "e74771603d843f39ac7d85544ede84d5aec8e97f9b7ece4f86e643d04cda4abf",
+      "title_fingerprint": "nsa advises immediate transition to post quantum cryptography",
+      "feed_summary": "<p>Article URL: <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\">https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50730738\">https://news.ycombinator.com/item?id=50730738</a></p>\n<p>Points: 351</p>\n<p># Comments: 235</p>",
+      "suggested_doc_key": "2026-12-nsa-advises-immediate-transition-to-post-quantum-cryptography-e7477160",
+      "suggested_article_path": "docs/services/hacker-news/2026-12-nsa-advises-immediate-transition-to-post-quantum-cryptography-e7477160.md",
+      "candidate_score": 71.0,
+      "ranking_signals": {
+        "source_priority": 5,
+        "age_days": 0,
+        "freshness_score": 20.0,
+        "high_signal_count": 1,
+        "low_signal_count": 0,
+        "hn_points_score": 20.0,
+        "hn_comments_score": 15.0,
+        "rss_rank_score": 6.0
+      },
+      "ranking_reasons_ko": [
+        "서비스 기본 가중치 5점을 적용했습니다.",
+        "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+        "중요 키워드 1개를 감지해 가산했습니다.",
+        "Hacker News 점수 351점을 반응 신호로 반영했습니다.",
+        "Hacker News 댓글 235개를 토론 신호로 반영했습니다.",
+        "RSS 순위 4위를 우선순위 신호로 반영했습니다."
+      ],
+      "excluded_reason": null
+    },
+    "status": "pending",
+    "attempts": 0,
+    "next_attempt_at": "2026-12-03T17:12:55.243537Z",
+    "last_failure": "access_denied",
     "recovered_at": null,
     "extraction_method": null,
     "token_count": 0
