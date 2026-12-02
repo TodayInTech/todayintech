@@ -1,0 +1,314 @@
+{
+  "generated_at": "2026-12-02T17:12:42.765558+00:00",
+  "generated_for": "2026-12-02",
+  "stage": "preprocessing",
+  "status": "success",
+  "git_sha": "249fa15d0d483175d785a01f65ac55a4db38c846",
+  "github_run_id": "46932291931",
+  "service_count": 5,
+  "duration_ms": 8,
+  "raw_count": 120,
+  "candidate_count": 16,
+  "excluded_count": 104,
+  "step_metrics": [
+    {
+      "step_name": "validation",
+      "input_count": 0,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 0,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "url_normalization",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 2,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "candidate_identity",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 1,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "run_deduplication",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 0,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "briefed_article_filter",
+      "input_count": 120,
+      "output_count": 27,
+      "excluded_count": 93,
+      "duration_ms": 4,
+      "reason_counts": {
+        "already_briefed": 93
+      }
+    },
+    {
+      "step_name": "candidate_scoring",
+      "input_count": 27,
+      "output_count": 27,
+      "excluded_count": 0,
+      "duration_ms": 0,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "candidate_quality_gate",
+      "input_count": 27,
+      "output_count": 26,
+      "excluded_count": 1,
+      "duration_ms": 0,
+      "reason_counts": {
+        "low_quality": 1
+      }
+    },
+    {
+      "step_name": "candidate_limiting",
+      "input_count": 26,
+      "output_count": 16,
+      "excluded_count": 10,
+      "duration_ms": 0,
+      "reason_counts": {
+        "service_candidate_limit": 10
+      }
+    }
+  ],
+  "services": [
+    {
+      "service_key": "anthropic-blog",
+      "service_name": "Anthropic Blog",
+      "raw_count": 20,
+      "candidate_count": 0,
+      "excluded_count": 20,
+      "top_candidates": [],
+      "excluded_reasons": {
+        "already_briefed": 20
+      }
+    },
+    {
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "raw_count": 10,
+      "candidate_count": 0,
+      "excluded_count": 10,
+      "top_candidates": [],
+      "excluded_reasons": {
+        "already_briefed": 10
+      }
+    },
+    {
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "raw_count": 20,
+      "candidate_count": 4,
+      "excluded_count": 16,
+      "top_candidates": [
+        {
+          "candidate_id": "google-blog:52bae99b017f46c0",
+          "title": "4 new updates in the Android 17 December release",
+          "normalized_url": "https://blog.google/products-and-platforms/platforms/android/android-17-december-2026-release",
+          "url_hash": "52bae99b017f46c009b35b7dd3307f46b2e11a079610750e7eeb45b0c9d84291",
+          "suggested_doc_key": "2026-12-4-new-updates-in-the-android-17-december-release-52bae99b",
+          "suggested_article_path": "docs/services/google-blog/2026-12-4-new-updates-in-the-android-17-december-release-52bae99b.md",
+          "candidate_score": 41.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "RSS 순위 1위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "google-blog:78c71abb22e8c65f",
+          "title": "Ask Family Link makes managing parental controls easier",
+          "normalized_url": "https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls",
+          "url_hash": "78c71abb22e8c65f823ca4e9e147cef93647dd2a8f1000a59c0135adcc824b49",
+          "suggested_doc_key": "2026-12-ask-family-link-makes-managing-parental-controls-easier-78c71abb",
+          "suggested_article_path": "docs/services/google-blog/2026-12-ask-family-link-makes-managing-parental-controls-easier-78c71abb.md",
+          "candidate_score": 35.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "RSS 순위 2위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "google-blog:aefb1c9234289f7f",
+          "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+          "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma",
+          "url_hash": "aefb1c9234289f7ff7c5148a74bae923c4f74426f97bc97ba31cdad4cc8f658e",
+          "suggested_doc_key": "2026-12-cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research-aefb1c92",
+          "suggested_article_path": "docs/services/google-blog/2026-12-cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research-aefb1c92.md",
+          "candidate_score": 34.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "RSS 순위 3위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "google-blog:d20088f2053ef74b",
+          "title": "6 tips to stay safe online and spot modern advertising scams",
+          "normalized_url": "https://blog.google/products/ads-commerce/how-to-spot-scam-ads",
+          "url_hash": "d20088f2053ef74b38b3e6309a9b7b53c701fa126eb0d2699b4c14dba68c71e4",
+          "suggested_doc_key": "2026-12-6-tips-to-stay-safe-online-and-spot-modern-advertising-scams-d20088f2",
+          "suggested_article_path": "docs/services/google-blog/2026-12-6-tips-to-stay-safe-online-and-spot-modern-advertising-scams-d20088f2.md",
+          "candidate_score": 33.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "RSS 순위 4위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "already_briefed": 16
+      }
+    },
+    {
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "raw_count": 20,
+      "candidate_count": 10,
+      "excluded_count": 10,
+      "top_candidates": [
+        {
+          "candidate_id": "hacker-news:e74771603d843f39",
+          "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
+          "normalized_url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation",
+          "url_hash": "e74771603d843f39ac7d85544ede84d5aec8e97f9b7ece4f86e643d04cda4abf",
+          "suggested_doc_key": "2026-12-nsa-advises-immediate-transition-to-post-quantum-cryptography-e7477160",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-nsa-advises-immediate-transition-to-post-quantum-cryptography-e7477160.md",
+          "candidate_score": 71.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "Hacker News 점수 351점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 235개를 토론 신호로 반영했습니다.",
+            "RSS 순위 4위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:5602d635d71be48b",
+          "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+          "normalized_url": "https://deepmind.google/models/gemma/cellgemma",
+          "url_hash": "5602d635d71be48b1319fc8ec36e20dcd97eefbcdd6633b2c367454514b36850",
+          "suggested_doc_key": "2026-12-cellgemma-model-built-to-help-accelerate-discovery-of-new-cancer-therapi-5602d635",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-cellgemma-model-built-to-help-accelerate-discovery-of-new-cancer-therapi-5602d635.md",
+          "candidate_score": 70.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 2개를 감지해 가산했습니다.",
+            "Hacker News 점수 463점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 98개를 토론 신호로 반영했습니다.",
+            "RSS 순위 13위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:e9d4642a1f7c3555",
+          "title": "Code-driven AI illustrations are more useful than images from image models",
+          "normalized_url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+          "url_hash": "e9d4642a1f7c3555a5a6fbde81b844dba6d68f7a2d86340a428e40dfa8435358",
+          "suggested_doc_key": "2026-12-code-driven-ai-illustrations-are-more-useful-than-images-from-image-mode-e9d4642a",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-code-driven-ai-illustrations-are-more-useful-than-images-from-image-mode-e9d4642a.md",
+          "candidate_score": 65.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "Hacker News 점수 389점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 182개를 토론 신호로 반영했습니다.",
+            "RSS 순위 16위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:0cf6ad0d8f69882f",
+          "title": "Objections to \"AI\"",
+          "normalized_url": "https://eugenrochko.com/robots",
+          "url_hash": "0cf6ad0d8f69882f8727e4c8ff0b3be6f72b053d92f54d9d4436cb6b77bc874b",
+          "suggested_doc_key": "2026-12-objections-to-ai-0cf6ad0d",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-objections-to-ai-0cf6ad0d.md",
+          "candidate_score": 63.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 358점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 491개를 토론 신호로 반영했습니다.",
+            "RSS 순위 7위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:ebefef5f4d1fb6e5",
+          "title": "Don't Trust People Who Talk Like This",
+          "normalized_url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+          "url_hash": "ebefef5f4d1fb6e521c5850c68eb013ff92b3fc79dac2a25381d6981babf5ef3",
+          "suggested_doc_key": "2026-12-don-t-trust-people-who-talk-like-this-ebefef5f",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-don-t-trust-people-who-talk-like-this-ebefef5f.md",
+          "candidate_score": 61.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 574점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 253개를 토론 신호로 반영했습니다.",
+            "RSS 순위 9위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "service_candidate_limit": 10
+      }
+    },
+    {
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "raw_count": 50,
+      "candidate_count": 2,
+      "excluded_count": 48,
+      "top_candidates": [
+        {
+          "candidate_id": "openai-blog:02aec8b53abe4b23",
+          "title": "Bringing dots to more people in ChatGPT",
+          "normalized_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "url_hash": "02aec8b53abe4b2322f6e84cf3beb16ab4a8484d81fea958fd4b652c70698d3b",
+          "suggested_doc_key": "2026-12-bringing-dots-to-more-people-in-chatgpt-02aec8b5",
+          "suggested_article_path": "docs/services/openai-blog/2026-12-bringing-dots-to-more-people-in-chatgpt-02aec8b5.md",
+          "candidate_score": 39.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "RSS 순위 1위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "openai-blog:0578a492dd719d53",
+          "title": "OpenAI and AWS expand partnership at re:Invent",
+          "normalized_url": "https://openai.com/index/openai-aws-reinvent-2026",
+          "url_hash": "0578a492dd719d53474689d402ba623e79d85df83188781961e71fd8f4015862",
+          "suggested_doc_key": "2026-12-openai-and-aws-expand-partnership-at-re-invent-0578a492",
+          "suggested_article_path": "docs/services/openai-blog/2026-12-openai-and-aws-expand-partnership-at-re-invent-0578a492.md",
+          "candidate_score": 38.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "RSS 순위 2위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "already_briefed": 47,
+        "low_quality": 1
+      }
+    }
+  ]
+}
