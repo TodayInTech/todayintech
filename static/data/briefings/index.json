@@ -1,5 +1,5 @@
 {
-  "generated_for": "2026-12-02",
+  "generated_for": "2026-12-03",
   "services": {
     "anthropic-blog": "Anthropic Blog",
     "github-blog": "GitHub Blog",
@@ -230,6 +230,19 @@
       "new": false
     },
     {
+      "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-nsa-advises-immediate-transition-to-post-quantum-cryptography-e7477160.md",
+      "status": "published",
+      "score": 71.0,
+      "briefed_at": "2026-12-02",
+      "published_at": "2026-12-02",
+      "excerpt": "피드 기준으로는 NSA가 2026-12-02에 즉시 포스트-양자 암호(PQC)로 전환할 것을 권고했다고 나옵니다. 해당 보도는 Hacker News에서 높은 관심(351점·235댓글)을 받았습니다.",
+      "featured": true,
+      "new": false
+    },
+    {
       "title": "Claude Code now reads AGENTS.md if there is no Claude.md",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -243,19 +256,6 @@
       "new": false
     },
     {
-      "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
-      "service_key": "hacker-news",
-      "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-nsa-advises-immediate-transition-to-post-quantum-cryptography-e7477160.md",
-      "status": "published",
-      "score": 71.0,
-      "briefed_at": null,
-      "published_at": "2026-12-02",
-      "excerpt": "피드 기준으로는 NSA가 2026-12-02에 즉시 포스트-양자 암호(PQC)로 전환할 것을 권고했다고 나옵니다. 해당 보도는 Hacker News에서 높은 관심(351점·235댓글)을 받았습니다.",
-      "featured": true,
-      "new": true
-    },
-    {
       "title": "Zig v0.17.0",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -266,6 +266,19 @@
       "published_at": "2026-10-02",
       "excerpt": "Zig 0.17.0은 약 5개월 개발 주기, 206명의 기여자와 925개의 커밋을 묶어 공개된 주요 릴리스로서 빌드 시스템의 전면 개편과 Build Server Protocol 도입을 포함합니다. ELF 링커도 개선되어 x86_64-linux에서 증분 컴파일이 모두에게 동작할 것으로 기대된다는 점은 개발·빌드 반복 속도…",
       "featured": true,
+      "new": false
+    },
+    {
+      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-cellgemma-model-built-to-help-accelerate-discovery-of-new-cancer-therapi-5602d635.md",
+      "status": "published",
+      "score": 70.0,
+      "briefed_at": "2026-12-02",
+      "published_at": "2026-12-02",
+      "excerpt": "DeepMind의 CellGemma는 Gemma 4 E4B 기반의 소형 모델로, 약 2만 개 유전자 전용 토큰으로 각 세포를 'cell sentence'로 표현하고 약물 구조·단백질 네트워크를 결합해 치료 특이적 유전자 변화를 추출한다. 단일 워크스테이션 GPU에서 대규모 가상 스크리닝이 가능하며 32개 벤치마크에서 인…",
+      "featured": false,
       "new": false
     },
     {
@@ -425,19 +438,6 @@
       "new": false
     },
     {
-      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
-      "service_key": "hacker-news",
-      "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-cellgemma-model-built-to-help-accelerate-discovery-of-new-cancer-therapi-5602d635.md",
-      "status": "published",
-      "score": 70.0,
-      "briefed_at": null,
-      "published_at": "2026-12-02",
-      "excerpt": "DeepMind의 CellGemma는 Gemma 4 E4B 기반의 소형 모델로, 약 2만 개 유전자 전용 토큰으로 각 세포를 'cell sentence'로 표현하고 약물 구조·단백질 네트워크를 결합해 치료 특이적 유전자 변화를 추출한다. 단일 워크스테이션 GPU에서 대규모 가상 스크리닝이 가능하며 32개 벤치마크에서 인…",
-      "featured": false,
-      "new": true
-    },
-    {
       "title": "United Airlines bans AI agents from booking flights on behalf of travelers",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -514,6 +514,19 @@
       "excerpt": "피드 기준으로는 ‘Every new car sold in the European Union must include a driver monitoring camera’라는 제목의 기사가 제시되어 EU에서 판매되는 신차에 운전자 모니터링 카메라를 의무화하는 규제 변화에 관해 보도된 것으로 보입니다. 제공된 메타데이터에는 원문…",
       "featured": false,
       "new": false
+    },
+    {
+      "title": "Prelude 9B open European model",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-prelude-9b-open-european-model-30db554b.md",
+      "status": "published",
+      "score": 69.0,
+      "briefed_at": null,
+      "published_at": "2026-12-03",
+      "excerpt": "OpenEuroLLM이 **Prelude 9B** 베이스 모델과 사전/사후 애닐링 체크포인트, 학습 데이터·코드·로그·평가 결과를 Apache 2.0으로 공개했다. 1,024 GPUs로 약 **10조 토큰**을 학습했고, 4K에서 **256k 토큰**까지 컨텍스트를 확장했다.",
+      "featured": false,
+      "new": true
     },
     {
       "title": "Jack Dorsey launches Buzz to combine team chat, AI agents and Git hosting",
@@ -1474,6 +1487,19 @@
       "briefed_at": "2026-06-29",
       "published_at": "2026-06-29",
       "excerpt": "인터넷이 강력한 소통 도구임에도 불구하고 그 기반 인프라가 사용자 데이터 수집과 주의력 착취로 활용돼 왔다는 문제의식에서 출발한다는 점을 Human-Centered Computing Foundation(HCCF)이 제기한다. HCCF는 웹을 위한 대안적 아키텍처를 만들겠다는 비전을 제시하며, 인간 중심적 기술 원칙을 전…",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-code-driven-ai-illustrations-are-more-useful-than-images-from-image-mode-e9d4642a.md",
+      "status": "published",
+      "score": 65.0,
+      "briefed_at": "2026-12-02",
+      "published_at": "2026-12-02",
+      "excerpt": "Simon Willison은 2026년 하반기 공개된 최첨단 LLM들이 SVG·Blender 스크립트·HTML/CSS 등 코드를 생성해 이미지 요소를 직접 제어함으로써 포스터·다이어그램·게임 에셋 등에서 전통 이미지 모델보다 편집·재사용 측면에서 실무적 우위를 갖게 됐다고 분석했다.",
       "featured": false,
       "new": false
     },
@@ -2960,15 +2986,28 @@
       "new": false
     },
     {
-      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "title": "How Far Behind Are Open-Weight Models?",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-code-driven-ai-illustrations-are-more-useful-than-images-from-image-mode-e9d4642a.md",
+      "href": "./services/hacker-news/2026-12-how-far-behind-are-open-weight-models-6c54eaa1.md",
       "status": "published",
       "score": 65.0,
       "briefed_at": null,
-      "published_at": "2026-12-02",
-      "excerpt": "Simon Willison은 2026년 하반기 공개된 최첨단 LLM들이 SVG·Blender 스크립트·HTML/CSS 등 코드를 생성해 이미지 요소를 직접 제어함으로써 포스터·다이어그램·게임 에셋 등에서 전통 이미지 모델보다 편집·재사용 측면에서 실무적 우위를 갖게 됐다고 분석했다.",
+      "published_at": "2026-12-03",
+      "excerpt": "ModelForge의 인덱스 분석에서 2024년 5월~2026년 12월 기준 주요 오픈웨이트 릴리스는 출시 시점에 대체로 **2~6개월(약 64~175일)**의 성능 격차를 보였다. 예컨대 Kimi K3.1 Pro(337)는 Claude Fable 5.1보다 93일 뒤처졌고, Amazon Ergo(323)는 Claude…",
+      "featured": false,
+      "new": true
+    },
+    {
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-minimax-m4-an-open-weight-natively-multimodal-mixture-of-experts-moe-mod-5e91394e.md",
+      "status": "published",
+      "score": 65.0,
+      "briefed_at": null,
+      "published_at": "2026-12-03",
+      "excerpt": "MiniMax는 **2.74T** 파라미터의 오픈 웨이트 멀티모달 MoE 모델 'MiniMax‑M4'를 공개하며, **66B** 활성 파라미터·**1M** 토큰 컨텍스트와 MSA2·MFlashKV 기반 KV SSD 오프로드, RL용 scale-out-then-scale-in 및 MOPD를 소개했다.",
       "featured": false,
       "new": true
     },
@@ -3571,6 +3610,19 @@
       "new": false
     },
     {
+      "title": "Objections to \"AI\"",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-objections-to-ai-0cf6ad0d.md",
+      "status": "published",
+      "score": 63.0,
+      "briefed_at": "2026-12-02",
+      "published_at": "2026-12-02",
+      "excerpt": "저자는 'AI'라는 용어를 경계하며 대형언어모델(LLM)을 대상으로 저작권 침해·에너지 낭비·권력 집중·디지털 오염·기술 의존과 세대별 역량 저하 등을 윤리·개인·사회 관점에서 비판한다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -3805,15 +3857,15 @@
       "new": false
     },
     {
-      "title": "Objections to \"AI\"",
+      "title": "Rex is now available to everyone",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-objections-to-ai-0cf6ad0d.md",
+      "href": "./services/hacker-news/2026-12-rex-is-now-available-to-everyone-ca552eb6.md",
       "status": "published",
       "score": 63.0,
       "briefed_at": null,
-      "published_at": "2026-12-02",
-      "excerpt": "저자는 'AI'라는 용어를 경계하며 대형언어모델(LLM)을 대상으로 저작권 침해·에너지 낭비·권력 집중·디지털 오염·기술 의존과 세대별 역량 저하 등을 윤리·개인·사회 관점에서 비판한다.",
+      "published_at": "2026-12-03",
+      "excerpt": "Superlogical은 터미널 제품 **Rex의 대기자 명단을 제거**하고 누구나 다운로드 가능하게 공개했다. macOS 네이티브 앱·iPhone/iPad 클라이언트·Linux/Windows/FreeBSD용 Rex 서버, 자동화 가능한 CLI와 자체 멀티플렉싱 프로토콜을 제공하며 **무료·텔레메트리 없음**을 약속했다.",
       "featured": false,
       "new": true
     },
@@ -10487,6 +10539,19 @@
       "new": false
     },
     {
+      "title": "Introducing MedGemma 2: our most advanced open model for healthcare",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-12-introducing-medgemma-2-our-most-advanced-open-model-for-healthcare-2ea956b8.md",
+      "status": "published",
+      "score": 44.0,
+      "briefed_at": null,
+      "published_at": "2026-12-03",
+      "excerpt": "Google은 Gemma 4 기반의 의료용 오픈 모델 **MedGemma 2**를 공개했다. FHIR 연동·임상 점수 코드 생성·근거 인용 등 임상 워크플로 기능과 **26B(MoE, 추론 시 4B 활성화)**·**E4B(온디바이스)** 배포 옵션을 제공한다.",
+      "featured": false,
+      "new": true
+    },
+    {
       "title": "Research acceleration: The jagged frontier",
       "service_key": "openai-blog",
       "service_name": "OpenAI Blog",
@@ -11449,6 +11514,32 @@
       "new": false
     },
     {
+      "title": "How do you build securely when AI is writing more of the code?",
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "href": "./services/github-blog/2026-12-how-do-you-build-securely-when-ai-is-writing-more-of-the-code-85f785e2.md",
+      "status": "published",
+      "score": 42.0,
+      "briefed_at": null,
+      "published_at": "2026-12-02",
+      "excerpt": "GitHub은 AI가 더 많은 코드를 작성하는 환경에서 로컬 /security-review, CodeQL 기반 PR 검사와 AI Scanning, 리포지토리용 Standard AI Scan, 감사용 Deep Scan(private preview) 등 연계된 보안 검사·수정 워크플로를 제시했다. 2026년 1–10월 Gi…",
+      "featured": false,
+      "new": true
+    },
+    {
+      "title": "4 new updates in the Android 17 December release",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-12-4-new-updates-in-the-android-17-december-release-52bae99b.md",
+      "status": "published",
+      "score": 41.0,
+      "briefed_at": "2026-12-02",
+      "published_at": "2026-12-01",
+      "excerpt": "Android 17 12월 릴리스는 색상 슬라이더와 강도 옵션( natural/soft/bright/bold )으로 화면 개인화 범위를 넓히고, Auracast™ 음성 방송 프리뷰와 실시간 온디바이스 캡션·번역, Advanced Protection의 USB·Wi‑Fi 차단 등 새로운 보안·보청기 제어 기능을 추가합니다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "We're rolling out a new model training control for Search Services History.",
       "service_key": "google-blog",
       "service_name": "Google Blog",
@@ -11930,15 +12021,28 @@
       "new": false
     },
     {
-      "title": "4 new updates in the Android 17 December release",
-      "service_key": "google-blog",
-      "service_name": "Google Blog",
-      "href": "./services/google-blog/2026-12-4-new-updates-in-the-android-17-december-release-52bae99b.md",
+      "title": "The demand for frontier intelligence",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-12-the-demand-for-frontier-intelligence-b29cd02d.md",
       "status": "published",
       "score": 41.0,
       "briefed_at": null,
-      "published_at": "2026-12-01",
-      "excerpt": "Android 17 12월 릴리스는 색상 슬라이더와 강도 옵션( natural/soft/bright/bold )으로 화면 개인화 범위를 넓히고, Auracast™ 음성 방송 프리뷰와 실시간 온디바이스 캡션·번역, Advanced Protection의 USB·Wi‑Fi 차단 등 새로운 보안·보청기 제어 기능을 추가합니다.",
+      "published_at": "2026-12-02",
+      "excerpt": "OpenAI 연구에 따르면 GPT‑5.5(4월), GPT‑5.6(7월), GPT‑6(9월) 출시 이후 기업의 프론티어(reasoning) 모델 사용이 빠르게 늘어 활동 기업 사용자당 주별 프론티어 모델 요청이 4월20일~11월22일 사이에 **3.5배**, 전체 요청은 **1.4배** 증가했다. 기술 직군과 성능 향상이…",
+      "featured": false,
+      "new": true
+    },
+    {
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-12-how-godaddy-brings-openai-daybreak-into-everyday-security-work-29451cfa.md",
+      "status": "published",
+      "score": 41.0,
+      "briefed_at": null,
+      "published_at": "2026-12-02",
+      "excerpt": "GoDaddy는 OpenAI Daybreak의 Blue·Red 모델을 기반으로 AI 지원 침투테스트 플랫폼을 구축해 코드리뷰·취약점 분류·레드팀 테스트를 자동화하고 제품 출시 파이프라인에 보안 검사를 통합한다.",
       "featured": false,
       "new": true
     },
@@ -12381,6 +12485,32 @@
       "briefed_at": "2026-06-13",
       "published_at": "2026-06-13",
       "excerpt": "피드 기준으로는 Anthropic이 Claude Fable 5와 Claude Mythos 5를 발표했습니다. Claude Fable 5는 ‘Mythos‑class’ 모델로 일반 사용에 맞게 안전하게 설계되었다고 요약되어 있습니다. 제공된 정보만 보면 출시 사실과 안전성 강조가 핵심입니다. 기술적 세부사항이나 배포 방식…",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-12-introducing-mid-conversation-instructions-in-the-gemini-api-4346a676.md",
+      "status": "published",
+      "score": 40.0,
+      "briefed_at": null,
+      "published_at": "2026-12-03",
+      "excerpt": "Google은 Gemini API의 Interactions API에 미리보기로 'system_input'을 통한 mid-conversation 명령·도구 변경을 도입했다. 이전 대화 기록을 재처리하지 않고 규칙·도구를 추가·제거해 캐시 재사용과 비용·지연 절감이 가능하다.",
+      "featured": false,
+      "new": true
+    },
+    {
+      "title": "Bringing dots to more people in ChatGPT",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-12-bringing-dots-to-more-people-in-chatgpt-02aec8b5.md",
+      "status": "published",
+      "score": 39.0,
+      "briefed_at": "2026-12-02",
+      "published_at": "2026-12-02",
+      "excerpt": "OpenAI는 ‘dots’(지속적·사전대응 개인비서)를 전 세계 ChatGPT Plus와 여러 요금제로 확장하고 Enterprise 기본 활성화 및 결제·로그인 통합(1Password·ChatGPT Wallet), Slack·CarPlay·문자 연동 등 실사용 통합을 발표했다.",
       "featured": false,
       "new": false
     },
@@ -13321,17 +13451,30 @@
       "new": false
     },
     {
-      "title": "Bringing dots to more people in ChatGPT",
+      "title": "How we measure alignment",
       "service_key": "openai-blog",
       "service_name": "OpenAI Blog",
-      "href": "./services/openai-blog/2026-12-bringing-dots-to-more-people-in-chatgpt-02aec8b5.md",
+      "href": "./services/openai-blog/2026-12-how-we-measure-alignment-945434b7.md",
       "status": "published",
       "score": 39.0,
       "briefed_at": null,
-      "published_at": "2026-12-02",
-      "excerpt": "OpenAI는 ‘dots’(지속적·사전대응 개인비서)를 전 세계 ChatGPT Plus와 여러 요금제로 확장하고 Enterprise 기본 활성화 및 결제·로그인 통합(1Password·ChatGPT Wallet), Slack·CarPlay·문자 연동 등 실사용 통합을 발표했다.",
+      "published_at": "2026-12-03",
+      "excerpt": "OpenAI는 모델 정렬을 측정하기 위해 정적 평가, 훈련·배포 모니터링, 적대적 감사를 결합하는 **세 가지 접근법**을 제시했다. GPT‑6.2 평가 항목과 내부·감사 사례를 근거로 각 기법의 강점과 한계를 설명한다.",
       "featured": false,
       "new": true
+    },
+    {
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-12-openai-and-aws-expand-partnership-at-re-invent-0578a492.md",
+      "status": "published",
+      "score": 38.0,
+      "briefed_at": "2026-12-02",
+      "published_at": "2026-12-01",
+      "excerpt": "OpenAI와 AWS는 re:Invent에서 사이버용 Daybreak 모델을 Amazon Bedrock에 통합하고, 최대 2,500만 달러 규모의 AWS 크레딧(기업당 최대 5만 달러, 만료 2027-03-31)을 제공하며 AWS Continuum 연동과 공동 엔지니어링 프로그램을 발표했다.",
+      "featured": false,
+      "new": false
     },
     {
       "title": "The future of the firm",
@@ -13867,15 +14010,15 @@
       "new": false
     },
     {
-      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
       "service_key": "openai-blog",
       "service_name": "OpenAI Blog",
-      "href": "./services/openai-blog/2026-12-openai-and-aws-expand-partnership-at-re-invent-0578a492.md",
+      "href": "./services/openai-blog/2026-12-intuit-and-openai-build-nightfalcon-to-secure-complex-workflows-4cb875fa.md",
       "status": "published",
       "score": 38.0,
       "briefed_at": null,
-      "published_at": "2026-12-01",
-      "excerpt": "OpenAI와 AWS는 re:Invent에서 사이버용 Daybreak 모델을 Amazon Bedrock에 통합하고, 최대 2,500만 달러 규모의 AWS 크레딧(기업당 최대 5만 달러, 만료 2027-03-31)을 제공하며 AWS Continuum 연동과 공동 엔지니어링 프로그램을 발표했다.",
+      "published_at": "2026-12-03",
+      "excerpt": "Intuit와 OpenAI가 복수 서비스에 걸친 업무 흐름의 취약점을 자동으로 추적·분석하는 AI 보안검토 시스템 **NightFalcon**을 공동 개발해 오픈소스로 공개했다. Intuit는 내부 사용에서 **발견의 87%가 실제 취약점으로 확인돼 수정**됐다고 보고했다.",
       "featured": false,
       "new": true
     },
@@ -15778,6 +15921,45 @@
       "new": false
     },
     {
+      "title": "Try Pillowfort, an experimental game creation tool built with game creators",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-12-try-pillowfort-an-experimental-game-creation-tool-built-with-game-creato-45744e47.md",
+      "status": "published",
+      "score": 36.0,
+      "briefed_at": null,
+      "published_at": "2026-12-03",
+      "excerpt": "Google Labs가 Gemini 4 기반의 웹 캔버스 'Pillowfort'를 공개했다. 사용자는 스케치 업로드, 직접 캔버스 편집, 작품 리믹스, ZIP 내보내기 등을 통해 2D·3D 게임을 손쉽게 만들 수 있으며 업로드한 자산은 모델 학습에 사용되지 않는다. 우선 미국·인도·일본·멕시코·나이지리아·파키스탄·필리핀…",
+      "featured": false,
+      "new": true
+    },
+    {
+      "title": "See what 14 builders are making with Gemini 4 models",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-12-see-what-14-builders-are-making-with-gemini-4-models-d75d27e4.md",
+      "status": "published",
+      "score": 36.0,
+      "briefed_at": null,
+      "published_at": "2026-12-02",
+      "excerpt": "Google은 Gemini 4 계열(Neon, Hydrogen, Carbon) 세 모델을 소개하고, 빌더들이 3D·시뮬·게임·데이터 도구 등 다양한 프로젝트에 적용한 사례들과 각 모델의 이용 가능 플랫폼(예: Gemini API, AI Studio, Antigravity, Gemini 앱, Search, Gemini f…",
+      "featured": false,
+      "new": true
+    },
+    {
+      "title": "Ask Family Link makes managing parental controls easier",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-12-ask-family-link-makes-managing-parental-controls-easier-78c71abb.md",
+      "status": "published",
+      "score": 35.0,
+      "briefed_at": "2026-12-02",
+      "published_at": "2026-12-01",
+      "excerpt": "Google이 Family Link 앱에 대화형 보조 'Ask Family Link'를 도입해 채팅으로 자녀의 사용 현황을 확인하고 기기 설정(예: 잠금, 다운타임, 보너스 시간)을 즉시 변경할 수 있게 했습니다. 미국(영어)에서 먼저 출시되며 Gemini로 동작하지만 스크린타임 데이터는 생성 AI 학습에 사용되지 않습…",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "Introducing Claude 3.5 Sonnet",
       "service_key": "anthropic-blog",
       "service_name": "Anthropic Blog",
@@ -16584,17 +16766,17 @@
       "new": false
     },
     {
-      "title": "Ask Family Link makes managing parental controls easier",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
       "service_key": "google-blog",
       "service_name": "Google Blog",
-      "href": "./services/google-blog/2026-12-ask-family-link-makes-managing-parental-controls-easier-78c71abb.md",
+      "href": "./services/google-blog/2026-12-cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research-aefb1c92.md",
       "status": "published",
-      "score": 35.0,
-      "briefed_at": null,
+      "score": 34.0,
+      "briefed_at": "2026-12-02",
       "published_at": "2026-12-01",
-      "excerpt": "Google이 Family Link 앱에 대화형 보조 'Ask Family Link'를 도입해 채팅으로 자녀의 사용 현황을 확인하고 기기 설정(예: 잠금, 다운타임, 보너스 시간)을 즉시 변경할 수 있게 했습니다. 미국(영어)에서 먼저 출시되며 Gemini로 동작하지만 스크린타임 데이터는 생성 AI 학습에 사용되지 않습…",
+      "excerpt": "Google DeepMind가 세포의 약물·유전자 반응을 예측하는 오픈 모델 CellGemma을 발표했다. **5.64억** 개 세포 상태로 학습했고, 소형화 설계로 단일 워크스테이션 GPU에서 대규모 가상 스크리닝과 실험실 검증(암세포의 GPNMB 증가 및 CAR T 감작)을 지원한다.",
       "featured": false,
-      "new": true
+      "new": false
     },
     {
       "title": "Put Gemini to work for you",
@@ -16883,17 +17065,17 @@
       "new": false
     },
     {
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "title": "6 tips to stay safe online and spot modern advertising scams",
       "service_key": "google-blog",
       "service_name": "Google Blog",
-      "href": "./services/google-blog/2026-12-cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research-aefb1c92.md",
+      "href": "./services/google-blog/2026-12-6-tips-to-stay-safe-online-and-spot-modern-advertising-scams-d20088f2.md",
       "status": "published",
-      "score": 34.0,
-      "briefed_at": null,
+      "score": 33.0,
+      "briefed_at": "2026-12-02",
       "published_at": "2026-12-01",
-      "excerpt": "Google DeepMind가 세포의 약물·유전자 반응을 예측하는 오픈 모델 CellGemma을 발표했다. **5.64억** 개 세포 상태로 학습했고, 소형화 설계로 단일 워크스테이션 GPU에서 대규모 가상 스크리닝과 실험실 검증(암세포의 GPNMB 증가 및 CAR T 감작)을 지원한다.",
+      "excerpt": "Google은 Gemini가 지난해 정책 위반 광고의 **99% 이상을 서비스 전 차단**했다고 밝히며, AI 사칭 인식·광고주 확인(My Ad Center·Ads Transparency Center)·의심광고 신고·패스키 사용 등 6가지 안전 수칙을 제시했습니다.",
       "featured": false,
-      "new": true
+      "new": false
     },
     {
       "title": "Holiday Extras is rethinking what it can build with Codex",
@@ -17063,19 +17245,6 @@
       "excerpt": "피드 기준으로는 BBVA가 OpenAI와 협력해 ChatGPT Enterprise를 은행 핵심에 도입했고, 이를 100,000명 규모로 확장했다는 내용입니다. 제공된 정보만 보면 이 파트너십은 전 세계적으로 AI 기반 은행 혁신을 가속하는 목적을 강조합니다. 원문에서 구체적 도입 방식이나 운영·보안 세부사항은 확인이 필…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "6 tips to stay safe online and spot modern advertising scams",
-      "service_key": "google-blog",
-      "service_name": "Google Blog",
-      "href": "./services/google-blog/2026-12-6-tips-to-stay-safe-online-and-spot-modern-advertising-scams-d20088f2.md",
-      "status": "published",
-      "score": 33.0,
-      "briefed_at": null,
-      "published_at": "2026-12-01",
-      "excerpt": "Google은 Gemini가 지난해 정책 위반 광고의 **99% 이상을 서비스 전 차단**했다고 밝히며, AI 사칭 인식·광고주 확인(My Ad Center·Ads Transparency Center)·의심광고 신고·패스키 사용 등 6가지 안전 수칙을 제시했습니다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "OpenAI and Cisco introduce Shirudo",
@@ -18246,6 +18415,19 @@
       "excerpt": "피드 기준으로는 Anthropic이 타타 컨설턴시 서비스(TCS)와 파트너십을 발표했습니다. TCS는 전 세계 56개국의 약 50,000명 직원에게 Claude를 제공한다고 전해집니다. 제공된 정보만 보면 TCS는 금융, 의료, 공공 부문 등 규제가 많은 산업을 대상으로 Claude 기반 제품을 개발하고 Claude 파…",
       "featured": false,
       "new": false
+    },
+    {
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "service_key": "anthropic-blog",
+      "service_name": "Anthropic Blog",
+      "href": "./services/anthropic-blog/2026-12-joint-statement-on-transition-to-post-quantum-cryptography-f059aa0b.md",
+      "status": "published",
+      "score": 30.0,
+      "briefed_at": null,
+      "published_at": "2026-12-03",
+      "excerpt": "피드 기준으로는 Anthropic가 2026-12-03에 'Joint statement on transition to post-quantum cryptography'라는 공동성명을 게시한 사실이 확인됩니다. 본문은 제공되지 않아 성명 내용과 참여 주체 등 세부 사항은 확인되지 않습니다.",
+      "featured": false,
+      "new": true
     },
     {
       "title": "The King’s Trust and OpenAI launch £1m partnership",

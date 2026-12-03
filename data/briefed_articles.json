@@ -15270,6 +15270,146 @@
       "status": "published",
       "briefed_at": "2026-12-02T17:18:38.819380Z",
       "candidate_score": 38.0
+    },
+    "f059aa0bec0fcff542c012f46dc4d2b536ada0d97a5dbf638d89b037c1d4f117": {
+      "normalized_url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "title_fingerprint": "joint statement on transition to post quantum cryptography",
+      "service_key": "anthropic-blog",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "article_doc_path": "docs/services/anthropic-blog/2026-12-joint-statement-on-transition-to-post-quantum-cryptography-f059aa0b.md",
+      "status": "published",
+      "briefed_at": "2026-12-03T21:28:24.970715Z",
+      "candidate_score": 30.0
+    },
+    "85f785e2b7269ec7a4a1142e21814c86eaf95fda1a86633ae08a28610bda3ff5": {
+      "normalized_url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
+      "title_fingerprint": "how do you build securely when ai is writing more of the code",
+      "service_key": "github-blog",
+      "title": "How do you build securely when AI is writing more of the code?",
+      "article_doc_path": "docs/services/github-blog/2026-12-how-do-you-build-securely-when-ai-is-writing-more-of-the-code-85f785e2.md",
+      "status": "published",
+      "briefed_at": "2026-12-03T21:28:24.970763Z",
+      "candidate_score": 42.0
+    },
+    "2ea956b89775aa4a05c964ec2caf71e192199dbea2ed02c88bbc2fe6c1412b84": {
+      "normalized_url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2",
+      "title_fingerprint": "introducing medgemma 2 our most advanced open model for healthcare",
+      "service_key": "google-blog",
+      "title": "Introducing MedGemma 2: our most advanced open model for healthcare",
+      "article_doc_path": "docs/services/google-blog/2026-12-introducing-medgemma-2-our-most-advanced-open-model-for-healthcare-2ea956b8.md",
+      "status": "published",
+      "briefed_at": "2026-12-03T21:28:24.970778Z",
+      "candidate_score": 44.0
+    },
+    "4346a676d698d15a2edc9f10dac65bda9fb9b5ada2116ea13444a57c37c23cf5": {
+      "normalized_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "title_fingerprint": "introducing mid conversation instructions in the gemini api",
+      "service_key": "google-blog",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "article_doc_path": "docs/services/google-blog/2026-12-introducing-mid-conversation-instructions-in-the-gemini-api-4346a676.md",
+      "status": "published",
+      "briefed_at": "2026-12-03T21:28:24.970794Z",
+      "candidate_score": 40.0
+    },
+    "45744e479f0b4392f25898f3f443d7a691800fb50287dafa2e4d13768b970041": {
+      "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort",
+      "title_fingerprint": "try pillowfort an experimental game creation tool built with game creators",
+      "service_key": "google-blog",
+      "title": "Try Pillowfort, an experimental game creation tool built with game creators",
+      "article_doc_path": "docs/services/google-blog/2026-12-try-pillowfort-an-experimental-game-creation-tool-built-with-game-creato-45744e47.md",
+      "status": "published",
+      "briefed_at": "2026-12-03T21:28:24.970802Z",
+      "candidate_score": 36.0
+    },
+    "d75d27e44fe63040f9020d88282937652c6f36a29a922ca5b634c5bf2ebabd65": {
+      "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects",
+      "title_fingerprint": "see what 14 builders are making with gemini 4 models",
+      "service_key": "google-blog",
+      "title": "See what 14 builders are making with Gemini 4 models",
+      "article_doc_path": "docs/services/google-blog/2026-12-see-what-14-builders-are-making-with-gemini-4-models-d75d27e4.md",
+      "status": "published",
+      "briefed_at": "2026-12-03T21:28:24.970810Z",
+      "candidate_score": 36.0
+    },
+    "30db554b6557e91b52bf9a29b49c5572680f390ef77da6d4aa4fc39787c334b4": {
+      "normalized_url": "https://openeurollm.eu/blog/prelude-announcement",
+      "title_fingerprint": "prelude 9b open european model",
+      "service_key": "hacker-news",
+      "title": "Prelude 9B open European model",
+      "article_doc_path": "docs/services/hacker-news/2026-12-prelude-9b-open-european-model-30db554b.md",
+      "status": "published",
+      "briefed_at": "2026-12-03T21:28:24.970818Z",
+      "candidate_score": 69.0
+    },
+    "6c54eaa1795d28a12872dfdacb01a2d8357b7e62e29ab6bd989af4aa6ce43d4a": {
+      "normalized_url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "title_fingerprint": "how far behind are open weight models",
+      "service_key": "hacker-news",
+      "title": "How Far Behind Are Open-Weight Models?",
+      "article_doc_path": "docs/services/hacker-news/2026-12-how-far-behind-are-open-weight-models-6c54eaa1.md",
+      "status": "published",
+      "briefed_at": "2026-12-03T21:28:24.970829Z",
+      "candidate_score": 65.0
+    },
+    "5e91394e5e1853add675c59ebdad5f178174cfab92f5237d0caaf6dc28d5c665": {
+      "normalized_url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "title_fingerprint": "minimax m4 an open weight natively multimodal mixture of experts moe model",
+      "service_key": "hacker-news",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
+      "article_doc_path": "docs/services/hacker-news/2026-12-minimax-m4-an-open-weight-natively-multimodal-mixture-of-experts-moe-mod-5e91394e.md",
+      "status": "published",
+      "briefed_at": "2026-12-03T21:28:24.970837Z",
+      "candidate_score": 65.0
+    },
+    "ca552eb61db1724e31e601f947e000e796547de34eda059cd280b7ae556dff64": {
+      "normalized_url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "title_fingerprint": "rex is now available to everyone",
+      "service_key": "hacker-news",
+      "title": "Rex is now available to everyone",
+      "article_doc_path": "docs/services/hacker-news/2026-12-rex-is-now-available-to-everyone-ca552eb6.md",
+      "status": "published",
+      "briefed_at": "2026-12-03T21:28:24.970844Z",
+      "candidate_score": 63.0
+    },
+    "b29cd02dde08de0185ebe86362fc84a82688c9b09094687ddda67ea37241ce12": {
+      "normalized_url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "title_fingerprint": "the demand for frontier intelligence",
+      "service_key": "openai-blog",
+      "title": "The demand for frontier intelligence",
+      "article_doc_path": "docs/services/openai-blog/2026-12-the-demand-for-frontier-intelligence-b29cd02d.md",
+      "status": "published",
+      "briefed_at": "2026-12-03T21:28:24.970852Z",
+      "candidate_score": 41.0
+    },
+    "29451cfad35c65c6713a33b409421b06941857224277c024a75bdcf8b6cb0593": {
+      "normalized_url": "https://openai.com/business/customer-stories/godaddy",
+      "title_fingerprint": "how godaddy brings openai daybreak into everyday security work",
+      "service_key": "openai-blog",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "article_doc_path": "docs/services/openai-blog/2026-12-how-godaddy-brings-openai-daybreak-into-everyday-security-work-29451cfa.md",
+      "status": "published",
+      "briefed_at": "2026-12-03T21:28:24.970860Z",
+      "candidate_score": 41.0
+    },
+    "945434b71ed25cba06492454c20a04a83fa5c70b13ea6b04e232aaa014112c2d": {
+      "normalized_url": "https://openai.com/index/how-we-measure-alignment",
+      "title_fingerprint": "how we measure alignment",
+      "service_key": "openai-blog",
+      "title": "How we measure alignment",
+      "article_doc_path": "docs/services/openai-blog/2026-12-how-we-measure-alignment-945434b7.md",
+      "status": "published",
+      "briefed_at": "2026-12-03T21:28:24.970867Z",
+      "candidate_score": 39.0
+    },
+    "4cb875fa8c036c79f5f03afb81396bd8981a55c3ae73fd45c5c9816468601cdb": {
+      "normalized_url": "https://openai.com/business/customer-stories/intuit",
+      "title_fingerprint": "intuit and openai build nightfalcon to secure complex workflows",
+      "service_key": "openai-blog",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "article_doc_path": "docs/services/openai-blog/2026-12-intuit-and-openai-build-nightfalcon-to-secure-complex-workflows-4cb875fa.md",
+      "status": "published",
+      "briefed_at": "2026-12-03T21:28:24.970875Z",
+      "candidate_score": 38.0
     }
   }
 }

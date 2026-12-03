@@ -4680,8 +4680,8 @@
       "excluded_reason": null
     },
     "status": "pending",
-    "attempts": 0,
-    "next_attempt_at": "2026-11-18T04:18:11.825479Z",
+    "attempts": 1,
+    "next_attempt_at": "2026-12-05T21:18:33.878363Z",
     "last_failure": "title_mismatch",
     "recovered_at": null,
     "extraction_method": null,
@@ -4732,13 +4732,13 @@
       ],
       "excluded_reason": null
     },
-    "status": "pending",
-    "attempts": 0,
-    "next_attempt_at": "2026-11-18T04:18:11.825479Z",
-    "last_failure": "access_denied",
-    "recovered_at": null,
-    "extraction_method": null,
-    "token_count": 0
+    "status": "ready",
+    "attempts": 1,
+    "next_attempt_at": "2026-12-05T21:18:33.878363Z",
+    "last_failure": null,
+    "recovered_at": "2026-12-03T21:18:33.878363Z",
+    "extraction_method": "precision",
+    "token_count": 1053
   },
   "https://openai.com/index/our-first-phase-of-embedded-assessments": {
     "candidate": {
@@ -4785,13 +4785,13 @@
       ],
       "excluded_reason": null
     },
-    "status": "pending",
-    "attempts": 0,
-    "next_attempt_at": "2026-11-18T04:18:11.825479Z",
-    "last_failure": "access_denied",
-    "recovered_at": null,
-    "extraction_method": null,
-    "token_count": 0
+    "status": "ready",
+    "attempts": 1,
+    "next_attempt_at": "2026-12-05T21:18:33.878363Z",
+    "last_failure": null,
+    "recovered_at": "2026-12-03T21:18:33.878363Z",
+    "extraction_method": "precision",
+    "token_count": 2098
   },
   "https://openai.com/index/advancing-computer-use-for-healthcare-teams": {
     "candidate": {
@@ -4891,13 +4891,13 @@
       ],
       "excluded_reason": null
     },
-    "status": "pending",
-    "attempts": 0,
-    "next_attempt_at": "2026-11-18T04:18:11.825479Z",
-    "last_failure": "access_denied",
-    "recovered_at": null,
-    "extraction_method": null,
-    "token_count": 0
+    "status": "ready",
+    "attempts": 1,
+    "next_attempt_at": "2026-12-05T21:18:33.878363Z",
+    "last_failure": null,
+    "recovered_at": "2026-12-03T21:18:33.878363Z",
+    "extraction_method": "precision",
+    "token_count": 1857
   },
   "https://openai.com/index/introducing-gpt-6-2-astra-sol": {
     "candidate": {
@@ -4944,13 +4944,13 @@
       ],
       "excluded_reason": null
     },
-    "status": "pending",
-    "attempts": 0,
-    "next_attempt_at": "2026-11-19T03:16:58.693795Z",
-    "last_failure": "access_denied",
-    "recovered_at": null,
-    "extraction_method": null,
-    "token_count": 0
+    "status": "ready",
+    "attempts": 1,
+    "next_attempt_at": "2026-12-05T21:18:33.878363Z",
+    "last_failure": null,
+    "recovered_at": "2026-12-03T21:18:33.878363Z",
+    "extraction_method": "precision",
+    "token_count": 2748
   },
   "https://openai.com/index/astra-law-6-2": {
     "candidate": {
@@ -6422,6 +6422,55 @@
     "attempts": 0,
     "next_attempt_at": "2026-12-03T17:12:55.243537Z",
     "last_failure": "access_denied",
+    "recovered_at": null,
+    "extraction_method": null,
+    "token_count": 0
+  },
+  "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography": {
+    "candidate": {
+      "candidate_id": "anthropic-blog:f059aa0bec0fcff5",
+      "service_key": "anthropic-blog",
+      "service_name": "Anthropic Blog",
+      "article": {
+        "source": "Anthropic Blog",
+        "title": "Joint statement on transition to post-quantum cryptography",
+        "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+        "published_at": "2026-12-03T03:17:19.526000Z",
+        "collected_at": "2026-12-03T21:18:31.096489Z",
+        "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+        "authors": [],
+        "tags": [
+          "sitemap"
+        ],
+        "metadata": {}
+      },
+      "normalized_url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "url_hash": "f059aa0bec0fcff542c012f46dc4d2b536ada0d97a5dbf638d89b037c1d4f117",
+      "title_fingerprint": "joint statement on transition to post quantum cryptography",
+      "feed_summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+      "suggested_doc_key": "2026-12-joint-statement-on-transition-to-post-quantum-cryptography-f059aa0b",
+      "suggested_article_path": "docs/services/anthropic-blog/2026-12-joint-statement-on-transition-to-post-quantum-cryptography-f059aa0b.md",
+      "candidate_score": 30.0,
+      "ranking_signals": {
+        "source_priority": 10,
+        "age_days": 0,
+        "freshness_score": 20.0,
+        "high_signal_count": 0,
+        "low_signal_count": 0,
+        "hn_points_score": null,
+        "hn_comments_score": null,
+        "rss_rank_score": null
+      },
+      "ranking_reasons_ko": [
+        "서비스 기본 가중치 10점을 적용했습니다.",
+        "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다."
+      ],
+      "excluded_reason": null
+    },
+    "status": "pending",
+    "attempts": 0,
+    "next_attempt_at": "2026-12-04T21:18:33.877103Z",
+    "last_failure": "thin_content",
     "recovered_at": null,
     "extraction_method": null,
     "token_count": 0
