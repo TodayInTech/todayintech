@@ -1,0 +1,276 @@
+{
+  "generated_at": "2026-12-04T11:01:11.449049+00:00",
+  "generated_for": "2026-12-04",
+  "stage": "writer",
+  "status": "success",
+  "agent": "openai",
+  "git_sha": "92ff0b32a919b27fbb5e333c304dcc55a82c6eaa",
+  "github_run_id": "47320055785",
+  "decision_count": 12,
+  "decision_counts": {
+    "published": 12
+  },
+  "decisions": [
+    {
+      "candidate_id": "google-blog:b609acd62fea2333",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "title": "The latest AI news we announced in November 2026",
+      "normalized_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
+      "article_doc_path": "docs/services/google-blog/2026-12-the-latest-ai-news-we-announced-in-november-2026-b609acd6.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI",
+      "importance_level": "High",
+      "confidence_score": 0.92,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "공식 블로그 근거로 Gemini 4 계열(Neon/Carbon/Hydrogen)과 Genie 4·Gemini Omni 1.2 Flash 등 핵심 AI 모델과 기능, 스마트안경·TPU·AlphaGenome 2 같은 하드웨어·인프라 및 과학 응용 발표가 포함되어 있어 기술·개발자·제품 관점에서 가치가 높음.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002"
+      ],
+      "candidate_score": 34.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "google-blog:f72d1d4093660015",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "normalized_url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
+      "article_doc_path": "docs/services/google-blog/2026-12-3-gemini-holiday-trends-and-prompts-to-try-f72d1d40.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI",
+      "importance_level": "medium",
+      "confidence_score": 0.85,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "Google이 공개한 최근 비식별화 집계 데이터를 토대로 연말 사용자 패턴(선물·여행·요리 재료 대체)과 즉시 활용 가능한 프롬프트를 제시해 실무적 가치가 있어 게시합니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002"
+      ],
+      "candidate_score": 32.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "google-blog:29abd12de52c35a8",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "title": "Supporting the U.S. government's guidance on post-quantum cryptography",
+      "normalized_url": "https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement",
+      "article_doc_path": "docs/services/google-blog/2026-12-supporting-the-u-s-government-s-guidance-on-post-quantum-cryptography-29abd12d.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "보안/암호학",
+      "importance_level": "High",
+      "confidence_score": 0.9,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "Google이 미국 정부의 NIST 포스트퀀텀 암호화(PQC) 표준으로의 전환 권고를 공개적으로 지지하고, Amazon·Anthropic·Apple·Cloudflare·Microsoft·OpenAI·Oracle 등 주요 사업자들과 함께 성명을 냈습니다. Google은 2015년부터 전환을 주장해왔고 이행 일정을 **2029**로 앞당겼다고 밝혔으며, 모범 사례 공유와 파트너 지원을 약속해 업계 차원의 전환 압박과 조정 신호를 제공합니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 31.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "google-blog:8914fd3ef0b5b92c",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+      "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
+      "article_doc_path": "docs/services/google-blog/2026-12-introducing-gemini-4-live-and-gemini-4-live-translate-8914fd3e.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI 모델·제품",
+      "importance_level": "High",
+      "confidence_score": 0.88,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "Google의 공식 블로그 전문(전체 근거)이며, Gemini 4 Live 계열 모델의 지연시간·번역 품질 개선, 2,000개 이상의 음성 라이브러리, 프로액티브 비디오, 배포·개발자 접근 경로와 보안 장치(SynthID 등)를 포함한 실무적 영향이 명확해 기술 독자에게 가치가 높음.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002"
+      ],
+      "candidate_score": 29.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:949bc47968e5eb86",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "normalized_url": "https://blog.google/security/keeping-https-connections-safe-in-chrome",
+      "article_doc_path": "docs/services/hacker-news/2026-12-keeping-https-connections-safe-in-chrome-949bc479.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "웹 보안",
+      "importance_level": "High",
+      "confidence_score": 0.88,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "Chrome가 **2027년 3월 15일**부터 ECDSA P-256(secp256r1) 키를 신뢰하지 않기로 예고해 웹사이트 인증서·서버 키와 CA 운영에 실무적 영향을 주므로 Today in Tech 독자에게 중요합니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 69.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:838c23a05f14a2db",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "normalized_url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "article_doc_path": "docs/services/hacker-news/2026-12-openai-is-struggling-to-raise-capital-air-has-come-out-of-the-bubble-838c23a0.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI/Business",
+      "importance_level": "high",
+      "confidence_score": 0.78,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "Financial Times 보도를 근거로 OpenAI의 대규모 자금조달 실패·목표 축소와 구체적 재무수치(최근 분기 영업손실 등)가 확인되어 기술·투자 독자에게 중요하다고 판단.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 66.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:7e2258c27f963b23",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "I quit big tech to build with AI",
+      "normalized_url": "https://drawsolve.com/blog/building-with-ai",
+      "article_doc_path": "docs/services/hacker-news/2026-12-i-quit-big-tech-to-build-with-ai-7e2258c2.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "technology/AI",
+      "importance_level": "medium",
+      "confidence_score": 0.86,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "원문은 실무적 경험(단독 개발, 에이전트 중심 워크플로우, 모델 업그레이드가 기존 파이프라인을 빠르게 대체한 사례)을 구체적 수치와 모델 이름으로 제시해 기술 독자에게 유용한 교훈을 제공하므로 Today in Tech에 적절한 가치가 있다고 판단했습니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "feed_summary",
+        "chunk-0001",
+        "chunk-0002"
+      ],
+      "candidate_score": 66.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:479aad624a0c9377",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Qwen4-35B-A3B",
+      "normalized_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "article_doc_path": "docs/services/hacker-news/2026-12-qwen4-35b-a3b-479aad62.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "model-release",
+      "importance_level": "high",
+      "confidence_score": 0.9,
+      "summary_scope": "chunk_selection",
+      "publish_reason_ko": "선택된 근거(chunks)에 모델 아키텍처, 정확한 파라미터 수치, 네이티브 1,048,576 토큰 컨텍스트, MoE 구성, 배포·호환성 및 권장 샘플링/출력 설정 등 실무에 유의미한 기술 세부사항이 포함되어 있어 기술 독자용 브리핑 가치가 높습니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002",
+        "chunk-0003",
+        "chunk-0004"
+      ],
+      "candidate_score": 65.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "openai-blog:3e66faa090f5761e",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "normalized_url": "https://openai.com/business/customer-stories/pillsbury",
+      "article_doc_path": "docs/services/openai-blog/2026-12-pillsbury-is-rethinking-access-to-its-collective-legal-knowledge-3e66faa0.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "Legal AI / Knowledge Management",
+      "importance_level": "Medium",
+      "confidence_score": 0.85,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "원문은 Pillsbury의 Chief AI Officer Oz Benamram 발언과 사례를 바탕으로 **ChatGPT Enterprise를 활용해 로펌 내부의 누적된 계약 문구·사례를 찾아 비교하고, 출처를 연결해 변호사의 판단을 지원**하려는 구체적 시도를 설명합니다. 기술적 변화와 도입 조언(변화 설명, 고객 체감 확인) 등 실무적 시사점이 근거에 충분히 제시되어 있어 Today in Tech 독자에게 가치가 있습니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 37.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "openai-blog:cb268dfcb2ffdabc",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "normalized_url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "article_doc_path": "docs/services/openai-blog/2026-12-how-leave-a-nest-s-cio-caught-an-outdated-slide-with-his-dot-cb268dfc.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI 에이전트 도입 사례",
+      "importance_level": "보통",
+      "confidence_score": 0.9,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "근거 텍스트에 구체적 사례와 수치(2026-11-10 기준 44개 활성 도트, 슬라이드 오류 포착, Slack 내 일일 사용량 게시 및 한도 변경 워크플로 등)가 명시되어 있어 조직 내 AI 에이전트 적용 방식과 실무적 영향을 독자에게 분명히 전달할 수 있음.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 34.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "openai-blog:b0b0d8a03e09294c",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "title": "Momentic builds software tests that adapt as products change",
+      "normalized_url": "https://openai.com/business/customer-stories/momentic",
+      "article_doc_path": "docs/services/openai-blog/2026-12-momentic-builds-software-tests-that-adapt-as-products-change-b0b0d8a0.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI/테스트 자동화",
+      "importance_level": "Medium-High",
+      "confidence_score": 0.82,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "근거 문서에 제품 작동 방식, 사용 모델(GPT‑6.2 Sol·GPT‑6 Luna), 핵심 성능 지표(커밋·세션·테스트 수)와 QA Bench 비교(4.6배) 등 확인 가능한 기술적·수치적 근거가 포함되어 있어 기술 독자에게 유용한 정보가 제공됩니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002"
+      ],
+      "candidate_score": 34.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "openai-blog:1e64b36b869d8d72",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "normalized_url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "article_doc_path": "docs/services/openai-blog/2026-12-openai-and-salesforce-expand-partnership-to-bring-salesforce-workflows-t-1e64b36b.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "Company",
+      "importance_level": "Medium",
+      "confidence_score": 0.9,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "근거 문서가 OpenAI와 Salesforce의 파트너십 확대, 기능 추가(강화된 Salesforce 플러그인 베타, dots 통합, ChatGPT Enterprise와 Codex의 Salesforce 내부 배포), 보안 프로그램(Daybreak) 참여, 관리자·권한 제어 등 실무적 의미가 분명히 포함되어 있어 기술 독자에게 유의미한 변화를 전달할 가치가 있습니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 33.0,
+      "error_message": null
+    }
+  ]
+}

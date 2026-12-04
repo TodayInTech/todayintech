@@ -1,0 +1,360 @@
+{
+  "generated_at": "2026-12-04T10:54:28.662519+00:00",
+  "generated_for": "2026-12-04",
+  "stage": "preprocessing",
+  "status": "success",
+  "git_sha": "92ff0b32a919b27fbb5e333c304dcc55a82c6eaa",
+  "github_run_id": "47320055785",
+  "service_count": 5,
+  "duration_ms": 14,
+  "raw_count": 120,
+  "candidate_count": 19,
+  "excluded_count": 101,
+  "step_metrics": [
+    {
+      "step_name": "validation",
+      "input_count": 0,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 1,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "url_normalization",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 3,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "candidate_identity",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 2,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "run_deduplication",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 0,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "briefed_article_filter",
+      "input_count": 120,
+      "output_count": 29,
+      "excluded_count": 91,
+      "duration_ms": 7,
+      "reason_counts": {
+        "already_briefed": 91
+      }
+    },
+    {
+      "step_name": "candidate_scoring",
+      "input_count": 29,
+      "output_count": 29,
+      "excluded_count": 0,
+      "duration_ms": 1,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "candidate_quality_gate",
+      "input_count": 29,
+      "output_count": 28,
+      "excluded_count": 1,
+      "duration_ms": 0,
+      "reason_counts": {
+        "low_quality": 1
+      }
+    },
+    {
+      "step_name": "candidate_limiting",
+      "input_count": 28,
+      "output_count": 19,
+      "excluded_count": 9,
+      "duration_ms": 0,
+      "reason_counts": {
+        "service_candidate_limit": 9
+      }
+    }
+  ],
+  "services": [
+    {
+      "service_key": "anthropic-blog",
+      "service_name": "Anthropic Blog",
+      "raw_count": 20,
+      "candidate_count": 0,
+      "excluded_count": 20,
+      "top_candidates": [],
+      "excluded_reasons": {
+        "already_briefed": 20
+      }
+    },
+    {
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "raw_count": 10,
+      "candidate_count": 0,
+      "excluded_count": 10,
+      "top_candidates": [],
+      "excluded_reasons": {
+        "already_briefed": 10
+      }
+    },
+    {
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "raw_count": 20,
+      "candidate_count": 4,
+      "excluded_count": 16,
+      "top_candidates": [
+        {
+          "candidate_id": "google-blog:b609acd62fea2333",
+          "title": "The latest AI news we announced in November 2026",
+          "normalized_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
+          "url_hash": "b609acd62fea23332e1abb6e9b3f7b6103af7879d858d7cfcab28486c4fc9ef6",
+          "suggested_doc_key": "2026-12-the-latest-ai-news-we-announced-in-november-2026-b609acd6",
+          "suggested_article_path": "docs/services/google-blog/2026-12-the-latest-ai-news-we-announced-in-november-2026-b609acd6.md",
+          "candidate_score": 34.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "RSS 순위 3위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "google-blog:f72d1d4093660015",
+          "title": "3 Gemini holiday trends — and prompts to try",
+          "normalized_url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
+          "url_hash": "f72d1d409366001528230d6164e7e9f0bd3e202e04acb7ebe55cb5486d906bc1",
+          "suggested_doc_key": "2026-12-3-gemini-holiday-trends-and-prompts-to-try-f72d1d40",
+          "suggested_article_path": "docs/services/google-blog/2026-12-3-gemini-holiday-trends-and-prompts-to-try-f72d1d40.md",
+          "candidate_score": 32.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "RSS 순위 5위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "google-blog:29abd12de52c35a8",
+          "title": "Supporting the U.S. government's guidance on post-quantum cryptography",
+          "normalized_url": "https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement",
+          "url_hash": "29abd12de52c35a882b2083b44aa45c78f55914bcbad01b9f65b5a3cff8169d6",
+          "suggested_doc_key": "2026-12-supporting-the-u-s-government-s-guidance-on-post-quantum-cryptography-29abd12d",
+          "suggested_article_path": "docs/services/google-blog/2026-12-supporting-the-u-s-government-s-guidance-on-post-quantum-cryptography-29abd12d.md",
+          "candidate_score": 31.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "RSS 순위 6위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "google-blog:8914fd3ef0b5b92c",
+          "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+          "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
+          "url_hash": "8914fd3ef0b5b92c874419157f705bb1424db4245a5b2a98d18db9763039e5a6",
+          "suggested_doc_key": "2026-12-introducing-gemini-4-live-and-gemini-4-live-translate-8914fd3e",
+          "suggested_article_path": "docs/services/google-blog/2026-12-introducing-gemini-4-live-and-gemini-4-live-translate-8914fd3e.md",
+          "candidate_score": 29.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 1일이 지난 글로 최신성 19점을 반영했습니다.",
+            "RSS 순위 7위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "already_briefed": 16
+      }
+    },
+    {
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "raw_count": 20,
+      "candidate_count": 10,
+      "excluded_count": 10,
+      "top_candidates": [
+        {
+          "candidate_id": "hacker-news:949bc47968e5eb86",
+          "title": "Keeping HTTPS Connections Safe in Chrome",
+          "normalized_url": "https://blog.google/security/keeping-https-connections-safe-in-chrome",
+          "url_hash": "949bc47968e5eb862461689d2b14e08549804f06b452ae553ed3e8a6b0c32f51",
+          "suggested_doc_key": "2026-12-keeping-https-connections-safe-in-chrome-949bc479",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-keeping-https-connections-safe-in-chrome-949bc479.md",
+          "candidate_score": 69.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "Hacker News 점수 261점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 142개를 토론 신호로 반영했습니다.",
+            "RSS 순위 6위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:838c23a05f14a2db",
+          "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+          "normalized_url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+          "url_hash": "838c23a05f14a2dbca596f3ae4597e51cce790cd67175101adb93150e36c71db",
+          "suggested_doc_key": "2026-12-openai-is-struggling-to-raise-capital-air-has-come-out-of-the-bubble-838c23a0",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-openai-is-struggling-to-raise-capital-air-has-come-out-of-the-bubble-838c23a0.md",
+          "candidate_score": 66.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "Hacker News 점수 224점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 188개를 토론 신호로 반영했습니다.",
+            "RSS 순위 9위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:7e2258c27f963b23",
+          "title": "I quit big tech to build with AI",
+          "normalized_url": "https://drawsolve.com/blog/building-with-ai",
+          "url_hash": "7e2258c27f963b23ff51067fcbdbc471bfff9c92b4451af5b2ac670260cf9828",
+          "suggested_doc_key": "2026-12-i-quit-big-tech-to-build-with-ai-7e2258c2",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-i-quit-big-tech-to-build-with-ai-7e2258c2.md",
+          "candidate_score": 66.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 2개를 감지해 가산했습니다.",
+            "낮은 신호 키워드 1개를 감지해 감점했습니다.",
+            "Hacker News 점수 609점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 295개를 토론 신호로 반영했습니다.",
+            "RSS 순위 12위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:479aad624a0c9377",
+          "title": "Qwen4-35B-A3B",
+          "normalized_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "url_hash": "479aad624a0c93775df344964a17a634475ed1ff97360cab49b8bf453acf18b4",
+          "suggested_doc_key": "2026-12-qwen4-35b-a3b-479aad62",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-qwen4-35b-a3b-479aad62.md",
+          "candidate_score": 65.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "Hacker News 점수 730점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 165개를 토론 신호로 반영했습니다.",
+            "RSS 순위 10위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:3c4256a50864bb4b",
+          "title": "Jensen Huang’s defiant approach during appearance before Senate committee",
+          "normalized_url": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
+          "url_hash": "3c4256a50864bb4b9732aeda024965df98b70563ac9f407582781d0521358345",
+          "suggested_doc_key": "2026-12-jensen-huang-s-defiant-approach-during-appearance-before-senate-committe-3c4256a5",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-jensen-huang-s-defiant-approach-during-appearance-before-senate-committe-3c4256a5.md",
+          "candidate_score": 65.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "Hacker News 점수 235점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 658개를 토론 신호로 반영했습니다.",
+            "RSS 순위 13위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "already_briefed": 1,
+        "service_candidate_limit": 9
+      }
+    },
+    {
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "raw_count": 50,
+      "candidate_count": 5,
+      "excluded_count": 45,
+      "top_candidates": [
+        {
+          "candidate_id": "openai-blog:3e66faa090f5761e",
+          "title": "Pillsbury is rethinking access to its collective legal knowledge",
+          "normalized_url": "https://openai.com/business/customer-stories/pillsbury",
+          "url_hash": "3e66faa090f5761e701ab1de0943cbdccb6b2117982180393f682c6538926cf4",
+          "suggested_doc_key": "2026-12-pillsbury-is-rethinking-access-to-its-collective-legal-knowledge-3e66faa0",
+          "suggested_article_path": "docs/services/openai-blog/2026-12-pillsbury-is-rethinking-access-to-its-collective-legal-knowledge-3e66faa0.md",
+          "candidate_score": 37.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "RSS 순위 3위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "openai-blog:cb268dfcb2ffdabc",
+          "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+          "normalized_url": "https://openai.com/business/customer-stories/leave-a-nest",
+          "url_hash": "cb268dfcb2ffdabc133d69ee29f2a7d3edab069083c25f7f1d095719ebf8d1f6",
+          "suggested_doc_key": "2026-12-how-leave-a-nest-s-cio-caught-an-outdated-slide-with-his-dot-cb268dfc",
+          "suggested_article_path": "docs/services/openai-blog/2026-12-how-leave-a-nest-s-cio-caught-an-outdated-slide-with-his-dot-cb268dfc.md",
+          "candidate_score": 34.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 1일이 지난 글로 최신성 19점을 반영했습니다.",
+            "RSS 순위 5위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "openai-blog:b0b0d8a03e09294c",
+          "title": "Momentic builds software tests that adapt as products change",
+          "normalized_url": "https://openai.com/business/customer-stories/momentic",
+          "url_hash": "b0b0d8a03e09294cc39e6c1f7c5ee04a7579bbad3131b10ecbdb5ce99a6814ed",
+          "suggested_doc_key": "2026-12-momentic-builds-software-tests-that-adapt-as-products-change-b0b0d8a0",
+          "suggested_article_path": "docs/services/openai-blog/2026-12-momentic-builds-software-tests-that-adapt-as-products-change-b0b0d8a0.md",
+          "candidate_score": 34.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 2일이 지난 글로 최신성 18점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "RSS 순위 9위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "openai-blog:1e64b36b869d8d72",
+          "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+          "normalized_url": "https://openai.com/index/expanding-our-salesforce-partnership",
+          "url_hash": "1e64b36b869d8d72f4a236f7fb42e5a23aafe91926bf8e687db3eee8e069fa2d",
+          "suggested_doc_key": "2026-12-openai-and-salesforce-expand-partnership-to-bring-salesforce-workflows-t-1e64b36b",
+          "suggested_article_path": "docs/services/openai-blog/2026-12-openai-and-salesforce-expand-partnership-to-bring-salesforce-workflows-t-1e64b36b.md",
+          "candidate_score": 33.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 1일이 지난 글로 최신성 19점을 반영했습니다.",
+            "RSS 순위 6위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "openai-blog:5bd1befd09e03063",
+          "title": "Joint statement on transition to post-quantum cryptography",
+          "normalized_url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+          "url_hash": "5bd1befd09e03063d77ca0e1ad7f19077b0e3f78c3957ff50d7bbaa9b7ad3cc4",
+          "suggested_doc_key": "2026-12-joint-statement-on-transition-to-post-quantum-cryptography-5bd1befd",
+          "suggested_article_path": "docs/services/openai-blog/2026-12-joint-statement-on-transition-to-post-quantum-cryptography-5bd1befd.md",
+          "candidate_score": 32.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 1일이 지난 글로 최신성 19점을 반영했습니다.",
+            "RSS 순위 7위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "already_briefed": 44,
+        "low_quality": 1
+      }
+    }
+  ]
+}
