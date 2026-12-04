@@ -15410,6 +15410,126 @@
       "status": "published",
       "briefed_at": "2026-12-03T21:28:24.970875Z",
       "candidate_score": 38.0
+    },
+    "b609acd62fea23332e1abb6e9b3f7b6103af7879d858d7cfcab28486c4fc9ef6": {
+      "normalized_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
+      "title_fingerprint": "the latest ai news we announced in november 2026",
+      "service_key": "google-blog",
+      "title": "The latest AI news we announced in November 2026",
+      "article_doc_path": "docs/services/google-blog/2026-12-the-latest-ai-news-we-announced-in-november-2026-b609acd6.md",
+      "status": "published",
+      "briefed_at": "2026-12-04T11:01:10.964873Z",
+      "candidate_score": 34.0
+    },
+    "f72d1d409366001528230d6164e7e9f0bd3e202e04acb7ebe55cb5486d906bc1": {
+      "normalized_url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
+      "title_fingerprint": "3 gemini holiday trends and prompts to try",
+      "service_key": "google-blog",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "article_doc_path": "docs/services/google-blog/2026-12-3-gemini-holiday-trends-and-prompts-to-try-f72d1d40.md",
+      "status": "published",
+      "briefed_at": "2026-12-04T11:01:10.964929Z",
+      "candidate_score": 32.0
+    },
+    "29abd12de52c35a882b2083b44aa45c78f55914bcbad01b9f65b5a3cff8169d6": {
+      "normalized_url": "https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement",
+      "title_fingerprint": "supporting the u s government s guidance on post quantum cryptography",
+      "service_key": "google-blog",
+      "title": "Supporting the U.S. government's guidance on post-quantum cryptography",
+      "article_doc_path": "docs/services/google-blog/2026-12-supporting-the-u-s-government-s-guidance-on-post-quantum-cryptography-29abd12d.md",
+      "status": "published",
+      "briefed_at": "2026-12-04T11:01:10.964944Z",
+      "candidate_score": 31.0
+    },
+    "8914fd3ef0b5b92c874419157f705bb1424db4245a5b2a98d18db9763039e5a6": {
+      "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
+      "title_fingerprint": "introducing gemini 4 live and gemini 4 live translate",
+      "service_key": "google-blog",
+      "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+      "article_doc_path": "docs/services/google-blog/2026-12-introducing-gemini-4-live-and-gemini-4-live-translate-8914fd3e.md",
+      "status": "published",
+      "briefed_at": "2026-12-04T11:01:10.964951Z",
+      "candidate_score": 29.0
+    },
+    "949bc47968e5eb862461689d2b14e08549804f06b452ae553ed3e8a6b0c32f51": {
+      "normalized_url": "https://blog.google/security/keeping-https-connections-safe-in-chrome",
+      "title_fingerprint": "keeping https connections safe in chrome",
+      "service_key": "hacker-news",
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "article_doc_path": "docs/services/hacker-news/2026-12-keeping-https-connections-safe-in-chrome-949bc479.md",
+      "status": "published",
+      "briefed_at": "2026-12-04T11:01:10.964957Z",
+      "candidate_score": 69.0
+    },
+    "838c23a05f14a2dbca596f3ae4597e51cce790cd67175101adb93150e36c71db": {
+      "normalized_url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "title_fingerprint": "openai is struggling to raise capital air has come out of the bubble",
+      "service_key": "hacker-news",
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "article_doc_path": "docs/services/hacker-news/2026-12-openai-is-struggling-to-raise-capital-air-has-come-out-of-the-bubble-838c23a0.md",
+      "status": "published",
+      "briefed_at": "2026-12-04T11:01:10.964963Z",
+      "candidate_score": 66.0
+    },
+    "7e2258c27f963b23ff51067fcbdbc471bfff9c92b4451af5b2ac670260cf9828": {
+      "normalized_url": "https://drawsolve.com/blog/building-with-ai",
+      "title_fingerprint": "i quit big tech to build with ai",
+      "service_key": "hacker-news",
+      "title": "I quit big tech to build with AI",
+      "article_doc_path": "docs/services/hacker-news/2026-12-i-quit-big-tech-to-build-with-ai-7e2258c2.md",
+      "status": "published",
+      "briefed_at": "2026-12-04T11:01:10.964970Z",
+      "candidate_score": 66.0
+    },
+    "479aad624a0c93775df344964a17a634475ed1ff97360cab49b8bf453acf18b4": {
+      "normalized_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "title_fingerprint": "qwen4 35b a3b",
+      "service_key": "hacker-news",
+      "title": "Qwen4-35B-A3B",
+      "article_doc_path": "docs/services/hacker-news/2026-12-qwen4-35b-a3b-479aad62.md",
+      "status": "published",
+      "briefed_at": "2026-12-04T11:01:10.964975Z",
+      "candidate_score": 65.0
+    },
+    "3e66faa090f5761e701ab1de0943cbdccb6b2117982180393f682c6538926cf4": {
+      "normalized_url": "https://openai.com/business/customer-stories/pillsbury",
+      "title_fingerprint": "pillsbury is rethinking access to its collective legal knowledge",
+      "service_key": "openai-blog",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "article_doc_path": "docs/services/openai-blog/2026-12-pillsbury-is-rethinking-access-to-its-collective-legal-knowledge-3e66faa0.md",
+      "status": "published",
+      "briefed_at": "2026-12-04T11:01:10.964980Z",
+      "candidate_score": 37.0
+    },
+    "cb268dfcb2ffdabc133d69ee29f2a7d3edab069083c25f7f1d095719ebf8d1f6": {
+      "normalized_url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "title_fingerprint": "how leave a nest s cio caught an outdated slide with his dot",
+      "service_key": "openai-blog",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "article_doc_path": "docs/services/openai-blog/2026-12-how-leave-a-nest-s-cio-caught-an-outdated-slide-with-his-dot-cb268dfc.md",
+      "status": "published",
+      "briefed_at": "2026-12-04T11:01:10.964986Z",
+      "candidate_score": 34.0
+    },
+    "b0b0d8a03e09294cc39e6c1f7c5ee04a7579bbad3131b10ecbdb5ce99a6814ed": {
+      "normalized_url": "https://openai.com/business/customer-stories/momentic",
+      "title_fingerprint": "momentic builds software tests that adapt as products change",
+      "service_key": "openai-blog",
+      "title": "Momentic builds software tests that adapt as products change",
+      "article_doc_path": "docs/services/openai-blog/2026-12-momentic-builds-software-tests-that-adapt-as-products-change-b0b0d8a0.md",
+      "status": "published",
+      "briefed_at": "2026-12-04T11:01:10.964991Z",
+      "candidate_score": 34.0
+    },
+    "1e64b36b869d8d72f4a236f7fb42e5a23aafe91926bf8e687db3eee8e069fa2d": {
+      "normalized_url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "title_fingerprint": "openai and salesforce expand partnership to bring salesforce workflows to chatgpt and dots",
+      "service_key": "openai-blog",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "article_doc_path": "docs/services/openai-blog/2026-12-openai-and-salesforce-expand-partnership-to-bring-salesforce-workflows-t-1e64b36b.md",
+      "status": "published",
+      "briefed_at": "2026-12-04T11:01:10.964996Z",
+      "candidate_score": 33.0
     }
   }
 }

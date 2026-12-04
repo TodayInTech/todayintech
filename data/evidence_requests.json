@@ -4997,13 +4997,13 @@
       ],
       "excluded_reason": null
     },
-    "status": "pending",
-    "attempts": 0,
-    "next_attempt_at": "2026-11-19T03:16:58.693795Z",
-    "last_failure": "access_denied",
-    "recovered_at": null,
-    "extraction_method": null,
-    "token_count": 0
+    "status": "ready",
+    "attempts": 1,
+    "next_attempt_at": "2026-12-06T10:54:40.952549Z",
+    "last_failure": null,
+    "recovered_at": "2026-12-04T10:54:40.952549Z",
+    "extraction_method": "precision",
+    "token_count": 2105
   },
   "https://openai.com/business/customer-stories/revolut": {
     "candidate": {
@@ -5048,13 +5048,13 @@
       ],
       "excluded_reason": null
     },
-    "status": "pending",
-    "attempts": 0,
-    "next_attempt_at": "2026-11-19T03:16:58.693795Z",
-    "last_failure": "access_denied",
-    "recovered_at": null,
-    "extraction_method": null,
-    "token_count": 0
+    "status": "ready",
+    "attempts": 1,
+    "next_attempt_at": "2026-12-06T10:54:40.952549Z",
+    "last_failure": null,
+    "recovered_at": "2026-12-04T10:54:40.952549Z",
+    "extraction_method": "precision",
+    "token_count": 2252
   },
   "https://openai.com/index/introducing-chatgpt-for-sales": {
     "candidate": {
@@ -5100,13 +5100,13 @@
       ],
       "excluded_reason": null
     },
-    "status": "pending",
-    "attempts": 0,
-    "next_attempt_at": "2026-11-19T03:16:58.693795Z",
-    "last_failure": "access_denied",
-    "recovered_at": null,
-    "extraction_method": null,
-    "token_count": 0
+    "status": "ready",
+    "attempts": 1,
+    "next_attempt_at": "2026-12-06T10:54:40.952549Z",
+    "last_failure": null,
+    "recovered_at": "2026-12-04T10:54:40.952549Z",
+    "extraction_method": "precision",
+    "token_count": 1360
   },
   "https://blog.google/innovation-and-ai/technology/safety-security/cybersecurity-tips": {
     "candidate": {
@@ -5154,8 +5154,8 @@
       "excluded_reason": null
     },
     "status": "pending",
-    "attempts": 0,
-    "next_attempt_at": "2026-11-20T02:55:42.407162Z",
+    "attempts": 1,
+    "next_attempt_at": "2026-12-06T10:54:40.952549Z",
     "last_failure": "thin_content",
     "recovered_at": null,
     "extraction_method": null,
@@ -5206,13 +5206,13 @@
       ],
       "excluded_reason": null
     },
-    "status": "pending",
-    "attempts": 0,
-    "next_attempt_at": "2026-11-20T02:55:42.407162Z",
-    "last_failure": "access_denied",
-    "recovered_at": null,
-    "extraction_method": null,
-    "token_count": 0
+    "status": "ready",
+    "attempts": 1,
+    "next_attempt_at": "2026-12-06T10:54:40.952549Z",
+    "last_failure": null,
+    "recovered_at": "2026-12-04T10:54:40.952549Z",
+    "extraction_method": "precision",
+    "token_count": 5047
   },
   "https://openai.com/index/managing-frontier-ai-risk": {
     "candidate": {
