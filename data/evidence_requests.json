@@ -3025,8 +3025,8 @@
       "excluded_reason": null
     },
     "status": "pending",
-    "attempts": 1,
-    "next_attempt_at": "2026-11-20T03:16:58.694969Z",
+    "attempts": 2,
+    "next_attempt_at": "2026-12-09T03:17:13.619999Z",
     "last_failure": "access_denied",
     "recovered_at": null,
     "extraction_method": null,
@@ -3076,13 +3076,13 @@
       ],
       "excluded_reason": null
     },
-    "status": "pending",
-    "attempts": 1,
-    "next_attempt_at": "2026-11-20T03:16:58.694969Z",
-    "last_failure": "access_denied",
-    "recovered_at": null,
-    "extraction_method": null,
-    "token_count": 0
+    "status": "ready",
+    "attempts": 2,
+    "next_attempt_at": "2026-12-09T03:17:13.619999Z",
+    "last_failure": null,
+    "recovered_at": "2026-12-05T03:17:13.619999Z",
+    "extraction_method": "precision",
+    "token_count": 949
   },
   "https://www.payments.ca/canada-launches-real-time-rail-bringing-247-payment-infrastructure-national-economy": {
     "candidate": {
@@ -5259,13 +5259,13 @@
       ],
       "excluded_reason": null
     },
-    "status": "pending",
-    "attempts": 0,
-    "next_attempt_at": "2026-11-20T02:55:42.407162Z",
-    "last_failure": "access_denied",
-    "recovered_at": null,
-    "extraction_method": null,
-    "token_count": 0
+    "status": "ready",
+    "attempts": 1,
+    "next_attempt_at": "2026-12-07T03:17:13.619999Z",
+    "last_failure": null,
+    "recovered_at": "2026-12-05T03:17:13.619999Z",
+    "extraction_method": "precision",
+    "token_count": 3986
   },
   "https://openai.com/index/the-silent-consensus": {
     "candidate": {
@@ -5311,13 +5311,13 @@
       ],
       "excluded_reason": null
     },
-    "status": "pending",
-    "attempts": 0,
-    "next_attempt_at": "2026-11-20T02:55:42.407162Z",
-    "last_failure": "access_denied",
-    "recovered_at": null,
-    "extraction_method": null,
-    "token_count": 0
+    "status": "ready",
+    "attempts": 1,
+    "next_attempt_at": "2026-12-07T03:17:13.619999Z",
+    "last_failure": null,
+    "recovered_at": "2026-12-05T03:17:13.619999Z",
+    "extraction_method": "precision",
+    "token_count": 3066
   },
   "https://openai.com/business/customer-stories/sumitomo-life": {
     "candidate": {
@@ -5361,13 +5361,13 @@
       ],
       "excluded_reason": null
     },
-    "status": "pending",
-    "attempts": 0,
-    "next_attempt_at": "2026-11-20T02:55:42.407162Z",
-    "last_failure": "access_denied",
-    "recovered_at": null,
-    "extraction_method": null,
-    "token_count": 0
+    "status": "ready",
+    "attempts": 1,
+    "next_attempt_at": "2026-12-07T03:17:13.619999Z",
+    "last_failure": null,
+    "recovered_at": "2026-12-05T03:17:13.619999Z",
+    "extraction_method": "precision",
+    "token_count": 1209
   },
   "https://globalcommercegraph.com/writing/the-ninety-eight-percent-slot-machine": {
     "candidate": {
@@ -6470,6 +6470,115 @@
     "status": "pending",
     "attempts": 0,
     "next_attempt_at": "2026-12-04T21:18:33.877103Z",
+    "last_failure": "thin_content",
+    "recovered_at": null,
+    "extraction_method": null,
+    "token_count": 0
+  },
+  "https://blesswrong.com/": {
+    "candidate": {
+      "candidate_id": "hacker-news:0af7d0b6836d58f1",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "article": {
+        "source": "Hacker News",
+        "title": "Into which trinitarian heresy hath ye fallen?",
+        "url": "https://blesswrong.com/",
+        "published_at": "2026-12-04T17:48:54Z",
+        "collected_at": "2026-12-05T03:17:08.707229Z",
+        "summary": "<p>Article URL: <a href=\"https://blesswrong.com\">https://blesswrong.com</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50764235\">https://news.ycombinator.com/item?id=50764235</a></p>\n<p>Points: 389</p>\n<p># Comments: 293</p>",
+        "authors": [
+          "rachelshu"
+        ],
+        "tags": [],
+        "metadata": {
+          "rss_rank": 18,
+          "hn_points": 389,
+          "hn_comments": 293,
+          "hn_comments_url": "https://news.ycombinator.com/item?id=50764235"
+        }
+      },
+      "normalized_url": "https://blesswrong.com/",
+      "url_hash": "0af7d0b6836d58f195866448f03b369f80f58d1ace4b14ef7557bc5b1dbc0b3a",
+      "title_fingerprint": "into which trinitarian heresy hath ye fallen",
+      "feed_summary": "<p>Article URL: <a href=\"https://blesswrong.com\">https://blesswrong.com</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50764235\">https://news.ycombinator.com/item?id=50764235</a></p>\n<p>Points: 389</p>\n<p># Comments: 293</p>",
+      "suggested_doc_key": "2026-12-into-which-trinitarian-heresy-hath-ye-fallen-0af7d0b6",
+      "suggested_article_path": "docs/services/hacker-news/2026-12-into-which-trinitarian-heresy-hath-ye-fallen-0af7d0b6.md",
+      "candidate_score": 60.0,
+      "ranking_signals": {
+        "source_priority": 5,
+        "age_days": 0,
+        "freshness_score": 20.0,
+        "high_signal_count": 0,
+        "low_signal_count": 0,
+        "hn_points_score": 20.0,
+        "hn_comments_score": 15.0,
+        "rss_rank_score": 0.0
+      },
+      "ranking_reasons_ko": [
+        "서비스 기본 가중치 5점을 적용했습니다.",
+        "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+        "Hacker News 점수 389점을 반응 신호로 반영했습니다.",
+        "Hacker News 댓글 293개를 토론 신호로 반영했습니다.",
+        "RSS 순위 18위를 우선순위 신호로 반영했습니다."
+      ],
+      "excluded_reason": null
+    },
+    "status": "pending",
+    "attempts": 0,
+    "next_attempt_at": "2026-12-06T03:17:13.618728Z",
+    "last_failure": "thin_content",
+    "recovered_at": null,
+    "extraction_method": null,
+    "token_count": 0
+  },
+  "https://openai.com/index/joint-statement-post-quantum-cryptography": {
+    "candidate": {
+      "candidate_id": "openai-blog:5bd1befd09e03063",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "article": {
+        "source": "OpenAI Blog",
+        "title": "Joint statement on transition to post-quantum cryptography",
+        "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+        "published_at": "2026-12-02T08:00:00Z",
+        "collected_at": "2026-12-05T03:17:09.432737Z",
+        "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+        "authors": [],
+        "tags": [
+          "Security"
+        ],
+        "metadata": {
+          "rss_rank": 9
+        }
+      },
+      "normalized_url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "url_hash": "5bd1befd09e03063d77ca0e1ad7f19077b0e3f78c3957ff50d7bbaa9b7ad3cc4",
+      "title_fingerprint": "joint statement on transition to post quantum cryptography",
+      "feed_summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "suggested_doc_key": "2026-12-joint-statement-on-transition-to-post-quantum-cryptography-5bd1befd",
+      "suggested_article_path": "docs/services/openai-blog/2026-12-joint-statement-on-transition-to-post-quantum-cryptography-5bd1befd.md",
+      "candidate_score": 29.0,
+      "ranking_signals": {
+        "source_priority": 10,
+        "age_days": 2,
+        "freshness_score": 18.0,
+        "high_signal_count": 0,
+        "low_signal_count": 0,
+        "hn_points_score": null,
+        "hn_comments_score": null,
+        "rss_rank_score": 1.0
+      },
+      "ranking_reasons_ko": [
+        "서비스 기본 가중치 10점을 적용했습니다.",
+        "발행 후 2일이 지난 글로 최신성 18점을 반영했습니다.",
+        "RSS 순위 9위를 우선순위 신호로 반영했습니다."
+      ],
+      "excluded_reason": null
+    },
+    "status": "pending",
+    "attempts": 0,
+    "next_attempt_at": "2026-12-06T03:17:13.618728Z",
     "last_failure": "thin_content",
     "recovered_at": null,
     "extraction_method": null,
