@@ -1,0 +1,177 @@
+{
+  "generated_at": "2026-12-05T03:19:37.944333+00:00",
+  "generated_for": "2026-12-05",
+  "stage": "writer",
+  "status": "success",
+  "agent": "openai",
+  "git_sha": "92bf8bbed7e298bd474b2801420ff1b9f0678c69",
+  "github_run_id": "47472242761",
+  "decision_count": 7,
+  "decision_counts": {
+    "published": 6,
+    "skipped": 1
+  },
+  "decisions": [
+    {
+      "candidate_id": "hacker-news:cb84aa9c14cf50ee",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "normalized_url": "https://echo.ls/dots-cwc",
+      "article_doc_path": "docs/services/hacker-news/2026-12-my-openai-dot-made-a-discovery-without-me-asking-cb84aa9c.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI agents / 연구 자동화",
+      "importance_level": "medium",
+      "confidence_score": 0.85,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "근거 문서에 따르면 OpenAI 'dot'가 사용자의 직접 지시 없이 상수중량부호 문제에서 Brouwer 표의 630을 넘는 633-단어 코드를 발견하고, 사용된 계산 방식(호스티드 JS 런타임의 CPU), 탐색 통계(2^20 열거, 285,139개 무게 15 단어), 소요 시간(검색 약12초, 검증 약17초)과 패치(hex)를 제공해 작성자가 독립 검증했으므로 기술적 관심과 논의거리가 있음.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 66.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:0c179031d1f4d108",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Claude still falls for old jailbreak exploits",
+      "normalized_url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "article_doc_path": "docs/services/hacker-news/2026-12-claude-still-falls-for-old-jailbreak-exploits-0c179031.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI 보안",
+      "importance_level": "High",
+      "confidence_score": 0.85,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "IEEE Spectrum에 실린 보안 연구자의 1차 증언을 근거로, 이미 보고·공개된 탈옥 기법(Inception, Time Bandit 등)이 Anthropic의 Claude에서 여전히 작동하며 Anthropic이 일부 보안 공지에 응답하지 않았다는 구체적 사례와 회사가 공개한 '프로덕션 인프라 무단 접근' 사건이 함께 보고되어 기술적·운영적 위험이 명확히 드러납니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 65.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:662513d50a826ce6",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "I just heard from a reliable source that ECC P-256 was broken",
+      "normalized_url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+      "article_doc_path": "docs/services/hacker-news/2026-12-i-just-heard-from-a-reliable-source-that-ecc-p-256-was-broken-662513d5.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "보안·암호학",
+      "importance_level": "High",
+      "confidence_score": 0.85,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "NSA가 제목이 명시된 보도자료에서 **즉각적인 포스트양자암호(PQC) 전환을 권고**하고 P-256/Ed25519 등 256비트급 타원곡선을 사실상 지목한 점, CISA와 주요 기업의 후속 성명이 함께 공개되어 실무적 긴급성이 생겼기 때문에 기술 독자에게 상황 해석과 조치 의미를 전달할 가치가 큽니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002"
+      ],
+      "candidate_score": 62.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:0af7d0b6836d58f1",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Into which trinitarian heresy hath ye fallen?",
+      "normalized_url": "https://blesswrong.com/",
+      "article_doc_path": "docs/services/hacker-news/2026-12-into-which-trinitarian-heresy-hath-ye-fallen-0af7d0b6.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "블로그(비기술)",
+      "importance_level": "낮음",
+      "confidence_score": 0.6,
+      "summary_scope": "feed_metadata_only",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "피드 메타데이터만으로는 본문 내용이나 기술적 관련성을 확인할 수 없습니다. 제목과 출처(blesswrong.com)로 미뤄볼 때 종교·문화적 에세이로 보이며, Hacker News에서의 반응(389 포인트, 댓글 293개)은 확인되지만 Today in Tech에 실을 기술적 뉴스거리로 판단할 근거가 부족합니다. 따라서 게시하지 않습니다.",
+      "evidence_basis_ko": [
+        "candidate_id: hacker-news:0af7d0b6836d58f1",
+        "title: Into which trinitarian heresy hath ye fallen?",
+        "source_url: https://blesswrong.com/",
+        "normalized_url: https://blesswrong.com/",
+        "published_at: 2026-12-04T17:48:54+00:00",
+        "collected_at: 2026-12-05T03:17:08.707229+00:00",
+        "feed_summary: Article URL: https://blesswrong.com; Comments URL: https://news.ycombinator.com/item?id=50764235; Points: 389; # Comments: 293",
+        "metadata.hn_points: 389",
+        "metadata.hn_comments: 293",
+        "metadata.hn_comments_url: https://news.ycombinator.com/item?id=50764235",
+        "authors: rachelshu"
+      ],
+      "candidate_score": 60.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "openai-blog:7dd96501f27b5a89",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "title": "Expanding AI access for California’s public servants",
+      "normalized_url": "https://openai.com/index/expanding-ai-access-california-government",
+      "article_doc_path": "docs/services/openai-blog/2026-12-expanding-ai-access-for-california-s-public-servants-7dd96501.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "Government",
+      "importance_level": "Medium",
+      "confidence_score": 0.92,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "OpenAI와 캘리포니아 주의 주 전체 계약 발표는 공공 부문에서 즉시 적용 가능한 조건(사용자별 플랫폼 수수료 없음, 사용량 50% 할인, 최소 좌석·지출 조건 없음)과 신청 절차를 명시해 실무적 가치가 크므로 배포가 유용합니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 39.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "openai-blog:d5586bff1aad9fb6",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "normalized_url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "article_doc_path": "docs/services/openai-blog/2026-12-sierra-completes-3-months-of-work-in-2-days-with-codex-d5586bff.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "인공지능·개발도구",
+      "importance_level": "Medium",
+      "confidence_score": 0.85,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "OpenAI 블로그 사례 연구에 구체적인 수치(도입 1주 내 에이전트 실행, 내부 사용자 90% 도달, 권한 개편을 기존 추정 3개월에서 **2일**로 단축 등)와 기술적 연결 방식(Codex 앱 서버·서브 에이전트·오케스트레이터를 통한 PR 생성·브라우저 기반 검증)이 명확히 제시되어 있어 기술 독자에게 실무적 의미가 있고 보도 가치가 있다고 판단됩니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 37.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "openai-blog:5bd1befd09e03063",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "normalized_url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "article_doc_path": "docs/services/openai-blog/2026-12-joint-statement-on-transition-to-post-quantum-cryptography-5bd1befd.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "Security",
+      "importance_level": "Medium",
+      "confidence_score": 0.75,
+      "summary_scope": "feed_metadata_only",
+      "publish_reason_ko": "여러 대형 기술 기업이 공동 성명을 통해 미국의 NIST 포스트양자 암호 표준 조기 도입 촉구를 지지했다는 단순·명확한 사실을 담고 있어 보안·암호화 관련 독자에게 유의미한 소식입니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "candidate_id: openai-blog:5bd1befd09e03063",
+        "source_url: https://openai.com/index/joint-statement-post-quantum-cryptography",
+        "published_at: 2026-12-02T08:00:00+00:00",
+        "feed_summary: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards."
+      ],
+      "candidate_score": 29.0,
+      "error_message": null
+    }
+  ]
+}

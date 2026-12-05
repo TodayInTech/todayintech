@@ -1,0 +1,269 @@
+{
+  "generated_at": "2026-12-05T03:17:03.318914+00:00",
+  "generated_for": "2026-12-05",
+  "stage": "preprocessing",
+  "status": "success",
+  "git_sha": "92bf8bbed7e298bd474b2801420ff1b9f0678c69",
+  "github_run_id": "47472242761",
+  "service_count": 5,
+  "duration_ms": 11,
+  "raw_count": 120,
+  "candidate_count": 13,
+  "excluded_count": 107,
+  "step_metrics": [
+    {
+      "step_name": "validation",
+      "input_count": 0,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 1,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "url_normalization",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 2,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "candidate_identity",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 2,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "run_deduplication",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 0,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "briefed_article_filter",
+      "input_count": 120,
+      "output_count": 24,
+      "excluded_count": 96,
+      "duration_ms": 5,
+      "reason_counts": {
+        "already_briefed": 96
+      }
+    },
+    {
+      "step_name": "candidate_scoring",
+      "input_count": 24,
+      "output_count": 24,
+      "excluded_count": 0,
+      "duration_ms": 1,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "candidate_quality_gate",
+      "input_count": 24,
+      "output_count": 23,
+      "excluded_count": 1,
+      "duration_ms": 0,
+      "reason_counts": {
+        "low_quality": 1
+      }
+    },
+    {
+      "step_name": "candidate_limiting",
+      "input_count": 23,
+      "output_count": 13,
+      "excluded_count": 10,
+      "duration_ms": 0,
+      "reason_counts": {
+        "service_candidate_limit": 10
+      }
+    }
+  ],
+  "services": [
+    {
+      "service_key": "anthropic-blog",
+      "service_name": "Anthropic Blog",
+      "raw_count": 20,
+      "candidate_count": 0,
+      "excluded_count": 20,
+      "top_candidates": [],
+      "excluded_reasons": {
+        "already_briefed": 20
+      }
+    },
+    {
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "raw_count": 10,
+      "candidate_count": 0,
+      "excluded_count": 10,
+      "top_candidates": [],
+      "excluded_reasons": {
+        "already_briefed": 10
+      }
+    },
+    {
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "raw_count": 20,
+      "candidate_count": 0,
+      "excluded_count": 20,
+      "top_candidates": [],
+      "excluded_reasons": {
+        "already_briefed": 20
+      }
+    },
+    {
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "raw_count": 20,
+      "candidate_count": 10,
+      "excluded_count": 10,
+      "top_candidates": [
+        {
+          "candidate_id": "hacker-news:cb84aa9c14cf50ee",
+          "title": "My OpenAI Dot made a discovery without me asking",
+          "normalized_url": "https://echo.ls/dots-cwc",
+          "url_hash": "cb84aa9c14cf50ee5f5fab7c344c4561928ea9f3837f07e09d5bb0d0bd675e7b",
+          "suggested_doc_key": "2026-12-my-openai-dot-made-a-discovery-without-me-asking-cb84aa9c",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-my-openai-dot-made-a-discovery-without-me-asking-cb84aa9c.md",
+          "candidate_score": 66.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 230점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 91개를 토론 신호로 반영했습니다.",
+            "RSS 순위 4위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:0c179031d1f4d108",
+          "title": "Claude still falls for old jailbreak exploits",
+          "normalized_url": "https://spectrum.ieee.org/anthropic-ipo-security",
+          "url_hash": "0c179031d1f4d108a1563459cdcd63d909fe150a21d0c303b78f563025c69339",
+          "suggested_doc_key": "2026-12-claude-still-falls-for-old-jailbreak-exploits-0c179031",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-claude-still-falls-for-old-jailbreak-exploits-0c179031.md",
+          "candidate_score": 65.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "Hacker News 점수 319점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 180개를 토론 신호로 반영했습니다.",
+            "RSS 순위 15위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:662513d50a826ce6",
+          "title": "I just heard from a reliable source that ECC P-256 was broken",
+          "normalized_url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+          "url_hash": "662513d50a826ce6354d78cdeb50e3d94fb79e477934dd78ccd6d2c65ca40912",
+          "suggested_doc_key": "2026-12-i-just-heard-from-a-reliable-source-that-ecc-p-256-was-broken-662513d5",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-i-just-heard-from-a-reliable-source-that-ecc-p-256-was-broken-662513d5.md",
+          "candidate_score": 62.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 313점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 142개를 토론 신호로 반영했습니다.",
+            "RSS 순위 8위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:0af7d0b6836d58f1",
+          "title": "Into which trinitarian heresy hath ye fallen?",
+          "normalized_url": "https://blesswrong.com/",
+          "url_hash": "0af7d0b6836d58f195866448f03b369f80f58d1ace4b14ef7557bc5b1dbc0b3a",
+          "suggested_doc_key": "2026-12-into-which-trinitarian-heresy-hath-ye-fallen-0af7d0b6",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-into-which-trinitarian-heresy-hath-ye-fallen-0af7d0b6.md",
+          "candidate_score": 60.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 389점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 293개를 토론 신호로 반영했습니다.",
+            "RSS 순위 18위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:a01aee818330be8c",
+          "title": "Measuring model capabilities for pacing the frontier",
+          "normalized_url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+          "url_hash": "a01aee818330be8c2154fe8f5e25e45deb3e0284f72ff52d8993e5fafa2028bc",
+          "suggested_doc_key": "2026-12-measuring-model-capabilities-for-pacing-the-frontier-a01aee81",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-measuring-model-capabilities-for-pacing-the-frontier-a01aee81.md",
+          "candidate_score": 58.9,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "Hacker News 점수 149점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 70개를 토론 신호로 반영했습니다.",
+            "RSS 순위 11위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "service_candidate_limit": 10
+      }
+    },
+    {
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "raw_count": 50,
+      "candidate_count": 3,
+      "excluded_count": 47,
+      "top_candidates": [
+        {
+          "candidate_id": "openai-blog:7dd96501f27b5a89",
+          "title": "Expanding AI access for California’s public servants",
+          "normalized_url": "https://openai.com/index/expanding-ai-access-california-government",
+          "url_hash": "7dd96501f27b5a89d487bc23625d8032c3ca97f6a2d1010c2025a0a30e791721",
+          "suggested_doc_key": "2026-12-expanding-ai-access-for-california-s-public-servants-7dd96501",
+          "suggested_article_path": "docs/services/openai-blog/2026-12-expanding-ai-access-for-california-s-public-servants-7dd96501.md",
+          "candidate_score": 39.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "RSS 순위 1위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "openai-blog:d5586bff1aad9fb6",
+          "title": "Sierra completes 3 months of work in 2 days with Codex",
+          "normalized_url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+          "url_hash": "d5586bff1aad9fb6a4c5d0d16e50023b287288b574960f74080928f13381a3b8",
+          "suggested_doc_key": "2026-12-sierra-completes-3-months-of-work-in-2-days-with-codex-d5586bff",
+          "suggested_article_path": "docs/services/openai-blog/2026-12-sierra-completes-3-months-of-work-in-2-days-with-codex-d5586bff.md",
+          "candidate_score": 37.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 1일이 지난 글로 최신성 19점을 반영했습니다.",
+            "RSS 순위 2위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "openai-blog:5bd1befd09e03063",
+          "title": "Joint statement on transition to post-quantum cryptography",
+          "normalized_url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+          "url_hash": "5bd1befd09e03063d77ca0e1ad7f19077b0e3f78c3957ff50d7bbaa9b7ad3cc4",
+          "suggested_doc_key": "2026-12-joint-statement-on-transition-to-post-quantum-cryptography-5bd1befd",
+          "suggested_article_path": "docs/services/openai-blog/2026-12-joint-statement-on-transition-to-post-quantum-cryptography-5bd1befd.md",
+          "candidate_score": 29.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 2일이 지난 글로 최신성 18점을 반영했습니다.",
+            "RSS 순위 9위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "already_briefed": 46,
+        "low_quality": 1
+      }
+    }
+  ]
+}
