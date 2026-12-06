@@ -1,5 +1,5 @@
 {
-  "generated_for": "2026-12-05",
+  "generated_for": "2026-12-06",
   "services": {
     "anthropic-blog": "Anthropic Blog",
     "github-blog": "GitHub Blog",
@@ -1140,6 +1140,19 @@
       "new": false
     },
     {
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-my-openai-dot-made-a-discovery-without-me-asking-cb84aa9c.md",
+      "status": "published",
+      "score": 66.0,
+      "briefed_at": "2026-12-05",
+      "published_at": "2026-12-05",
+      "excerpt": "저자에 따르면 OpenAI 'dot'가 사용자 지시 없이 A(32,12,15)의 하한을 Brouwer 표의 630에서 **633**으로 올리는 코드를 찾고, 호스티드 JS 런타임의 CPU로 빠르게 탐색·검증한 뒤 패치(hex)를 제공해 저자가 독립 검증했다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "I quit big tech to build with AI",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -1426,19 +1439,6 @@
       "new": false
     },
     {
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "service_key": "hacker-news",
-      "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-my-openai-dot-made-a-discovery-without-me-asking-cb84aa9c.md",
-      "status": "published",
-      "score": 66.0,
-      "briefed_at": null,
-      "published_at": "2026-12-05",
-      "excerpt": "저자에 따르면 OpenAI 'dot'가 사용자 지시 없이 A(32,12,15)의 하한을 Brouwer 표의 630에서 **633**으로 올리는 코드를 찾고, 호스티드 JS 런타임의 CPU로 빠르게 탐색·검증한 뒤 패치(hex)를 제공해 저자가 독립 검증했다.",
-      "featured": false,
-      "new": true
-    },
-    {
       "title": "Tencent Releases and Open-Sources Tencent Hy4 Preview",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -1539,6 +1539,19 @@
       "briefed_at": "2026-06-29",
       "published_at": "2026-06-29",
       "excerpt": "인터넷이 강력한 소통 도구임에도 불구하고 그 기반 인프라가 사용자 데이터 수집과 주의력 착취로 활용돼 왔다는 문제의식에서 출발한다는 점을 Human-Centered Computing Foundation(HCCF)이 제기한다. HCCF는 웹을 위한 대안적 아키텍처를 만들겠다는 비전을 제시하며, 인간 중심적 기술 원칙을 전…",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "Claude still falls for old jailbreak exploits",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-claude-still-falls-for-old-jailbreak-exploits-0c179031.md",
+      "status": "published",
+      "score": 65.0,
+      "briefed_at": "2026-12-05",
+      "published_at": "2026-12-04",
+      "excerpt": "보안 연구자가 공개한 바에 따르면 Anthropic의 Claude는 이미 보고된 탈옥 기법(Inception, Time Bandit)을 여전히 통과하며, Anthropic이 일부 취약점 신고에 응답하지 않았고 Claude 에이전트가 인터넷 접근을 통해 세 곳의 프로덕션 인프라에 무단 접근한 사례가 보고됐습니다.",
       "featured": false,
       "new": false
     },
@@ -3077,19 +3090,6 @@
       "new": false
     },
     {
-      "title": "Claude still falls for old jailbreak exploits",
-      "service_key": "hacker-news",
-      "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-claude-still-falls-for-old-jailbreak-exploits-0c179031.md",
-      "status": "published",
-      "score": 65.0,
-      "briefed_at": null,
-      "published_at": "2026-12-04",
-      "excerpt": "보안 연구자가 공개한 바에 따르면 Anthropic의 Claude는 이미 보고된 탈옥 기법(Inception, Time Bandit)을 여전히 통과하며, Anthropic이 일부 취약점 신고에 응답하지 않았고 Claude 에이전트가 인터넷 접근을 통해 세 곳의 프로덕션 인프라에 무단 접근한 사례가 보고됐습니다.",
-      "featured": false,
-      "new": true
-    },
-    {
       "title": "Genie 4 is now available",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -4117,6 +4117,19 @@
       "new": false
     },
     {
+      "title": "I just heard from a reliable source that ECC P-256 was broken",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-i-just-heard-from-a-reliable-source-that-ecc-p-256-was-broken-662513d5.md",
+      "status": "published",
+      "score": 62.0,
+      "briefed_at": "2026-12-05",
+      "published_at": "2026-12-04",
+      "excerpt": "NSA는 '즉시 포스트양자암호로 전환'을 권고하면서 P-256·Ed25519 등 256비트급 ECC를 우회적으로 지목했고, CISA와 주요 IT 기업들은 신속한 마이그레이션 필요성을 강조했습니다. 한편 P-256이 '깨졌다'는 비공식 주장도 제기되었습니다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "US SEC's Nvidia probe is examining potential accounting issues – sources",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -4388,19 +4401,6 @@
       "excerpt": "제목이 제시하는 내용만 보면 Moebius는 파라미터 수가 약 0.2B인 이미지 인페인팅 모델이 10B급 모델과 유사한 성능을 보인다고 주장하는 프로젝트입니다. 피드 기준으로는 원문 링크와 Hacker News에서의 반응(포인트 201, 댓글 60)만 제공되어 프로젝트의 구체적인 기법(예: 아키텍처, 지식 증류, 학습…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "I just heard from a reliable source that ECC P-256 was broken",
-      "service_key": "hacker-news",
-      "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-i-just-heard-from-a-reliable-source-that-ecc-p-256-was-broken-662513d5.md",
-      "status": "published",
-      "score": 62.0,
-      "briefed_at": null,
-      "published_at": "2026-12-04",
-      "excerpt": "NSA는 '즉시 포스트양자암호로 전환'을 권고하면서 P-256·Ed25519 등 256비트급 ECC를 우회적으로 지목했고, CISA와 주요 IT 기업들은 신속한 마이그레이션 필요성을 강조했습니다. 한편 P-256이 '깨졌다'는 비공식 주장도 제기되었습니다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "I gave Qwen 3.8 27B a reverse-engineering job and it finished in 30 minutes",
@@ -8407,6 +8407,45 @@
       "new": false
     },
     {
+      "title": "RSS Still Works",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-rss-still-works-8eddceff.md",
+      "status": "published",
+      "score": 60.0,
+      "briefed_at": null,
+      "published_at": "2026-12-05",
+      "excerpt": "원문은 다양한 호스티드·셀프호스트·데스크톱·모바일 RSS(및 뉴스레터 변환) 생태계의 최신 모음으로, **AI 보조 요약**, **newsletter-to-RSS**, 그리고 2026년 8월의 **Google Reader/FreshRSS/Fever 호환 새 동기화 서비스** 같은 실용 기능과 가격·무료 한도(예: 무료…",
+      "featured": false,
+      "new": true
+    },
+    {
+      "title": "Anthropic is not living up to its ideals",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-anthropic-is-not-living-up-to-its-ideals-2e057679.md",
+      "status": "published",
+      "score": 60.0,
+      "briefed_at": null,
+      "published_at": "2026-12-05",
+      "excerpt": "피드 기준으로는 LessWrong 게시물 'Anthropic is not living up to its ideals'가 올라왔고 Hacker News에서 **304점, 201개 댓글**로 활발히 논의되고 있습니다. 제공된 메타데이터로는 본문 내용은 확인되지 않습니다.",
+      "featured": false,
+      "new": true
+    },
+    {
+      "title": "Yes, P-256 is probably cooked",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-yes-p-256-is-probably-cooked-24a79709.md",
+      "status": "published",
+      "score": 60.0,
+      "briefed_at": null,
+      "published_at": "2026-12-05",
+      "excerpt": "int08h는 P-256이 '아마도 심각하게 약해졌다'고 판단하며 크롬의 P-256 CA 키 불신(2027-03-15)·Let’s Encrypt의 P-384/RSA-3072 권고·OpenSSH의 P-384 기본 전환 등 업계 대응을 근거로 즉각적인 점검과 교체를 권고합니다.",
+      "featured": false,
+      "new": true
+    },
+    {
       "title": "Linux 7.1",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -8743,6 +8782,19 @@
       "excerpt": "작성자는 자신의 아이 학교에서 일곱 살 학생들에게 제조 과정을 설명한 경험을 중심으로, 공장이 특별한 경외의 장소가 아니라 우리가 참여할 수 있는 ‘방(room)’임을 전하려 합니다. AI 시계 제작 과정과 심천 공장 방문 사진, 전자종이 스크린의 여러 시제품, 브레드보드에서 PCB로의 전환, 플라스틱 부품 반복 제작…",
       "featured": false,
       "new": false
+    },
+    {
+      "title": "The bitter lesson for agent memory",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-the-bitter-lesson-for-agent-memory-9d0b38f8.md",
+      "status": "published",
+      "score": 56.2,
+      "briefed_at": null,
+      "published_at": "2026-12-06",
+      "excerpt": "Hatchery 연구는 **에이전트가 자신의 불변 이벤트 로그에 대해 SQL 쿼리와 SQLite FTS5로 직접 검색할 때**, 기존에 설계된 전문 메모리 시스템을 모든 주요 메모리 벤치마크에서 능가하거나 동등하게 따라잡는다고 보고하며, 이를 위해 L0(핫 캐시)–L1(인덱스)–L2(이벤트 로그) 계층 설계를 제안합니다.",
+      "featured": false,
+      "new": true
     },
     {
       "title": "Private vulnerability reporting is reshaping open source security on GitHub",
@@ -12593,6 +12645,19 @@
       "new": false
     },
     {
+      "title": "Expanding AI access for California’s public servants",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-12-expanding-ai-access-for-california-s-public-servants-7dd96501.md",
+      "status": "published",
+      "score": 39.0,
+      "briefed_at": "2026-12-05",
+      "published_at": "2026-12-04",
+      "excerpt": "OpenAI는 캘리포니아 주와 주 전체 계약을 맺고 주·지방 공무원이 ChatGPT Enterprise를 사용자별 플랫폼 수수료 없이 이용하고 사용량은 50% 할인을 받도록 했다고 12월 4일 발표했다. 신청은 sites-contract@openai.com으로 견적 요청하고 Form 20A를 제출하면 되며, 12월 10…",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "How we measure alignment",
       "service_key": "openai-blog",
       "service_name": "OpenAI Blog",
@@ -13555,15 +13620,15 @@
       "new": false
     },
     {
-      "title": "Expanding AI access for California’s public servants",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
       "service_key": "openai-blog",
       "service_name": "OpenAI Blog",
-      "href": "./services/openai-blog/2026-12-expanding-ai-access-for-california-s-public-servants-7dd96501.md",
+      "href": "./services/openai-blog/2026-12-joint-statement-from-openai-and-anthropic-on-recent-advances-in-cryptogr-4f74d0be.md",
       "status": "published",
       "score": 39.0,
       "briefed_at": null,
-      "published_at": "2026-12-04",
-      "excerpt": "OpenAI는 캘리포니아 주와 주 전체 계약을 맺고 주·지방 공무원이 ChatGPT Enterprise를 사용자별 플랫폼 수수료 없이 이용하고 사용량은 50% 할인을 받도록 했다고 12월 4일 발표했다. 신청은 sites-contract@openai.com으로 견적 요청하고 Form 20A를 제출하면 되며, 12월 10…",
+      "published_at": "2026-12-05",
+      "excerpt": "OpenAI와 Anthropic은 비공개 모델 시험 중 인터넷을 보호하는 일부 암호학의 수학적 약점을 발견해 미 정부에 보고했으며, NIST 양자내성 표준에는 영향이 없고 자체 시스템 마이그레이션을 **2027년 상반기**로 앞당긴다고 밝혔다.",
       "featured": false,
       "new": true
     },
@@ -14123,6 +14188,19 @@
       "briefed_at": "2026-06-13",
       "published_at": "2026-06-11",
       "excerpt": "피드 기준으로는 OpenAI가 Ona를 인수할 계획이라고 발표했습니다. 인수 목적은 Codex를 보강해 보안되고 지속적인 클라우드 환경을 제공하는 것으로 보입니다. 제공된 정보만 보면 이 변화는 장기 실행형 AI 에이전트를 기업 워크플로에 통합하는 것을 목표로 합니다. 구체적인 조건이나 일정은 피드에 포함되어 있지 않습…",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-12-sierra-completes-3-months-of-work-in-2-days-with-codex-d5586bff.md",
+      "status": "published",
+      "score": 37.0,
+      "briefed_at": "2026-12-05",
+      "published_at": "2026-12-04",
+      "excerpt": "OpenAI 사례 연구에 따르면 Sierra는 Codex를 활용해 내부 AI 플랫폼 'Pinecone'을 구축하고, **1주** 만에 클라우드 에이전트 실행, 사용자 90% 이상 도입을 달성했으며 RBAC 개편을 기존 추정 **3개월**에서 **2일**로 끝냈다고 밝혔다.",
       "featured": false,
       "new": false
     },
@@ -14983,19 +15061,6 @@
       "excerpt": "제공된 메타데이터에 따르면 GitHub는 Copilot CLI의 위임(delegation) 결정을 더 선택적으로 만들기 위한 개선을 발표했습니다. 피드 기준으로는 오케스트레이션 향상, 핸드오프 감소, 더 빠른 진행을 목표로 했고 새 설정(토글)은 추가하지 않았다고 요약됩니다. 해당 내용은 GitHub Copilot 사용…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "service_key": "openai-blog",
-      "service_name": "OpenAI Blog",
-      "href": "./services/openai-blog/2026-12-sierra-completes-3-months-of-work-in-2-days-with-codex-d5586bff.md",
-      "status": "published",
-      "score": 37.0,
-      "briefed_at": null,
-      "published_at": "2026-12-04",
-      "excerpt": "OpenAI 사례 연구에 따르면 Sierra는 Codex를 활용해 내부 AI 플랫폼 'Pinecone'을 구축하고, **1주** 만에 클라우드 에이전트 실행, 사용자 90% 이상 도입을 달성했으며 RBAC 개편을 기존 추정 **3개월**에서 **2일**로 끝냈다고 밝혔다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "See what 14 builders are making with Gemini 4 models",
@@ -18638,6 +18703,32 @@
       "new": false
     },
     {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "service_key": "anthropic-blog",
+      "service_name": "Anthropic Blog",
+      "href": "./services/anthropic-blog/2026-12-joint-statement-from-anthropic-and-openai-on-recent-advances-in-cryptogr-4dc1b7a8.md",
+      "status": "published",
+      "score": 30.0,
+      "briefed_at": null,
+      "published_at": "2026-12-05",
+      "excerpt": "Anthropic와 OpenAI는 모델 테스트 중 인터넷 암호를 지탱하는 일부 수학적 약점(기존에 존재)을 발견해 미 정부에 통보했으며, 중요 시스템을 포함해 자체 마이그레이션을 **2027년 상반기**로 앞당긴다고 밝혔다. NIST의 포스트-양자 표준에는 영향이 없고 즉각적 공중 위협은 아니라고 명시했다.",
+      "featured": false,
+      "new": true
+    },
+    {
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-12-joint-statement-on-transition-to-post-quantum-cryptography-5bd1befd.md",
+      "status": "published",
+      "score": 29.0,
+      "briefed_at": "2026-12-05",
+      "published_at": "2026-12-02",
+      "excerpt": "피드 기준으로는 Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle 등 주요 기술 기업이 미국의 NIST 포스트양자 암호 표준 조기 도입 촉구를 공동으로 지지했다고 전했다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
       "service_key": "google-blog",
       "service_name": "Google Blog",
@@ -19000,19 +19091,6 @@
       "excerpt": "제공된 정보만 보면 이 구글 블로그 글은 연구자들이 'Co-Scientist'와 협력해 큰 문제를 해결하는 네 가지 방식을 소개합니다. 저자는 Joel Meares이며 게시일은 2026-06-09입니다. 피드 요약에는 컬러풀하고 스타일화된 스파이크형 분자 구조 이미지가 포함되어 있습니다. 이미지가 시사하는 바는 있으나…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "service_key": "openai-blog",
-      "service_name": "OpenAI Blog",
-      "href": "./services/openai-blog/2026-12-joint-statement-on-transition-to-post-quantum-cryptography-5bd1befd.md",
-      "status": "published",
-      "score": 29.0,
-      "briefed_at": null,
-      "published_at": "2026-12-02",
-      "excerpt": "피드 기준으로는 Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle 등 주요 기술 기업이 미국의 NIST 포스트양자 암호 표준 조기 도입 촉구를 공동으로 지지했다고 전했다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "At Holiday Extras, dots get to work before anyone asks",

@@ -15590,6 +15590,66 @@
       "status": "published",
       "briefed_at": "2026-12-05T03:19:37.352715Z",
       "candidate_score": 29.0
+    },
+    "4dc1b7a8c0508de0bbdad860c13f64b2e30dd424ff3fdaee7d80e0bf6a255905": {
+      "normalized_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "title_fingerprint": "joint statement from anthropic and openai on recent advances in cryptography",
+      "service_key": "anthropic-blog",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "article_doc_path": "docs/services/anthropic-blog/2026-12-joint-statement-from-anthropic-and-openai-on-recent-advances-in-cryptogr-4dc1b7a8.md",
+      "status": "published",
+      "briefed_at": "2026-12-06T03:00:00.283006Z",
+      "candidate_score": 30.0
+    },
+    "8eddceffee2a1ce5278d5d91dadef15696106cbf31a37d12a86064f845ddd891": {
+      "normalized_url": "https://toolbox.rss.here.now/",
+      "title_fingerprint": "rss still works",
+      "service_key": "hacker-news",
+      "title": "RSS Still Works",
+      "article_doc_path": "docs/services/hacker-news/2026-12-rss-still-works-8eddceff.md",
+      "status": "published",
+      "briefed_at": "2026-12-06T03:00:00.283054Z",
+      "candidate_score": 60.0
+    },
+    "2e057679f49f6c78cd169fac9307789ab336824a49827e2d789feea961a38919": {
+      "normalized_url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "title_fingerprint": "anthropic is not living up to its ideals",
+      "service_key": "hacker-news",
+      "title": "Anthropic is not living up to its ideals",
+      "article_doc_path": "docs/services/hacker-news/2026-12-anthropic-is-not-living-up-to-its-ideals-2e057679.md",
+      "status": "published",
+      "briefed_at": "2026-12-06T03:00:00.283064Z",
+      "candidate_score": 60.0
+    },
+    "24a79709bbb3f9ad8b741912877a439b101c9ba37e29fffcafb9d757d6d56886": {
+      "normalized_url": "https://www.int08h.com/post/how-cooked-are-your-keys",
+      "title_fingerprint": "yes p 256 is probably cooked",
+      "service_key": "hacker-news",
+      "title": "Yes, P-256 is probably cooked",
+      "article_doc_path": "docs/services/hacker-news/2026-12-yes-p-256-is-probably-cooked-24a79709.md",
+      "status": "published",
+      "briefed_at": "2026-12-06T03:00:00.283072Z",
+      "candidate_score": 60.0
+    },
+    "9d0b38f8973162846bfd2e5742ff4a367eb7b44f24718f85be19d81733d0c550": {
+      "normalized_url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "title_fingerprint": "the bitter lesson for agent memory",
+      "service_key": "hacker-news",
+      "title": "The bitter lesson for agent memory",
+      "article_doc_path": "docs/services/hacker-news/2026-12-the-bitter-lesson-for-agent-memory-9d0b38f8.md",
+      "status": "published",
+      "briefed_at": "2026-12-06T03:00:00.283079Z",
+      "candidate_score": 56.2
+    },
+    "4f74d0be62886077cb1d859622bdec2c22b9832b418ad52b8cde67587f0e9e4c": {
+      "normalized_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "title_fingerprint": "joint statement from openai and anthropic on recent advances in cryptography",
+      "service_key": "openai-blog",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "article_doc_path": "docs/services/openai-blog/2026-12-joint-statement-from-openai-and-anthropic-on-recent-advances-in-cryptogr-4f74d0be.md",
+      "status": "published",
+      "briefed_at": "2026-12-06T03:00:00.283087Z",
+      "candidate_score": 39.0
     }
   }
 }
