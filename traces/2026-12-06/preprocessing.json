@@ -1,0 +1,254 @@
+{
+  "generated_at": "2026-12-06T02:56:36.091369+00:00",
+  "generated_for": "2026-12-06",
+  "stage": "preprocessing",
+  "status": "success",
+  "git_sha": "bd7b682a8e818e5412dd2744f5968ebab752e99d",
+  "github_run_id": "47600621619",
+  "service_count": 5,
+  "duration_ms": 13,
+  "raw_count": 120,
+  "candidate_count": 12,
+  "excluded_count": 108,
+  "step_metrics": [
+    {
+      "step_name": "validation",
+      "input_count": 0,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 1,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "url_normalization",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 3,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "candidate_identity",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 2,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "run_deduplication",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 0,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "briefed_article_filter",
+      "input_count": 120,
+      "output_count": 23,
+      "excluded_count": 97,
+      "duration_ms": 6,
+      "reason_counts": {
+        "already_briefed": 97
+      }
+    },
+    {
+      "step_name": "candidate_scoring",
+      "input_count": 23,
+      "output_count": 23,
+      "excluded_count": 0,
+      "duration_ms": 1,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "candidate_quality_gate",
+      "input_count": 23,
+      "output_count": 22,
+      "excluded_count": 1,
+      "duration_ms": 0,
+      "reason_counts": {
+        "low_quality": 1
+      }
+    },
+    {
+      "step_name": "candidate_limiting",
+      "input_count": 22,
+      "output_count": 12,
+      "excluded_count": 10,
+      "duration_ms": 0,
+      "reason_counts": {
+        "service_candidate_limit": 10
+      }
+    }
+  ],
+  "services": [
+    {
+      "service_key": "anthropic-blog",
+      "service_name": "Anthropic Blog",
+      "raw_count": 20,
+      "candidate_count": 1,
+      "excluded_count": 19,
+      "top_candidates": [
+        {
+          "candidate_id": "anthropic-blog:4dc1b7a8c0508de0",
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "normalized_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "url_hash": "4dc1b7a8c0508de0bbdad860c13f64b2e30dd424ff3fdaee7d80e0bf6a255905",
+          "suggested_doc_key": "2026-12-joint-statement-from-anthropic-and-openai-on-recent-advances-in-cryptogr-4dc1b7a8",
+          "suggested_article_path": "docs/services/anthropic-blog/2026-12-joint-statement-from-anthropic-and-openai-on-recent-advances-in-cryptogr-4dc1b7a8.md",
+          "candidate_score": 30.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "already_briefed": 19
+      }
+    },
+    {
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "raw_count": 10,
+      "candidate_count": 0,
+      "excluded_count": 10,
+      "top_candidates": [],
+      "excluded_reasons": {
+        "already_briefed": 10
+      }
+    },
+    {
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "raw_count": 20,
+      "candidate_count": 0,
+      "excluded_count": 20,
+      "top_candidates": [],
+      "excluded_reasons": {
+        "already_briefed": 20
+      }
+    },
+    {
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "raw_count": 20,
+      "candidate_count": 10,
+      "excluded_count": 10,
+      "top_candidates": [
+        {
+          "candidate_id": "hacker-news:8eddceffee2a1ce5",
+          "title": "RSS Still Works",
+          "normalized_url": "https://toolbox.rss.here.now/",
+          "url_hash": "8eddceffee2a1ce5278d5d91dadef15696106cbf31a37d12a86064f845ddd891",
+          "suggested_doc_key": "2026-12-rss-still-works-8eddceff",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-rss-still-works-8eddceff.md",
+          "candidate_score": 60.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 261점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 89개를 토론 신호로 반영했습니다.",
+            "RSS 순위 10위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:2e057679f49f6c78",
+          "title": "Anthropic is not living up to its ideals",
+          "normalized_url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+          "url_hash": "2e057679f49f6c78cd169fac9307789ab336824a49827e2d789feea961a38919",
+          "suggested_doc_key": "2026-12-anthropic-is-not-living-up-to-its-ideals-2e057679",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-anthropic-is-not-living-up-to-its-ideals-2e057679.md",
+          "candidate_score": 60.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 304점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 201개를 토론 신호로 반영했습니다.",
+            "RSS 순위 17위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:24a79709bbb3f9ad",
+          "title": "Yes, P-256 is probably cooked",
+          "normalized_url": "https://www.int08h.com/post/how-cooked-are-your-keys",
+          "url_hash": "24a79709bbb3f9ad8b741912877a439b101c9ba37e29fffcafb9d757d6d56886",
+          "suggested_doc_key": "2026-12-yes-p-256-is-probably-cooked-24a79709",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-yes-p-256-is-probably-cooked-24a79709.md",
+          "candidate_score": 60.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 236점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 117개를 토론 신호로 반영했습니다.",
+            "RSS 순위 20위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:9d0b38f897316284",
+          "title": "The bitter lesson for agent memory",
+          "normalized_url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+          "url_hash": "9d0b38f8973162846bfd2e5742ff4a367eb7b44f24718f85be19d81733d0c550",
+          "suggested_doc_key": "2026-12-the-bitter-lesson-for-agent-memory-9d0b38f8",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-the-bitter-lesson-for-agent-memory-9d0b38f8.md",
+          "candidate_score": 56.2,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "Hacker News 점수 130점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 41개를 토론 신호로 반영했습니다.",
+            "RSS 순위 5위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:e78807b5697078d3",
+          "title": "The need for at least a third mobile OS option",
+          "normalized_url": "https://blog.ovalerio.net/archives/3359",
+          "url_hash": "e78807b5697078d3659dd8940bfae917f59b3b0649540eddca20aa6b5dafa998",
+          "suggested_doc_key": "2026-12-the-need-for-at-least-a-third-mobile-os-option-e78807b5",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-the-need-for-at-least-a-third-mobile-os-option-e78807b5.md",
+          "candidate_score": 53.6,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 136점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 98개를 토론 신호로 반영했습니다.",
+            "RSS 순위 18위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "service_candidate_limit": 10
+      }
+    },
+    {
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "raw_count": 50,
+      "candidate_count": 1,
+      "excluded_count": 49,
+      "top_candidates": [
+        {
+          "candidate_id": "openai-blog:4f74d0be62886077",
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "normalized_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "url_hash": "4f74d0be62886077cb1d859622bdec2c22b9832b418ad52b8cde67587f0e9e4c",
+          "suggested_doc_key": "2026-12-joint-statement-from-openai-and-anthropic-on-recent-advances-in-cryptogr-4f74d0be",
+          "suggested_article_path": "docs/services/openai-blog/2026-12-joint-statement-from-openai-and-anthropic-on-recent-advances-in-cryptogr-4f74d0be.md",
+          "candidate_score": 39.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "RSS 순위 1위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "already_briefed": 48,
+        "low_quality": 1
+      }
+    }
+  ]
+}
