@@ -1,0 +1,113 @@
+{
+  "generated_at": "2026-12-07T03:00:52.786051+00:00",
+  "generated_for": "2026-12-07",
+  "stage": "writer",
+  "status": "success",
+  "agent": "openai",
+  "git_sha": "676c24a03a47caa26b565fbe32fbb33286f9db6c",
+  "github_run_id": "47739057912",
+  "decision_count": 4,
+  "decision_counts": {
+    "published": 4
+  },
+  "decisions": [
+    {
+      "candidate_id": "hacker-news:15836b6a47a7b08c",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "normalized_url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "article_doc_path": "docs/services/hacker-news/2026-12-making-open-source-models-reliable-research-assistants-for-mathematician-15836b6a.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI·연구",
+      "importance_level": "높음",
+      "confidence_score": 0.75,
+      "summary_scope": "feed_metadata_only",
+      "publish_reason_ko": "피드 메타데이터로 확인되는 제목과 원문 URL이 있고 Hacker News에서 높은 반응(점수 801, 댓글 294)을 보인 점을 근거로 기술 독자 관심이 높아 보입니다. 원문 전문은 제공되지 않아 본문 세부 내용은 확인할 수 없지만, 커뮤니티 반응 자체가 기사화 가치를 제공합니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "title",
+        "source_url",
+        "normalized_url",
+        "published_at",
+        "collected_at",
+        "service_name",
+        "service_key",
+        "hn_points",
+        "hn_comments",
+        "hn_comments_url",
+        "feed_summary",
+        "candidate_id",
+        "candidate_score"
+      ],
+      "candidate_score": 65.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:51f17c9e819cda79",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "normalized_url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "article_doc_path": "docs/services/hacker-news/2026-12-lutnick-meddled-in-nvidia-probes-so-much-that-his-deputies-went-to-fbi-51f17c9e.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "무역 규제·정부 감시",
+      "importance_level": "높음",
+      "confidence_score": 0.8,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "CBS 보도에 따르면 상무부 내부 수사에 고위층의 개입 의혹이 제기되고 수사관들이 FBI에 사건을 전달하는 이례적 조치가 발생했다는 점이 공공 이익과 규제 집행 관점에서 중요합니다. 관련 인물·금액·수사 축소 정황 등 구체적 근거가 있어 보도로 가치가 있습니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 60.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:b41ac3545b2253de",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Cracking the cryptogram in a Zürich law firm's window",
+      "normalized_url": "https://www.dogatekin.com/blog/zurich-cryptogram",
+      "article_doc_path": "docs/services/hacker-news/2026-12-cracking-the-cryptogram-in-a-z-rich-law-firm-s-window-b41ac354.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "Art · Cryptography",
+      "importance_level": "Medium",
+      "confidence_score": 0.87,
+      "summary_scope": "chunk_selection",
+      "publish_reason_ko": "제공된 근거(chunk-0001, chunk-0003, chunk-0004)는 취재성·기술적 흥미가 있는 공개 예술물 해독 과정을 상세히 설명하고 있으며, 라틴 원문(오비드의 Metamorphoses 일부)과 설치 연도(Anno Domini MMXV), 작가(작가 이름의 라틴화 및 실명 연결)을 명확히 드러냅니다. 해독 방법(기호 전사, 빈도·쿼드그램 분석, 시뮬레이티드 어닐링)과 기호 체계(48개 가능성 등)까지 기술적 근거가 있어 Today in Tech 독자에게 유용합니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0003",
+        "chunk-0004"
+      ],
+      "candidate_score": 59.8,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:204c9deb418e2e03",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "How fast can you break an elliptic curve?",
+      "normalized_url": "https://ecdlp.live/",
+      "article_doc_path": "docs/services/hacker-news/2026-12-how-fast-can-you-break-an-elliptic-curve-204c9deb.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "cryptography",
+      "importance_level": "high",
+      "confidence_score": 0.9,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "ecdlp.live는 RFC 9380에 연결된 근거와 함께 주요 소수 곡선 및 페어링 친화 곡선의 ECDLP(및 관련 공격) 실전 비용을 일관되게 추적하는 '라이브 캐너리'를 제공하며, secp256k1·Ed25519·P-256 같은 생산용 곡선과 BN254·BLS12-381 등 페어링 곡선의 추정 작업량(예: 2^128, ~2^124 등)을 명확히 제시해 보안 담당자와 개발자에게 즉각적으로 참고 가능한 기술 판단 근거를 제공하므로 Today in Tech에 게시할 가치가 있습니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 58.8,
+      "error_message": null
+    }
+  ]
+}

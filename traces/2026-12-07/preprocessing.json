@@ -1,0 +1,225 @@
+{
+  "generated_at": "2026-12-07T02:59:07.974608+00:00",
+  "generated_for": "2026-12-07",
+  "stage": "preprocessing",
+  "status": "success",
+  "git_sha": "676c24a03a47caa26b565fbe32fbb33286f9db6c",
+  "github_run_id": "47739057912",
+  "service_count": 5,
+  "duration_ms": 14,
+  "raw_count": 120,
+  "candidate_count": 10,
+  "excluded_count": 110,
+  "step_metrics": [
+    {
+      "step_name": "validation",
+      "input_count": 0,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 1,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "url_normalization",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 3,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "candidate_identity",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 2,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "run_deduplication",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 0,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "briefed_article_filter",
+      "input_count": 120,
+      "output_count": 21,
+      "excluded_count": 99,
+      "duration_ms": 6,
+      "reason_counts": {
+        "already_briefed": 99
+      }
+    },
+    {
+      "step_name": "candidate_scoring",
+      "input_count": 21,
+      "output_count": 21,
+      "excluded_count": 0,
+      "duration_ms": 1,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "candidate_quality_gate",
+      "input_count": 21,
+      "output_count": 20,
+      "excluded_count": 1,
+      "duration_ms": 0,
+      "reason_counts": {
+        "low_quality": 1
+      }
+    },
+    {
+      "step_name": "candidate_limiting",
+      "input_count": 20,
+      "output_count": 10,
+      "excluded_count": 10,
+      "duration_ms": 0,
+      "reason_counts": {
+        "service_candidate_limit": 10
+      }
+    }
+  ],
+  "services": [
+    {
+      "service_key": "anthropic-blog",
+      "service_name": "Anthropic Blog",
+      "raw_count": 20,
+      "candidate_count": 0,
+      "excluded_count": 20,
+      "top_candidates": [],
+      "excluded_reasons": {
+        "already_briefed": 20
+      }
+    },
+    {
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "raw_count": 10,
+      "candidate_count": 0,
+      "excluded_count": 10,
+      "top_candidates": [],
+      "excluded_reasons": {
+        "already_briefed": 10
+      }
+    },
+    {
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "raw_count": 20,
+      "candidate_count": 0,
+      "excluded_count": 20,
+      "top_candidates": [],
+      "excluded_reasons": {
+        "already_briefed": 20
+      }
+    },
+    {
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "raw_count": 20,
+      "candidate_count": 10,
+      "excluded_count": 10,
+      "top_candidates": [
+        {
+          "candidate_id": "hacker-news:15836b6a47a7b08c",
+          "title": "Making open-source models reliable research assistants for mathematicians",
+          "normalized_url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+          "url_hash": "15836b6a47a7b08cdd3d6c4712fd2517153773a30b531ad3d74699ef467b708d",
+          "suggested_doc_key": "2026-12-making-open-source-models-reliable-research-assistants-for-mathematician-15836b6a",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-making-open-source-models-reliable-research-assistants-for-mathematician-15836b6a.md",
+          "candidate_score": 65.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "Hacker News 점수 801점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 294개를 토론 신호로 반영했습니다.",
+            "RSS 순위 20위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:51f17c9e819cda79",
+          "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+          "normalized_url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+          "url_hash": "51f17c9e819cda79834515d0567529e2c016d691d247208eecd2518589a6e759",
+          "suggested_doc_key": "2026-12-lutnick-meddled-in-nvidia-probes-so-much-that-his-deputies-went-to-fbi-51f17c9e",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-lutnick-meddled-in-nvidia-probes-so-much-that-his-deputies-went-to-fbi-51f17c9e.md",
+          "candidate_score": 60.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 480점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 290개를 토론 신호로 반영했습니다.",
+            "RSS 순위 12위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:b41ac3545b2253de",
+          "title": "Cracking the cryptogram in a Zürich law firm's window",
+          "normalized_url": "https://www.dogatekin.com/blog/zurich-cryptogram",
+          "url_hash": "b41ac3545b2253deea7c253a3df7077074e97eda50e82e89da805adf02a61a98",
+          "suggested_doc_key": "2026-12-cracking-the-cryptogram-in-a-z-rich-law-firm-s-window-b41ac354",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-cracking-the-cryptogram-in-a-z-rich-law-firm-s-window-b41ac354.md",
+          "candidate_score": 59.8,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 439점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 74개를 토론 신호로 반영했습니다.",
+            "RSS 순위 19위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:204c9deb418e2e03",
+          "title": "How fast can you break an elliptic curve?",
+          "normalized_url": "https://ecdlp.live/",
+          "url_hash": "204c9deb418e2e039faa4d304983fd76dcee2f0e51d2b1a33cc20121070772a0",
+          "suggested_doc_key": "2026-12-how-fast-can-you-break-an-elliptic-curve-204c9deb",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-how-fast-can-you-break-an-elliptic-curve-204c9deb.md",
+          "candidate_score": 58.8,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 231점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 69개를 토론 신호로 반영했습니다.",
+            "RSS 순위 16위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:7f1bf5dc9e1fb48e",
+          "title": "NSA weighing restrictions on AI-powered cryptography work",
+          "normalized_url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
+          "url_hash": "7f1bf5dc9e1fb48ed829b53ae0f6a1d66eda56247bce3ef9b101b66190103389",
+          "suggested_doc_key": "2026-12-nsa-weighing-restrictions-on-ai-powered-cryptography-work-7f1bf5dc",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-nsa-weighing-restrictions-on-ai-powered-cryptography-work-7f1bf5dc.md",
+          "candidate_score": 56.3,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 163점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 139개를 토론 신호로 반영했습니다.",
+            "RSS 순위 11위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "service_candidate_limit": 10
+      }
+    },
+    {
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "raw_count": 50,
+      "candidate_count": 0,
+      "excluded_count": 50,
+      "top_candidates": [],
+      "excluded_reasons": {
+        "already_briefed": 49,
+        "low_quality": 1
+      }
+    }
+  ]
+}
