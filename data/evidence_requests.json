@@ -1487,13 +1487,13 @@
       ],
       "excluded_reason": null
     },
-    "status": "pending",
-    "attempts": 2,
-    "next_attempt_at": "2026-11-21T04:18:11.826716Z",
-    "last_failure": "access_denied",
-    "recovered_at": null,
-    "extraction_method": null,
-    "token_count": 0
+    "status": "ready",
+    "attempts": 3,
+    "next_attempt_at": "2026-12-14T02:59:22.749481Z",
+    "last_failure": null,
+    "recovered_at": "2026-12-07T02:59:22.749481Z",
+    "extraction_method": "precision",
+    "token_count": 1013
   },
   "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai": {
     "candidate": {
@@ -1540,13 +1540,13 @@
       ],
       "excluded_reason": null
     },
-    "status": "pending",
-    "attempts": 2,
-    "next_attempt_at": "2026-11-21T04:18:11.826716Z",
-    "last_failure": "access_denied",
-    "recovered_at": null,
-    "extraction_method": null,
-    "token_count": 0
+    "status": "ready",
+    "attempts": 3,
+    "next_attempt_at": "2026-12-14T02:59:22.749481Z",
+    "last_failure": null,
+    "recovered_at": "2026-12-07T02:59:22.749481Z",
+    "extraction_method": "precision",
+    "token_count": 360
   },
   "https://openai.com/index/lifeval": {
     "candidate": {
@@ -1593,13 +1593,13 @@
       ],
       "excluded_reason": null
     },
-    "status": "pending",
-    "attempts": 2,
-    "next_attempt_at": "2026-11-21T04:18:11.826716Z",
-    "last_failure": "access_denied",
-    "recovered_at": null,
-    "extraction_method": null,
-    "token_count": 0
+    "status": "ready",
+    "attempts": 3,
+    "next_attempt_at": "2026-12-14T02:59:22.749481Z",
+    "last_failure": null,
+    "recovered_at": "2026-12-07T02:59:22.749481Z",
+    "extraction_method": "precision",
+    "token_count": 523
   },
   "https://openai.com/index/grid-protectors-program": {
     "candidate": {
@@ -1645,13 +1645,13 @@
       ],
       "excluded_reason": null
     },
-    "status": "pending",
-    "attempts": 2,
-    "next_attempt_at": "2026-11-21T04:18:11.826716Z",
-    "last_failure": "access_denied",
-    "recovered_at": null,
-    "extraction_method": null,
-    "token_count": 0
+    "status": "ready",
+    "attempts": 3,
+    "next_attempt_at": "2026-12-14T02:59:22.749481Z",
+    "last_failure": null,
+    "recovered_at": "2026-12-07T02:59:22.749481Z",
+    "extraction_method": "precision",
+    "token_count": 1048
   },
   "https://openai.com/index/cisco-cyber": {
     "candidate": {
@@ -5686,8 +5686,8 @@
       "excluded_reason": null
     },
     "status": "pending",
-    "attempts": 0,
-    "next_attempt_at": "2026-11-22T02:58:08.229810Z",
+    "attempts": 1,
+    "next_attempt_at": "2026-12-09T02:59:22.749481Z",
     "last_failure": "access_denied",
     "recovered_at": null,
     "extraction_method": null,
@@ -6637,6 +6637,64 @@
     "attempts": 0,
     "next_attempt_at": "2026-12-07T02:56:48.576971Z",
     "last_failure": "thin_content",
+    "recovered_at": null,
+    "extraction_method": null,
+    "token_count": 0
+  },
+  "https://hy.tencent.ai/research/hymath?langVersion=en": {
+    "candidate": {
+      "candidate_id": "hacker-news:15836b6a47a7b08c",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "article": {
+        "source": "Hacker News",
+        "title": "Making open-source models reliable research assistants for mathematicians",
+        "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+        "published_at": "2026-12-06T16:04:41Z",
+        "collected_at": "2026-12-07T02:59:15.563537Z",
+        "summary": "<p>Article URL: <a href=\"https://hy.tencent.ai/research/hymath?langVersion=en\">https://hy.tencent.ai/research/hymath?langVersion=en</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50784883\">https://news.ycombinator.com/item?id=50784883</a></p>\n<p>Points: 801</p>\n<p># Comments: 294</p>",
+        "authors": [
+          "iamjs"
+        ],
+        "tags": [],
+        "metadata": {
+          "rss_rank": 20,
+          "hn_points": 801,
+          "hn_comments": 294,
+          "hn_comments_url": "https://news.ycombinator.com/item?id=50784883"
+        }
+      },
+      "normalized_url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "url_hash": "15836b6a47a7b08cdd3d6c4712fd2517153773a30b531ad3d74699ef467b708d",
+      "title_fingerprint": "making open source models reliable research assistants for mathematicians",
+      "feed_summary": "<p>Article URL: <a href=\"https://hy.tencent.ai/research/hymath?langVersion=en\">https://hy.tencent.ai/research/hymath?langVersion=en</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50784883\">https://news.ycombinator.com/item?id=50784883</a></p>\n<p>Points: 801</p>\n<p># Comments: 294</p>",
+      "suggested_doc_key": "2026-12-making-open-source-models-reliable-research-assistants-for-mathematician-15836b6a",
+      "suggested_article_path": "docs/services/hacker-news/2026-12-making-open-source-models-reliable-research-assistants-for-mathematician-15836b6a.md",
+      "candidate_score": 65.0,
+      "ranking_signals": {
+        "source_priority": 5,
+        "age_days": 0,
+        "freshness_score": 20.0,
+        "high_signal_count": 1,
+        "low_signal_count": 0,
+        "hn_points_score": 20.0,
+        "hn_comments_score": 15.0,
+        "rss_rank_score": 0.0
+      },
+      "ranking_reasons_ko": [
+        "서비스 기본 가중치 5점을 적용했습니다.",
+        "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+        "중요 키워드 1개를 감지해 가산했습니다.",
+        "Hacker News 점수 801점을 반응 신호로 반영했습니다.",
+        "Hacker News 댓글 294개를 토론 신호로 반영했습니다.",
+        "RSS 순위 20위를 우선순위 신호로 반영했습니다."
+      ],
+      "excluded_reason": null
+    },
+    "status": "pending",
+    "attempts": 0,
+    "next_attempt_at": "2026-12-08T02:59:22.747894Z",
+    "last_failure": "fetch_failed",
     "recovered_at": null,
     "extraction_method": null,
     "token_count": 0

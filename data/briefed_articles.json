@@ -15650,6 +15650,46 @@
       "status": "published",
       "briefed_at": "2026-12-06T03:00:00.283087Z",
       "candidate_score": 39.0
+    },
+    "15836b6a47a7b08cdd3d6c4712fd2517153773a30b531ad3d74699ef467b708d": {
+      "normalized_url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "title_fingerprint": "making open source models reliable research assistants for mathematicians",
+      "service_key": "hacker-news",
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "article_doc_path": "docs/services/hacker-news/2026-12-making-open-source-models-reliable-research-assistants-for-mathematician-15836b6a.md",
+      "status": "published",
+      "briefed_at": "2026-12-07T03:00:52.199107Z",
+      "candidate_score": 65.0
+    },
+    "51f17c9e819cda79834515d0567529e2c016d691d247208eecd2518589a6e759": {
+      "normalized_url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "title_fingerprint": "lutnick meddled in nvidia probes so much that his deputies went to fbi",
+      "service_key": "hacker-news",
+      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "article_doc_path": "docs/services/hacker-news/2026-12-lutnick-meddled-in-nvidia-probes-so-much-that-his-deputies-went-to-fbi-51f17c9e.md",
+      "status": "published",
+      "briefed_at": "2026-12-07T03:00:52.199149Z",
+      "candidate_score": 60.0
+    },
+    "b41ac3545b2253deea7c253a3df7077074e97eda50e82e89da805adf02a61a98": {
+      "normalized_url": "https://www.dogatekin.com/blog/zurich-cryptogram",
+      "title_fingerprint": "cracking the cryptogram in a z rich law firm s window",
+      "service_key": "hacker-news",
+      "title": "Cracking the cryptogram in a Zürich law firm's window",
+      "article_doc_path": "docs/services/hacker-news/2026-12-cracking-the-cryptogram-in-a-z-rich-law-firm-s-window-b41ac354.md",
+      "status": "published",
+      "briefed_at": "2026-12-07T03:00:52.199163Z",
+      "candidate_score": 59.8
+    },
+    "204c9deb418e2e039faa4d304983fd76dcee2f0e51d2b1a33cc20121070772a0": {
+      "normalized_url": "https://ecdlp.live/",
+      "title_fingerprint": "how fast can you break an elliptic curve",
+      "service_key": "hacker-news",
+      "title": "How fast can you break an elliptic curve?",
+      "article_doc_path": "docs/services/hacker-news/2026-12-how-fast-can-you-break-an-elliptic-curve-204c9deb.md",
+      "status": "published",
+      "briefed_at": "2026-12-07T03:00:52.199172Z",
+      "candidate_score": 58.8
     }
   }
 }
