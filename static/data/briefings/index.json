@@ -1,5 +1,5 @@
 {
-  "generated_for": "2026-12-07",
+  "generated_for": "2026-12-08",
   "services": {
     "anthropic-blog": "Anthropic Blog",
     "github-blog": "GitHub Blog",
@@ -1439,6 +1439,19 @@
       "new": false
     },
     {
+      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-allstate-ceo-widespread-tech-outage-was-necessary-and-done-intentionally-7e1a5044.md",
+      "status": "published",
+      "score": 66.0,
+      "briefed_at": null,
+      "published_at": "2026-12-08",
+      "excerpt": "Allstate CEO 톰 윌슨은 11월 23일 시작된 다주간 기술중단이 '필요에 따라 고의로' 시스템을 셧다운한 결과라고 내부 팟캐스트에서 밝혔지만, 구체적 원인과 사이버공격 여부는 공개하지 않았다.",
+      "featured": false,
+      "new": true
+    },
+    {
       "title": "Tencent Releases and Open-Sources Tencent Hy4 Preview",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -1539,6 +1552,19 @@
       "briefed_at": "2026-06-29",
       "published_at": "2026-06-29",
       "excerpt": "인터넷이 강력한 소통 도구임에도 불구하고 그 기반 인프라가 사용자 데이터 수집과 주의력 착취로 활용돼 왔다는 문제의식에서 출발한다는 점을 Human-Centered Computing Foundation(HCCF)이 제기한다. HCCF는 웹을 위한 대안적 아키텍처를 만들겠다는 비전을 제시하며, 인간 중심적 기술 원칙을 전…",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-making-open-source-models-reliable-research-assistants-for-mathematician-15836b6a.md",
+      "status": "published",
+      "score": 65.0,
+      "briefed_at": "2026-12-07",
+      "published_at": "2026-12-06",
+      "excerpt": "피드 기준으로는 'Making open-source models reliable research assistants for mathematicians'라는 글이 Tencent Hy 연구 페이지에 올라왔고, Hacker News에서 801점·댓글 294개로 큰 반향을 일으켰습니다. 원문은 제공된 URL에서 확인할 수 있습…",
       "featured": false,
       "new": false
     },
@@ -3090,15 +3116,15 @@
       "new": false
     },
     {
-      "title": "Making open-source models reliable research assistants for mathematicians",
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-making-open-source-models-reliable-research-assistants-for-mathematician-15836b6a.md",
+      "href": "./services/hacker-news/2026-12-ask-hn-is-ai-skill-irrelevant-1f700d41.md",
       "status": "published",
       "score": 65.0,
       "briefed_at": null,
-      "published_at": "2026-12-06",
-      "excerpt": "피드 기준으로는 'Making open-source models reliable research assistants for mathematicians'라는 글이 Tencent Hy 연구 페이지에 올라왔고, Hacker News에서 801점·댓글 294개로 큰 반향을 일으켰습니다. 원문은 제공된 URL에서 확인할 수 있습…",
+      "published_at": "2026-12-07",
+      "excerpt": "Hacker News 토론에서 작성자는 \"AI 스킬은 무의미하다\"고 주장하며 **사용자 도메인 지식과 모델 능력**이 결과 품질을 거의 결정한다고 했다. 워크플로는 개인 선호 차원이며, 기본 맥락 제공에 실패하면 무능력해질 수 있다고 경고했다.",
       "featured": false,
       "new": true
     },
@@ -3205,6 +3231,19 @@
       "excerpt": "쿼리 플래너는 조인 순서와 스캔·조인 알고리듬 조합의 조합 폭 때문에 여전히 어려운 문제이며, 실행 시간이라는 단일 검증 축이 존재한다는 점에서 언어모델을 활용해 ‘빠른 실행’을 직접 최적화하는 접근이 가능하다고 저자는 제시한다. 저자는 pg_hint_plan로 Postgres에게 힌트를 주는 형식으로 문제를 재구성하고…",
       "featured": false,
       "new": false
+    },
+    {
+      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-p-5ca1293a.md",
+      "status": "published",
+      "score": 64.4,
+      "briefed_at": null,
+      "published_at": "2026-12-07",
+      "excerpt": "Linux 커널 IPv6 연결 추적의 21년된 취약점(CVE-2026-139281, CVSS 9.1)이 확장 헤더 오프셋이 u8로 래핑되며 상태형 방화벽을 우회할 수 있어 즉시 패치(예: 5.10.275, 7.3.6 등)를 권고합니다.",
+      "featured": false,
+      "new": true
     },
     {
       "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
@@ -5114,6 +5153,19 @@
       "briefed_at": "2026-10-13",
       "published_at": "2026-10-12",
       "excerpt": "Agent37은 AI 에이전트를 위한 '저비용 샌드박스'를 표방하며 호스트당 평균 비용을 업계의 10% 이하로 낮췄다고 소개한다. 창업자 비슈누는 고객당 평균 지출을 월 $0.37로 제시하고, 무료 플랜의 인프라 비용은 사용자당 월 $0.05~$0.10 수준이라고 밝힌다. 초기에는 OpenClaw 래퍼로 시작했으나 다양…",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-lutnick-meddled-in-nvidia-probes-so-much-that-his-deputies-went-to-fbi-51f17c9e.md",
+      "status": "published",
+      "score": 60.0,
+      "briefed_at": "2026-12-07",
+      "published_at": "2026-12-06",
+      "excerpt": "CBS 보도에 따르면 상무장관 하워드 루트닉이 작년 엔비디아 칩 수출 조사에 반복 개입해 내부 수사관들이 FBI로 조사를 넘겼고, 수십 건(약 50~60건)의 조사가 중단됐다고 전해집니다.",
       "featured": false,
       "new": false
     },
@@ -8459,15 +8511,15 @@
       "new": false
     },
     {
-      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-lutnick-meddled-in-nvidia-probes-so-much-that-his-deputies-went-to-fbi-51f17c9e.md",
+      "href": "./services/hacker-news/2026-12-unprivileged-users-can-hijack-tcp-ports-on-linux-kernels-since-4-11-4bd4e12a.md",
       "status": "published",
       "score": 60.0,
       "briefed_at": null,
-      "published_at": "2026-12-06",
-      "excerpt": "CBS 보도에 따르면 상무장관 하워드 루트닉이 작년 엔비디아 칩 수출 조사에 반복 개입해 내부 수사관들이 FBI로 조사를 넘겼고, 수십 건(약 50~60건)의 조사가 중단됐다고 전해집니다.",
+      "published_at": "2026-12-07",
+      "excerpt": "피드 기준으로는 Openwall(oss-security) 보고와 관련 글에서 '리눅스 커널 4.11 이후 버전에서 권한 없는 사용자가 TCP 포트를 가로챌 수 있다'고 보고되었으며 관련 작성자·원문 링크와 Hacker News 반응(552점, 댓글 127개)이 확인됩니다.",
       "featured": false,
       "new": true
     },
@@ -8491,11 +8543,11 @@
       "href": "./services/hacker-news/2026-12-cracking-the-cryptogram-in-a-z-rich-law-firm-s-window-b41ac354.md",
       "status": "published",
       "score": 59.8,
-      "briefed_at": null,
+      "briefed_at": "2026-12-07",
       "published_at": "2026-12-06",
       "excerpt": "취리히 Höschgasse의 법무법인 사무실 창문에 새겨진 암호문이 해독되어 오비드 'Metamorphoses' I권(89–150절) 일부임이 확인되었고, 설치자·발주자(법률가 명칭의 라틴화)와 작가가 Urs Beat Roth로 특정되었습니다. 해독은 기호 전사·빈도 분석과 쿼드그램 기반 시뮬레이티드 어닐링으로 이뤄졌습…",
       "featured": false,
-      "new": true
+      "new": false
     },
     {
       "title": "OpenAI’s head of ethics leaves less than a year after joining",
@@ -8647,11 +8699,11 @@
       "href": "./services/hacker-news/2026-12-how-fast-can-you-break-an-elliptic-curve-204c9deb.md",
       "status": "published",
       "score": 58.8,
-      "briefed_at": null,
+      "briefed_at": "2026-12-07",
       "published_at": "2026-12-06",
       "excerpt": "ecdlp.live는 RFC 9380 근거와 함께 주요 타원곡선의 실제 파괴 비용을 일일 추적합니다. 예컨대 secp256k1·P-256은 2^128, Ed25519는 2^126, BLS12-381은 약 2^124 작업으로 표기되어 실무적 보안 기준 판단에 참고가 됩니다.",
       "featured": false,
-      "new": true
+      "new": false
     },
     {
       "title": "What to learn to be a graphics programmer",
@@ -9874,6 +9926,19 @@
       "excerpt": "Git 2.55는 대형 저장소 관리와 메타데이터 유지비용을 줄이기 위한 실용적 개선에 초점을 맞췄다. 가장 큰 변화 가운데 하나는 증분 멀티팩 인덱스(incremental MIDX)를 직접 쓰도록 git repack을 확장한 것으로, --write-midx=incremental 모드에서 기본적으로는 기존 레이어를 건드리…",
       "featured": false,
       "new": false
+    },
+    {
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "href": "./services/github-blog/2026-12-copilot-fusion-1-among-coding-agents-at-one-third-the-cost-f58d0107.md",
+      "status": "published",
+      "score": 47.0,
+      "briefed_at": null,
+      "published_at": "2026-12-07",
+      "excerpt": "GitHub이 Copilot Fusion을 일반 제공하며, 턴별로 모델·워크플로우·추론 강도를 선택하는 방식으로 Copilot Fusion Max가 Artificial Analysis Coding Agent Index v2.1에서 1위(점수 60)를 기록했고 작업당 비용은 $4.13이라고 밝혔다.",
+      "featured": false,
+      "new": true
     },
     {
       "title": "'Crush this lady': how eBay harassment campaign led to $56M payout",
@@ -12695,6 +12760,19 @@
       "excerpt": "피드 기준으로는 Anthropic이 Claude Fable 5와 Claude Mythos 5를 발표했습니다. Claude Fable 5는 ‘Mythos‑class’ 모델로 일반 사용에 맞게 안전하게 설계되었다고 요약되어 있습니다. 제공된 정보만 보면 출시 사실과 안전성 강조가 핵심입니다. 기술적 세부사항이나 배포 방식…",
       "featured": false,
       "new": false
+    },
+    {
+      "title": "Pomelli can now turn your photos and video clips into short promo videos.",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-12-pomelli-can-now-turn-your-photos-and-video-clips-into-short-promo-videos-71f18e3e.md",
+      "status": "published",
+      "score": 40.0,
+      "briefed_at": null,
+      "published_at": "2026-12-07",
+      "excerpt": "Google Labs의 실험적 AI 마케팅 도구 Pomelli가 사진과 휴대폰 클립만으로 세 가지 영상 형식(세로형 프로모 비디오, 클립 하이라이트 릴, 정지화면 애니메이션)을 자동 생성할 수 있게 됐다. 생성물은 다운로드·공유 가능하며 영어로 무료 제공(18세 이상·지원 국가 한정)된다.",
+      "featured": false,
+      "new": true
     },
     {
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -16192,6 +16270,19 @@
       "excerpt": "피드 기준으로는 GitHub가 CC0-1.0 라이선스 아래 새로운 저장소 수준(repository-level) 데이터셋을 공개했습니다. 데이터셋은 README, 이슈, 풀 리퀘스트 등 개발자 생성 멀티링구얼 콘텐츠를 발견하도록 설계되었다고 나옵니다. 제공된 정보만 보면 이 데이터셋은 멀티언어 AI를 연구·개발하는 연구자…",
       "featured": false,
       "new": false
+    },
+    {
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-12-join-google-and-kaggle-s-new-ai-evaluation-intensive-cc0676b0.md",
+      "status": "published",
+      "score": 36.0,
+      "briefed_at": null,
+      "published_at": "2026-12-07",
+      "excerpt": "Google과 Kaggle이 2027년 1월 25~29일 무료로 '5-Day AI Evaluation Intensive'를 시행한다. 에이전트 검증을 목표로 플랫폼 중립적 화이트페이퍼·코드랩·사례·라이브스트림을 제공해 엄격한 평가 설계 역량을 배양한다.",
+      "featured": false,
+      "new": true
     },
     {
       "title": "Ask Family Link makes managing parental controls easier",

@@ -15690,6 +15690,76 @@
       "status": "published",
       "briefed_at": "2026-12-07T03:00:52.199172Z",
       "candidate_score": 58.8
+    },
+    "f58d010746dbdb644e0b4a5784b74742c42058981994d7c7c77d398e7b305bf1": {
+      "normalized_url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+      "title_fingerprint": "copilot fusion 1 among coding agents at one third the cost",
+      "service_key": "github-blog",
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "article_doc_path": "docs/services/github-blog/2026-12-copilot-fusion-1-among-coding-agents-at-one-third-the-cost-f58d0107.md",
+      "status": "published",
+      "briefed_at": "2026-12-08T07:27:42.975117Z",
+      "candidate_score": 47.0
+    },
+    "71f18e3e2b4ebe38e33a12661d62b2d77fbfb0dc8031d5166606b72c285b77f2": {
+      "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update",
+      "title_fingerprint": "pomelli can now turn your photos and video clips into short promo videos",
+      "service_key": "google-blog",
+      "title": "Pomelli can now turn your photos and video clips into short promo videos.",
+      "article_doc_path": "docs/services/google-blog/2026-12-pomelli-can-now-turn-your-photos-and-video-clips-into-short-promo-videos-71f18e3e.md",
+      "status": "published",
+      "briefed_at": "2026-12-08T07:27:42.975157Z",
+      "candidate_score": 40.0
+    },
+    "cc0676b033594f75df681dc0125908dd81d7d7e9648d8181b2292dda571cfa99": {
+      "normalized_url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
+      "title_fingerprint": "join google and kaggle s new ai evaluation intensive",
+      "service_key": "google-blog",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "article_doc_path": "docs/services/google-blog/2026-12-join-google-and-kaggle-s-new-ai-evaluation-intensive-cc0676b0.md",
+      "status": "published",
+      "briefed_at": "2026-12-08T07:27:42.975172Z",
+      "candidate_score": 36.0
+    },
+    "7e1a5044e8787ca2727f1fcc226818183da2f420d178b8ab231a0119469746b3": {
+      "normalized_url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally",
+      "title_fingerprint": "allstate ceo widespread tech outage was necessary and done intentionally",
+      "service_key": "hacker-news",
+      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "article_doc_path": "docs/services/hacker-news/2026-12-allstate-ceo-widespread-tech-outage-was-necessary-and-done-intentionally-7e1a5044.md",
+      "status": "published",
+      "briefed_at": "2026-12-08T07:27:42.975182Z",
+      "candidate_score": 66.0
+    },
+    "1f700d41f830aaca1d7f3dc7e8f43c85ec9fddbef3d408e9fcbd55e251db0095": {
+      "normalized_url": "https://news.ycombinator.com/item?id=50796504",
+      "title_fingerprint": "ask hn is ai skill irrelevant",
+      "service_key": "hacker-news",
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "article_doc_path": "docs/services/hacker-news/2026-12-ask-hn-is-ai-skill-irrelevant-1f700d41.md",
+      "status": "published",
+      "briefed_at": "2026-12-08T07:27:42.975190Z",
+      "candidate_score": 65.0
+    },
+    "5ca1293a58f655f474b52404313f01beb3edb2ef4e6f02731d8062177d8e0f25": {
+      "normalized_url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets",
+      "title_fingerprint": "21 year old linux kernel flaw enables firewall bypass via crafted ipv6 packets",
+      "service_key": "hacker-news",
+      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+      "article_doc_path": "docs/services/hacker-news/2026-12-21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-p-5ca1293a.md",
+      "status": "published",
+      "briefed_at": "2026-12-08T07:27:42.975197Z",
+      "candidate_score": 64.4
+    },
+    "4bd4e12af03766f1d3b46111ad2a099d418d297f877fccee33ededca71cbf4ed": {
+      "normalized_url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "title_fingerprint": "unprivileged users can hijack tcp ports on linux kernels since 4 11",
+      "service_key": "hacker-news",
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "article_doc_path": "docs/services/hacker-news/2026-12-unprivileged-users-can-hijack-tcp-ports-on-linux-kernels-since-4-11-4bd4e12a.md",
+      "status": "published",
+      "briefed_at": "2026-12-08T07:27:42.975204Z",
+      "candidate_score": 60.0
     }
   }
 }
