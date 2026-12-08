@@ -1,0 +1,173 @@
+{
+  "generated_at": "2026-12-08T07:27:43.620045+00:00",
+  "generated_for": "2026-12-08",
+  "stage": "writer",
+  "status": "success",
+  "agent": "openai",
+  "git_sha": "9e70208c1720890d56642505f1f4ed2b84faad4f",
+  "github_run_id": "48010032747",
+  "decision_count": 7,
+  "decision_counts": {
+    "published": 7
+  },
+  "decisions": [
+    {
+      "candidate_id": "github-blog:f58d010746dbdb64",
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "normalized_url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+      "article_doc_path": "docs/services/github-blog/2026-12-copilot-fusion-1-among-coding-agents-at-one-third-the-cost-f58d0107.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI & ML",
+      "importance_level": "High",
+      "confidence_score": 0.9,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "GitHub가 Copilot Fusion을 전 Copilot 요금제에 일반 제공하면서, 에이전트 수준의 모델·워크플로우·추론 강도를 '턴 단위'로 자동 선택하는 기술적 메커니즘과 정책(버전화된 의사결정표, 캐시·루트 모델 전략, 헬스 체크 등)을 상세히 공개했고, 독립 평가에서 Copilot Fusion Max가 Artificial Analysis Coding Agent Index v2.1에서 17개 에이전트 중 1위를 차지(점수 60)하며 비용과 성능 수치까지 제시해 뉴스 가치가 높습니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002",
+        "chunk-0003"
+      ],
+      "candidate_score": 47.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "google-blog:71f18e3e2b4ebe38",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "title": "Pomelli can now turn your photos and video clips into short promo videos.",
+      "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update",
+      "article_doc_path": "docs/services/google-blog/2026-12-pomelli-can-now-turn-your-photos-and-video-clips-into-short-promo-videos-71f18e3e.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "Google Labs",
+      "importance_level": "Medium",
+      "confidence_score": 0.9,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "공식 블로그 근거로 Pomelli의 세 가지 새 영상 생성 기능(프로모 비디오·하이라이트 릴·정지화면 애니메이션)과 이용 조건(영어·무료·18세 이상·지원 국가)이 명확히 제시돼 기술독자에게 유의미한 업데이트여서 게시합니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 40.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "google-blog:cc0676b033594f75",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "normalized_url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
+      "article_doc_path": "docs/services/google-blog/2026-12-join-google-and-kaggle-s-new-ai-evaluation-intensive-cc0676b0.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "Developer tools",
+      "importance_level": "Medium",
+      "confidence_score": 0.9,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "Google과 Kaggle이 개발자·AI 엔지니어 대상의 무료 5일 과정(2027-01-25~29)을 공동 개설했고, 플랫폼 중립적 교육 자료와 실제 Kaggle 벤치마크 사례를 통해 에이전트 평가 설계 능력을 실무적으로 강화한다는 점이 개발자 독자에게 실용적 가치가 있어 게시합니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 36.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:7e1a5044e8787ca2",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "normalized_url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally",
+      "article_doc_path": "docs/services/hacker-news/2026-12-allstate-ceo-widespread-tech-outage-was-necessary-and-done-intentionally-7e1a5044.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "사이버보안·운영중단",
+      "importance_level": "높음",
+      "confidence_score": 0.88,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "CEO의 내부 발언에서 다주간 서비스 중단을 '**필요에 따라 고의로**' 실시했다고 확인되었으며(영상 입수·검증된 TechCrunch 보도), 대리점 운영 피해·보상, 내부 통신 부실, SEC 공시 미이행 여부 등 실무·규제적 함의가 명확해 보도 가치가 높습니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 66.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:1f700d41f830aaca",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "normalized_url": "https://news.ycombinator.com/item?id=50796504",
+      "article_doc_path": "docs/services/hacker-news/2026-12-ask-hn-is-ai-skill-irrelevant-1f700d41.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI 생산성 논쟁",
+      "importance_level": "medium",
+      "confidence_score": 0.8,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "Hacker News에 올라온 토론형 게시물이 높은 반응(포인트·댓글)을 얻고 있어 실무자 관점에서 'AI 스킬'의 의미를 재검토할 계기를 제공하므로 게시 가치가 있습니다. 원문에서 제기한 핵심 주장과 한정된 근거를 그대로 전달하고, 실무적 해석을 덧붙였습니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "hn_points:289",
+        "hn_comments:264"
+      ],
+      "candidate_score": 65.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:5ca1293a58f655f4",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+      "normalized_url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets",
+      "article_doc_path": "docs/services/hacker-news/2026-12-21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-p-5ca1293a.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "보안",
+      "importance_level": "높음",
+      "confidence_score": 0.88,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "Linux 커널의 IPv6 연결 추적 모듈에서 21년간 존재한 치명적 취약점(CVE-2026-139281, CVSS 9.1)이 공개되었고, 상태형 iptables/nftables 방화벽 우회 가능성이 있어 즉시 패치 권고가 근거에 따라 명확함.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 64.4,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:4bd4e12af03766f1",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "normalized_url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "article_doc_path": "docs/services/hacker-news/2026-12-unprivileged-users-can-hijack-tcp-ports-on-linux-kernels-since-4-11-4bd4e12a.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "보안",
+      "importance_level": "높음",
+      "confidence_score": 0.75,
+      "summary_scope": "feed_metadata_only",
+      "publish_reason_ko": "피드 메타데이터(제목·링크·작성자·게시일)로 취약성 보고가 명시되어 있고 Hacker News에서 높은 관심(점수 552, 댓글 127)을 받음. 기술 독자에게 신속히 알릴 가치가 있음.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "candidate_id: hacker-news:4bd4e12af03766f1",
+        "title: Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+        "source_url: https://www.openwall.com/lists/oss-security/2026/12/07/3",
+        "feed_summary: https://agus.red/writeups/tcp-port-hijack/; Comments URL: https://news.ycombinator.com/item?id=50800677; Points: 552; # Comments: 127",
+        "authors: acossta",
+        "published_at: 2026-12-07T21:06:26+00:00",
+        "metadata.hn_points: 552",
+        "metadata.hn_comments: 127"
+      ],
+      "candidate_score": 60.0,
+      "error_message": null
+    }
+  ]
+}
