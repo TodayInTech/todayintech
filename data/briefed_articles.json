@@ -15760,6 +15760,126 @@
       "status": "published",
       "briefed_at": "2026-12-08T07:27:42.975204Z",
       "candidate_score": 60.0
+    },
+    "dffb78c814c98f33f03cf85c83d3a39e9f37cec38d23b455bb45809f5782dc8c": {
+      "normalized_url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+      "title_fingerprint": "secure your repository in two minutes with gh secure",
+      "service_key": "github-blog",
+      "title": "Secure your repository in two minutes with gh secure",
+      "article_doc_path": "docs/services/github-blog/2026-12-secure-your-repository-in-two-minutes-with-gh-secure-dffb78c8.md",
+      "status": "published",
+      "briefed_at": "2026-12-09T06:26:28.189463Z",
+      "candidate_score": 42.0
+    },
+    "dd8cfd0a4d0efedb24b39632e582c75c0696a5b9bedef200d467bcd8e7722f00": {
+      "normalized_url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
+      "title_fingerprint": "create and edit images in search with nano banana 3 our best image model yet",
+      "service_key": "google-blog",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "article_doc_path": "docs/services/google-blog/2026-12-create-and-edit-images-in-search-with-nano-banana-3-our-best-image-model-dd8cfd0a.md",
+      "status": "published",
+      "briefed_at": "2026-12-09T06:26:28.189499Z",
+      "candidate_score": 45.0
+    },
+    "65949432abcb606cdc9b2665bf24ce55abaf5948fc40f3aaeb1c88039eb9338f": {
+      "normalized_url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics",
+      "title_fingerprint": "see what worked in 2026 before you plan 2027 with ask advisor in google analytics",
+      "service_key": "google-blog",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "article_doc_path": "docs/services/google-blog/2026-12-see-what-worked-in-2026-before-you-plan-2027-with-ask-advisor-in-google-65949432.md",
+      "status": "published",
+      "briefed_at": "2026-12-09T06:26:28.189509Z",
+      "candidate_score": 38.0
+    },
+    "78a590fe7d646955f2794eaa0a121c958339b50fe1894bf22bb51d7ebe79884a": {
+      "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3",
+      "title_fingerprint": "bringing nano banana 3 to google flow",
+      "service_key": "google-blog",
+      "title": "Bringing Nano Banana 3 to Google Flow",
+      "article_doc_path": "docs/services/google-blog/2026-12-bringing-nano-banana-3-to-google-flow-78a590fe.md",
+      "status": "published",
+      "briefed_at": "2026-12-09T06:26:28.189515Z",
+      "candidate_score": 36.0
+    },
+    "6d1c9701f922fad143d07c5cdb4b518c6c9412221c2df32faea95c6cd4cebcfc": {
+      "normalized_url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app",
+      "title_fingerprint": "introducing nano banana 3 and a fresh new image experience in gemini",
+      "service_key": "google-blog",
+      "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+      "article_doc_path": "docs/services/google-blog/2026-12-introducing-nano-banana-3-and-a-fresh-new-image-experience-in-gemini-6d1c9701.md",
+      "status": "published",
+      "briefed_at": "2026-12-09T06:26:28.189521Z",
+      "candidate_score": 34.0
+    },
+    "f95960ba7f34ef7f62a18844ff0b539b8890a74a1c21e2a3b5cbd98a0e83affc": {
+      "normalized_url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+      "title_fingerprint": "gamestop exits its entire bitcoin position at below purchase price",
+      "service_key": "hacker-news",
+      "title": "GameStop exits its entire Bitcoin position at below purchase price",
+      "article_doc_path": "docs/services/hacker-news/2026-12-gamestop-exits-its-entire-bitcoin-position-at-below-purchase-price-f95960ba.md",
+      "status": "published",
+      "briefed_at": "2026-12-09T06:26:28.189527Z",
+      "candidate_score": 72.0
+    },
+    "dd3328d3d7bf3dee1e6ba90d312e0472885a007d8a94dd937b733cc619947ba1": {
+      "normalized_url": "https://news.ycombinator.com/item?id=50808749",
+      "title_fingerprint": "ask hn i m burned out",
+      "service_key": "hacker-news",
+      "title": "Ask HN: I'm burned out",
+      "article_doc_path": "docs/services/hacker-news/2026-12-ask-hn-i-m-burned-out-dd3328d3.md",
+      "status": "published",
+      "briefed_at": "2026-12-09T06:26:28.189532Z",
+      "candidate_score": 70.0
+    },
+    "81e805207dcd7f28106ffab92f810a208873a5298adb9e5815c2dd62dbc70816": {
+      "normalized_url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+      "title_fingerprint": "after the lead detonation in iowa",
+      "service_key": "hacker-news",
+      "title": "After the Lead Detonation in Iowa",
+      "article_doc_path": "docs/services/hacker-news/2026-12-after-the-lead-detonation-in-iowa-81e80520.md",
+      "status": "published",
+      "briefed_at": "2026-12-09T06:26:28.189538Z",
+      "candidate_score": 66.0
+    },
+    "7bf182a7c57873d143276574f9c5f7d2c5712cfb2dcd3b57916ac874b82155db": {
+      "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
+      "title_fingerprint": "nano banana 3",
+      "service_key": "hacker-news",
+      "title": "Nano Banana 3",
+      "article_doc_path": "docs/services/hacker-news/2026-12-nano-banana-3-7bf182a7.md",
+      "status": "published",
+      "briefed_at": "2026-12-09T06:26:28.189543Z",
+      "candidate_score": 65.0
+    },
+    "ed1489c8631c87b39cf4db2212ec22c0b90e2f6ca25a83a8e9bc7de3c28bb50a": {
+      "normalized_url": "https://openai.com/index/vulnerability-response-with-ai",
+      "title_fingerprint": "scaling a coordinated response to critical vulnerabilities",
+      "service_key": "openai-blog",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "article_doc_path": "docs/services/openai-blog/2026-12-scaling-a-coordinated-response-to-critical-vulnerabilities-ed1489c8.md",
+      "status": "published",
+      "briefed_at": "2026-12-09T06:26:28.189549Z",
+      "candidate_score": 44.0
+    },
+    "9d9823e93f22dcd61429d201f04c2608fbd34daff3296a2ba580357cd9a4a51c": {
+      "normalized_url": "https://openai.com/index/millennium-expands-openai-access",
+      "title_fingerprint": "millennium expands access to openai models and expertise",
+      "service_key": "openai-blog",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "article_doc_path": "docs/services/openai-blog/2026-12-millennium-expands-access-to-openai-models-and-expertise-9d9823e9.md",
+      "status": "published",
+      "briefed_at": "2026-12-09T06:26:28.189560Z",
+      "candidate_score": 42.0
+    },
+    "6e720a665ec56d087e1ee86924c5959bb16e8bee84b3fa1eca18044464737fa5": {
+      "normalized_url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "title_fingerprint": "perplexity builds and secures ai search with codex and daybreak",
+      "service_key": "openai-blog",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "article_doc_path": "docs/services/openai-blog/2026-12-perplexity-builds-and-secures-ai-search-with-codex-and-daybreak-6e720a66.md",
+      "status": "published",
+      "briefed_at": "2026-12-09T06:26:28.189565Z",
+      "candidate_score": 38.0
     }
   }
 }

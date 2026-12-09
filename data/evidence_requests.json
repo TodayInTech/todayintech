@@ -1696,13 +1696,13 @@
       ],
       "excluded_reason": null
     },
-    "status": "pending",
-    "attempts": 2,
-    "next_attempt_at": "2026-11-23T02:55:42.408895Z",
-    "last_failure": "access_denied",
-    "recovered_at": null,
-    "extraction_method": null,
-    "token_count": 0
+    "status": "ready",
+    "attempts": 3,
+    "next_attempt_at": "2026-12-16T06:21:00.614593Z",
+    "last_failure": null,
+    "recovered_at": "2026-12-09T06:21:00.614593Z",
+    "extraction_method": "precision",
+    "token_count": 635
   },
   "https://openai.com/index/accelerating-engineering-for-the-physical-world": {
     "candidate": {
@@ -1748,13 +1748,13 @@
       ],
       "excluded_reason": null
     },
-    "status": "pending",
-    "attempts": 2,
-    "next_attempt_at": "2026-11-23T02:55:42.408895Z",
-    "last_failure": "access_denied",
-    "recovered_at": null,
-    "extraction_method": null,
-    "token_count": 0
+    "status": "ready",
+    "attempts": 3,
+    "next_attempt_at": "2026-12-16T06:21:00.614593Z",
+    "last_failure": null,
+    "recovered_at": "2026-12-09T06:21:00.614593Z",
+    "extraction_method": "precision",
+    "token_count": 1139
   },
   "https://openai.com/index/heimstaden": {
     "candidate": {
@@ -1798,13 +1798,13 @@
       ],
       "excluded_reason": null
     },
-    "status": "pending",
-    "attempts": 2,
-    "next_attempt_at": "2026-11-23T02:55:42.408895Z",
-    "last_failure": "access_denied",
-    "recovered_at": null,
-    "extraction_method": null,
-    "token_count": 0
+    "status": "ready",
+    "attempts": 3,
+    "next_attempt_at": "2026-12-16T06:21:00.614593Z",
+    "last_failure": null,
+    "recovered_at": "2026-12-09T06:21:00.614593Z",
+    "extraction_method": "precision",
+    "token_count": 1736
   },
   "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer": {
     "candidate": {
@@ -5795,8 +5795,8 @@
       "excluded_reason": null
     },
     "status": "pending",
-    "attempts": 0,
-    "next_attempt_at": "2026-11-23T01:53:01.408722Z",
+    "attempts": 1,
+    "next_attempt_at": "2026-12-11T06:21:00.614593Z",
     "last_failure": "thin_content",
     "recovered_at": null,
     "extraction_method": null,
@@ -5852,8 +5852,8 @@
       "excluded_reason": null
     },
     "status": "pending",
-    "attempts": 0,
-    "next_attempt_at": "2026-11-24T02:08:49.589175Z",
+    "attempts": 1,
+    "next_attempt_at": "2026-12-11T06:21:00.614593Z",
     "last_failure": "thin_content",
     "recovered_at": null,
     "extraction_method": null,
@@ -6752,6 +6752,121 @@
     "attempts": 0,
     "next_attempt_at": "2026-12-09T07:24:15.406853Z",
     "last_failure": "title_mismatch",
+    "recovered_at": null,
+    "extraction_method": null,
+    "token_count": 0
+  },
+  "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price": {
+    "candidate": {
+      "candidate_id": "hacker-news:f95960ba7f34ef7f",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "article": {
+        "source": "Hacker News",
+        "title": "GameStop exits its entire Bitcoin position at below purchase price",
+        "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+        "published_at": "2026-12-09T00:32:14Z",
+        "collected_at": "2026-12-09T06:20:55.363698Z",
+        "summary": "<p><a href=\"https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Discloses-Third-Quarter-2026-Results/default.aspx\" rel=\"nofollow\">https://investor.gamestop.com/news-releases/news-details/202...</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50816784\">https://news.ycombinator.com/item?id=50816784</a></p>\n<p>Points: 214</p>\n<p># Comments: 122</p>",
+        "authors": [
+          "mrkn1"
+        ],
+        "tags": [],
+        "metadata": {
+          "rss_rank": 3,
+          "hn_points": 214,
+          "hn_comments": 122,
+          "hn_comments_url": "https://news.ycombinator.com/item?id=50816784"
+        }
+      },
+      "normalized_url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+      "url_hash": "f95960ba7f34ef7f62a18844ff0b539b8890a74a1c21e2a3b5cbd98a0e83affc",
+      "title_fingerprint": "gamestop exits its entire bitcoin position at below purchase price",
+      "feed_summary": "<p><a href=\"https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Discloses-Third-Quarter-2026-Results/default.aspx\" rel=\"nofollow\">https://investor.gamestop.com/news-releases/news-details/202...</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50816784\">https://news.ycombinator.com/item?id=50816784</a></p>\n<p>Points: 214</p>\n<p># Comments: 122</p>",
+      "suggested_doc_key": "2026-12-gamestop-exits-its-entire-bitcoin-position-at-below-purchase-price-f95960ba",
+      "suggested_article_path": "docs/services/hacker-news/2026-12-gamestop-exits-its-entire-bitcoin-position-at-below-purchase-price-f95960ba.md",
+      "candidate_score": 72.0,
+      "ranking_signals": {
+        "source_priority": 5,
+        "age_days": 0,
+        "freshness_score": 20.0,
+        "high_signal_count": 1,
+        "low_signal_count": 0,
+        "hn_points_score": 20.0,
+        "hn_comments_score": 15.0,
+        "rss_rank_score": 7.0
+      },
+      "ranking_reasons_ko": [
+        "서비스 기본 가중치 5점을 적용했습니다.",
+        "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+        "중요 키워드 1개를 감지해 가산했습니다.",
+        "Hacker News 점수 214점을 반응 신호로 반영했습니다.",
+        "Hacker News 댓글 122개를 토론 신호로 반영했습니다.",
+        "RSS 순위 3위를 우선순위 신호로 반영했습니다."
+      ],
+      "excluded_reason": null
+    },
+    "status": "pending",
+    "attempts": 0,
+    "next_attempt_at": "2026-12-10T06:21:00.613115Z",
+    "last_failure": "rate_limited",
+    "recovered_at": null,
+    "extraction_method": null,
+    "token_count": 0
+  },
+  "https://www.science.org/content/blog-post/after-lead-detonation-iowa": {
+    "candidate": {
+      "candidate_id": "hacker-news:81e805207dcd7f28",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "article": {
+        "source": "Hacker News",
+        "title": "After the Lead Detonation in Iowa",
+        "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+        "published_at": "2026-12-08T20:58:32Z",
+        "collected_at": "2026-12-09T06:20:55.363698Z",
+        "summary": "<p>Article URL: <a href=\"https://www.science.org/content/blog-post/after-lead-detonation-iowa\">https://www.science.org/content/blog-post/after-lead-detonation-iowa</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50814491\">https://news.ycombinator.com/item?id=50814491</a></p>\n<p>Points: 324</p>\n<p># Comments: 209</p>",
+        "authors": [
+          "maxall4"
+        ],
+        "tags": [],
+        "metadata": {
+          "rss_rank": 4,
+          "hn_points": 324,
+          "hn_comments": 209,
+          "hn_comments_url": "https://news.ycombinator.com/item?id=50814491"
+        }
+      },
+      "normalized_url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+      "url_hash": "81e805207dcd7f28106ffab92f810a208873a5298adb9e5815c2dd62dbc70816",
+      "title_fingerprint": "after the lead detonation in iowa",
+      "feed_summary": "<p>Article URL: <a href=\"https://www.science.org/content/blog-post/after-lead-detonation-iowa\">https://www.science.org/content/blog-post/after-lead-detonation-iowa</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50814491\">https://news.ycombinator.com/item?id=50814491</a></p>\n<p>Points: 324</p>\n<p># Comments: 209</p>",
+      "suggested_doc_key": "2026-12-after-the-lead-detonation-in-iowa-81e80520",
+      "suggested_article_path": "docs/services/hacker-news/2026-12-after-the-lead-detonation-in-iowa-81e80520.md",
+      "candidate_score": 66.0,
+      "ranking_signals": {
+        "source_priority": 5,
+        "age_days": 0,
+        "freshness_score": 20.0,
+        "high_signal_count": 0,
+        "low_signal_count": 0,
+        "hn_points_score": 20.0,
+        "hn_comments_score": 15.0,
+        "rss_rank_score": 6.0
+      },
+      "ranking_reasons_ko": [
+        "서비스 기본 가중치 5점을 적용했습니다.",
+        "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+        "Hacker News 점수 324점을 반응 신호로 반영했습니다.",
+        "Hacker News 댓글 209개를 토론 신호로 반영했습니다.",
+        "RSS 순위 4위를 우선순위 신호로 반영했습니다."
+      ],
+      "excluded_reason": null
+    },
+    "status": "pending",
+    "attempts": 0,
+    "next_attempt_at": "2026-12-10T06:21:00.613115Z",
+    "last_failure": "access_denied",
     "recovered_at": null,
     "extraction_method": null,
     "token_count": 0

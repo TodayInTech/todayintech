@@ -1,5 +1,5 @@
 {
-  "generated_for": "2026-12-08",
+  "generated_for": "2026-12-09",
   "services": {
     "anthropic-blog": "Anthropic Blog",
     "github-blog": "GitHub Blog",
@@ -178,6 +178,19 @@
       "new": false
     },
     {
+      "title": "GameStop exits its entire Bitcoin position at below purchase price",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-gamestop-exits-its-entire-bitcoin-position-at-below-purchase-price-f95960ba.md",
+      "status": "published",
+      "score": 72.0,
+      "briefed_at": null,
+      "published_at": "2026-12-09",
+      "excerpt": "피드 기준으로는 GameStop이 보유 중인 모든 비트코인을 매도했으며, 처분가는 매입가보다 거의 20% 낮았다고 보도됐다(원문: Coindesk, 피드상 회사 보도자료 링크 포함). 해당 소식은 Hacker News에서 포인트 214·댓글 122로 확산 중이다.",
+      "featured": true,
+      "new": true
+    },
+    {
       "title": "Launch HN: Manufact (YC S25) – MCP Cloud",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -265,7 +278,7 @@
       "briefed_at": "2026-10-03",
       "published_at": "2026-10-02",
       "excerpt": "Zig 0.17.0은 약 5개월 개발 주기, 206명의 기여자와 925개의 커밋을 묶어 공개된 주요 릴리스로서 빌드 시스템의 전면 개편과 Build Server Protocol 도입을 포함합니다. ELF 링커도 개선되어 x86_64-linux에서 증분 컴파일이 모두에게 동작할 것으로 기대된다는 점은 개발·빌드 반복 속도…",
-      "featured": true,
+      "featured": false,
       "new": false
     },
     {
@@ -436,6 +449,19 @@
       "excerpt": "Meta Superintelligence Labs가 발표한 Muse Spark 1.1은 에이전트형 작업을 겨냥한 멀티모달 추론 모델로, 이전 버전 대비 툴 사용·컴퓨터 제어·코딩·멀티모달 이해에서 주요 개선을 이뤘다고 소개된다. 본문은 Muse Spark 1.1이 에이전트로서 복수의 서브에이전트를 병렬 조율해 지연시간을…",
       "featured": false,
       "new": false
+    },
+    {
+      "title": "Ask HN: I'm burned out",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-ask-hn-i-m-burned-out-dd3328d3.md",
+      "status": "published",
+      "score": 70.0,
+      "briefed_at": null,
+      "published_at": "2026-12-08",
+      "excerpt": "작성자는 AI·에이전트 코딩·프론티어 모델에 대해 흥분하면서도 '따라갈 수 없다'는 강한 소진감을 호소한다. 창작 능력은 높아졌지만 주목과 배포가 점점 더 어려워졌다고 말하며 독자들의 대응 전략을 묻는다.",
+      "featured": false,
+      "new": true
     },
     {
       "title": "Keeping HTTPS Connections Safe in Chrome",
@@ -1140,6 +1166,19 @@
       "new": false
     },
     {
+      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-allstate-ceo-widespread-tech-outage-was-necessary-and-done-intentionally-7e1a5044.md",
+      "status": "published",
+      "score": 66.0,
+      "briefed_at": "2026-12-08",
+      "published_at": "2026-12-08",
+      "excerpt": "Allstate CEO 톰 윌슨은 11월 23일 시작된 다주간 기술중단이 '필요에 따라 고의로' 시스템을 셧다운한 결과라고 내부 팟캐스트에서 밝혔지만, 구체적 원인과 사이버공격 여부는 공개하지 않았다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "My OpenAI Dot made a discovery without me asking",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -1439,15 +1478,15 @@
       "new": false
     },
     {
-      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "title": "After the Lead Detonation in Iowa",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-allstate-ceo-widespread-tech-outage-was-necessary-and-done-intentionally-7e1a5044.md",
+      "href": "./services/hacker-news/2026-12-after-the-lead-detonation-in-iowa-81e80520.md",
       "status": "published",
       "score": 66.0,
       "briefed_at": null,
       "published_at": "2026-12-08",
-      "excerpt": "Allstate CEO 톰 윌슨은 11월 23일 시작된 다주간 기술중단이 '필요에 따라 고의로' 시스템을 셧다운한 결과라고 내부 팟캐스트에서 밝혔지만, 구체적 원인과 사이버공격 여부는 공개하지 않았다.",
+      "excerpt": "피드 기준으로는 Science.org에 2026‑12‑08 게시된 블로그 글 'After the Lead Detonation in Iowa'가 Hacker News에서 324점·댓글 209개로 큰 반응을 얻었습니다. 본문은 제공되지 않아 내용 확인은 원문과 토론 링크를 통해 필요합니다.",
       "featured": false,
       "new": true
     },
@@ -1552,6 +1591,19 @@
       "briefed_at": "2026-06-29",
       "published_at": "2026-06-29",
       "excerpt": "인터넷이 강력한 소통 도구임에도 불구하고 그 기반 인프라가 사용자 데이터 수집과 주의력 착취로 활용돼 왔다는 문제의식에서 출발한다는 점을 Human-Centered Computing Foundation(HCCF)이 제기한다. HCCF는 웹을 위한 대안적 아키텍처를 만들겠다는 비전을 제시하며, 인간 중심적 기술 원칙을 전…",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-ask-hn-is-ai-skill-irrelevant-1f700d41.md",
+      "status": "published",
+      "score": 65.0,
+      "briefed_at": "2026-12-08",
+      "published_at": "2026-12-07",
+      "excerpt": "Hacker News 토론에서 작성자는 \"AI 스킬은 무의미하다\"고 주장하며 **사용자 도메인 지식과 모델 능력**이 결과 품질을 거의 결정한다고 했다. 워크플로는 개인 선호 차원이며, 기본 맥락 제공에 실패하면 무능력해질 수 있다고 경고했다.",
       "featured": false,
       "new": false
     },
@@ -3116,15 +3168,15 @@
       "new": false
     },
     {
-      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "title": "Nano Banana 3",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-ask-hn-is-ai-skill-irrelevant-1f700d41.md",
+      "href": "./services/hacker-news/2026-12-nano-banana-3-7bf182a7.md",
       "status": "published",
       "score": 65.0,
       "briefed_at": null,
-      "published_at": "2026-12-07",
-      "excerpt": "Hacker News 토론에서 작성자는 \"AI 스킬은 무의미하다\"고 주장하며 **사용자 도메인 지식과 모델 능력**이 결과 품질을 거의 결정한다고 했다. 워크플로는 개인 선호 차원이며, 기본 맥락 제공에 실패하면 무능력해질 수 있다고 경고했다.",
+      "published_at": "2026-12-08",
+      "excerpt": "Google은 2026-12-08 Nano Banana 3를 공개해 이미지에서 객체 경계를 식별·분리하고 레이어·벡터 출력·정밀 색상·폰트 제어, 멀티턴·주체 일관성 및 4K·8K 업스케일을 지원한다고 밝혔다. 모든 생성·편집 이미지에는 SynthID 워터마크와 C2PA 크레덴셜이 포함된다.",
       "featured": false,
       "new": true
     },
@@ -3220,6 +3272,19 @@
       "new": false
     },
     {
+      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-p-5ca1293a.md",
+      "status": "published",
+      "score": 64.4,
+      "briefed_at": "2026-12-08",
+      "published_at": "2026-12-07",
+      "excerpt": "Linux 커널 IPv6 연결 추적의 21년된 취약점(CVE-2026-139281, CVSS 9.1)이 확장 헤더 오프셋이 u8로 래핑되며 상태형 방화벽을 우회할 수 있어 즉시 패치(예: 5.10.275, 7.3.6 등)를 권고합니다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "Training a 4B model to produce 81% faster query plans than Postgres",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -3231,19 +3296,6 @@
       "excerpt": "쿼리 플래너는 조인 순서와 스캔·조인 알고리듬 조합의 조합 폭 때문에 여전히 어려운 문제이며, 실행 시간이라는 단일 검증 축이 존재한다는 점에서 언어모델을 활용해 ‘빠른 실행’을 직접 최적화하는 접근이 가능하다고 저자는 제시한다. 저자는 pg_hint_plan로 Postgres에게 힌트를 주는 형식으로 문제를 재구성하고…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
-      "service_key": "hacker-news",
-      "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-p-5ca1293a.md",
-      "status": "published",
-      "score": 64.4,
-      "briefed_at": null,
-      "published_at": "2026-12-07",
-      "excerpt": "Linux 커널 IPv6 연결 추적의 21년된 취약점(CVE-2026-139281, CVSS 9.1)이 확장 헤더 오프셋이 u8로 래핑되며 상태형 방화벽을 우회할 수 있어 즉시 패치(예: 5.10.275, 7.3.6 등)를 권고합니다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
@@ -5153,6 +5205,19 @@
       "briefed_at": "2026-10-13",
       "published_at": "2026-10-12",
       "excerpt": "Agent37은 AI 에이전트를 위한 '저비용 샌드박스'를 표방하며 호스트당 평균 비용을 업계의 10% 이하로 낮췄다고 소개한다. 창업자 비슈누는 고객당 평균 지출을 월 $0.37로 제시하고, 무료 플랜의 인프라 비용은 사용자당 월 $0.05~$0.10 수준이라고 밝힌다. 초기에는 OpenClaw 래퍼로 시작했으나 다양…",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-unprivileged-users-can-hijack-tcp-ports-on-linux-kernels-since-4-11-4bd4e12a.md",
+      "status": "published",
+      "score": 60.0,
+      "briefed_at": "2026-12-08",
+      "published_at": "2026-12-07",
+      "excerpt": "피드 기준으로는 Openwall(oss-security) 보고와 관련 글에서 '리눅스 커널 4.11 이후 버전에서 권한 없는 사용자가 TCP 포트를 가로챌 수 있다'고 보고되었으며 관련 작성자·원문 링크와 Hacker News 반응(552점, 댓글 127개)이 확인됩니다.",
       "featured": false,
       "new": false
     },
@@ -8511,19 +8576,6 @@
       "new": false
     },
     {
-      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-      "service_key": "hacker-news",
-      "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-unprivileged-users-can-hijack-tcp-ports-on-linux-kernels-since-4-11-4bd4e12a.md",
-      "status": "published",
-      "score": 60.0,
-      "briefed_at": null,
-      "published_at": "2026-12-07",
-      "excerpt": "피드 기준으로는 Openwall(oss-security) 보고와 관련 글에서 '리눅스 커널 4.11 이후 버전에서 권한 없는 사용자가 TCP 포트를 가로챌 수 있다'고 보고되었으며 관련 작성자·원문 링크와 Hacker News 반응(552점, 댓글 127개)이 확인됩니다.",
-      "featured": false,
-      "new": true
-    },
-    {
       "title": "Linux 7.1",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -9746,6 +9798,19 @@
       "new": false
     },
     {
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "href": "./services/github-blog/2026-12-copilot-fusion-1-among-coding-agents-at-one-third-the-cost-f58d0107.md",
+      "status": "published",
+      "score": 47.0,
+      "briefed_at": "2026-12-08",
+      "published_at": "2026-12-07",
+      "excerpt": "GitHub이 Copilot Fusion을 일반 제공하며, 턴별로 모델·워크플로우·추론 강도를 선택하는 방식으로 Copilot Fusion Max가 Artificial Analysis Coding Agent Index v2.1에서 1위(점수 60)를 기록했고 작업당 비용은 $4.13이라고 밝혔다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "CodeRabbit scales agentic software development and ships 20x more",
       "service_key": "openai-blog",
       "service_name": "OpenAI Blog",
@@ -9926,19 +9991,6 @@
       "excerpt": "Git 2.55는 대형 저장소 관리와 메타데이터 유지비용을 줄이기 위한 실용적 개선에 초점을 맞췄다. 가장 큰 변화 가운데 하나는 증분 멀티팩 인덱스(incremental MIDX)를 직접 쓰도록 git repack을 확장한 것으로, --write-midx=incremental 모드에서 기본적으로는 기존 레이어를 건드리…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-      "service_key": "github-blog",
-      "service_name": "GitHub Blog",
-      "href": "./services/github-blog/2026-12-copilot-fusion-1-among-coding-agents-at-one-third-the-cost-f58d0107.md",
-      "status": "published",
-      "score": 47.0,
-      "briefed_at": null,
-      "published_at": "2026-12-07",
-      "excerpt": "GitHub이 Copilot Fusion을 일반 제공하며, 턴별로 모델·워크플로우·추론 강도를 선택하는 방식으로 Copilot Fusion Max가 Artificial Analysis Coding Agent Index v2.1에서 1위(점수 60)를 기록했고 작업당 비용은 $4.13이라고 밝혔다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "'Crush this lady': how eBay harassment campaign led to $56M payout",
@@ -10303,6 +10355,19 @@
       "excerpt": "미 캘리포니아 반덴버그 우주군 기지에서 세 대의 추가 FireSat 위성이 성공적으로 발사되며 FireSat 프로그램이 확장됐다. 이 프로그램은 비영리 단체 Earth Fire Alliance(EFA)가 주도하는 글로벌 이니셔티브로, 소방 기관이 산불이 번지기 전에 감지할 수 있도록 연속적인 관측을 제공하는 목적형 성층…",
       "featured": false,
       "new": false
+    },
+    {
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-12-create-and-edit-images-in-search-with-nano-banana-3-our-best-image-model-dd8cfd0a.md",
+      "status": "published",
+      "score": 45.0,
+      "briefed_at": null,
+      "published_at": "2026-12-08",
+      "excerpt": "Google은 이미지 모델 **Nano Banana 3**를 전세계 Google Search에 배포한다고 밝혔다. 보다 정교한 지시 이행과 캐릭터 일관성, 실제 지식 개선, 그리고 투명 배경(support for transparent backgrounds)을 포함한 편집 기능이 Search에서 바로 가능해진다.",
+      "featured": false,
+      "new": true
     },
     {
       "title": "Introducing MedGemma 2: our most advanced open model for healthcare",
@@ -10810,6 +10875,19 @@
       "excerpt": "피드 기준으로는 OpenAI가 OpenAI Academy에 새로 세 가지 코스를 발표했습니다. 코스들은 실무적 AI 기술 습득, 반복 가능한 워크플로우 구성, 그리고 에이전트를 일상 업무에 적용하는 방법을 돕는다고 안내합니다. 제공된 정보만 보면 이 프로그램은 직장인과 팀을 대상으로 AI를 업무에 도입하고 생산성을 높이…",
       "featured": false,
       "new": false
+    },
+    {
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-12-scaling-a-coordinated-response-to-critical-vulnerabilities-ed1489c8.md",
+      "status": "published",
+      "score": 44.0,
+      "briefed_at": null,
+      "published_at": "2026-12-08",
+      "excerpt": "OpenAI는 Codex와 Daybreak 모델로 NemesIIS 취약점의 제품별 영향 범위를 바이너리 수준에서 추적·검증하고, 패치 전 임시 보호책을 설계·실험했으며 Daybreak 접근을 보안 연구자·유지보수자 등으로 확대한다고 밝혔다.",
+      "featured": false,
+      "new": true
     },
     {
       "title": "Research acceleration: The jagged frontier",
@@ -11787,6 +11865,32 @@
       "new": false
     },
     {
+      "title": "Secure your repository in two minutes with gh secure",
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "href": "./services/github-blog/2026-12-secure-your-repository-in-two-minutes-with-gh-secure-dffb78c8.md",
+      "status": "published",
+      "score": 42.0,
+      "briefed_at": null,
+      "published_at": "2026-12-08",
+      "excerpt": "GitHub Security Lab이 공개 리포지토리의 핵심 보안 설정 다섯 가지를 한 번에 켜는 무료 CLI 확장 **gh secure**을 공개했다. 관리자 권한으로 설치 후 gh secure --yes 또는 --dry-run으로 변경을 미리 확인할 수 있다.",
+      "featured": false,
+      "new": true
+    },
+    {
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-12-millennium-expands-access-to-openai-models-and-expertise-9d9823e9.md",
+      "status": "published",
+      "score": 42.0,
+      "briefed_at": null,
+      "published_at": "2026-12-08",
+      "excerpt": "Millennium이 OpenAI와 다년 계약을 체결해 ChatGPT, Codex 및 OpenAI의 적용 엔지니어 지원 접근을 확대한다. OpenAI 엔지니어는 Millennium 팀과 계속 협력해 연구·분석 등 복잡한 워크플로우에 모델 적용 범위를 넓힐 예정이다.",
+      "featured": false,
+      "new": true
+    },
+    {
       "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
       "service_key": "openai-blog",
       "service_name": "OpenAI Blog",
@@ -12307,6 +12411,19 @@
       "new": false
     },
     {
+      "title": "Pomelli can now turn your photos and video clips into short promo videos.",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-12-pomelli-can-now-turn-your-photos-and-video-clips-into-short-promo-videos-71f18e3e.md",
+      "status": "published",
+      "score": 40.0,
+      "briefed_at": "2026-12-08",
+      "published_at": "2026-12-07",
+      "excerpt": "Google Labs의 실험적 AI 마케팅 도구 Pomelli가 사진과 휴대폰 클립만으로 세 가지 영상 형식(세로형 프로모 비디오, 클립 하이라이트 릴, 정지화면 애니메이션)을 자동 생성할 수 있게 됐다. 생성물은 다운로드·공유 가능하며 영어로 무료 제공(18세 이상·지원 국가 한정)된다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "Introducing mid-conversation instructions in the Gemini API",
       "service_key": "google-blog",
       "service_name": "Google Blog",
@@ -12760,19 +12877,6 @@
       "excerpt": "피드 기준으로는 Anthropic이 Claude Fable 5와 Claude Mythos 5를 발표했습니다. Claude Fable 5는 ‘Mythos‑class’ 모델로 일반 사용에 맞게 안전하게 설계되었다고 요약되어 있습니다. 제공된 정보만 보면 출시 사실과 안전성 강조가 핵심입니다. 기술적 세부사항이나 배포 방식…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "Pomelli can now turn your photos and video clips into short promo videos.",
-      "service_key": "google-blog",
-      "service_name": "Google Blog",
-      "href": "./services/google-blog/2026-12-pomelli-can-now-turn-your-photos-and-video-clips-into-short-promo-videos-71f18e3e.md",
-      "status": "published",
-      "score": 40.0,
-      "briefed_at": null,
-      "published_at": "2026-12-07",
-      "excerpt": "Google Labs의 실험적 AI 마케팅 도구 Pomelli가 사진과 휴대폰 클립만으로 세 가지 영상 형식(세로형 프로모 비디오, 클립 하이라이트 릴, 정지화면 애니메이션)을 자동 생성할 수 있게 됐다. 생성물은 다운로드·공유 가능하며 영어로 무료 제공(18세 이상·지원 국가 한정)된다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -14322,6 +14426,32 @@
       "new": false
     },
     {
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-12-see-what-worked-in-2026-before-you-plan-2027-with-ask-advisor-in-google-65949432.md",
+      "status": "published",
+      "score": 38.0,
+      "briefed_at": null,
+      "published_at": "2026-12-08",
+      "excerpt": "Google Analytics에 Gemini 기능을 활용한 대화형 진단 도구 'Ask Advisor' 베타가 도입되어 연말 성과를 질의·분석하고 원인 규명을 돕는다. 현재 영어 속성에서 베타로 이용 가능하다.",
+      "featured": false,
+      "new": true
+    },
+    {
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-12-perplexity-builds-and-secures-ai-search-with-codex-and-daybreak-6e720a66.md",
+      "status": "published",
+      "score": 38.0,
+      "briefed_at": null,
+      "published_at": "2026-12-08",
+      "excerpt": "Perplexity는 GPT‑6 Astra·GPT‑6 Sol과 Codex를 통합한 에이전트 플랫폼 'Computer'로 장기·복잡 작업을 지원하고, **Daybreak**와 Cyber 모델로 제품·인프라의 보안 검토를 수행한다고 밝혔습니다.",
+      "featured": false,
+      "new": true
+    },
+    {
       "title": "Sierra completes 3 months of work in 2 days with Codex",
       "service_key": "openai-blog",
       "service_name": "OpenAI Blog",
@@ -15189,6 +15319,19 @@
       "briefed_at": "2026-06-13",
       "published_at": "2026-06-12",
       "excerpt": "제공된 메타데이터에 따르면 GitHub는 Copilot CLI의 위임(delegation) 결정을 더 선택적으로 만들기 위한 개선을 발표했습니다. 피드 기준으로는 오케스트레이션 향상, 핸드오프 감소, 더 빠른 진행을 목표로 했고 새 설정(토글)은 추가하지 않았다고 요약됩니다. 해당 내용은 GitHub Copilot 사용…",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-12-join-google-and-kaggle-s-new-ai-evaluation-intensive-cc0676b0.md",
+      "status": "published",
+      "score": 36.0,
+      "briefed_at": "2026-12-08",
+      "published_at": "2026-12-07",
+      "excerpt": "Google과 Kaggle이 2027년 1월 25~29일 무료로 '5-Day AI Evaluation Intensive'를 시행한다. 에이전트 검증을 목표로 플랫폼 중립적 화이트페이퍼·코드랩·사례·라이브스트림을 제공해 엄격한 평가 설계 역량을 배양한다.",
       "featured": false,
       "new": false
     },
@@ -16272,15 +16415,15 @@
       "new": false
     },
     {
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "title": "Bringing Nano Banana 3 to Google Flow",
       "service_key": "google-blog",
       "service_name": "Google Blog",
-      "href": "./services/google-blog/2026-12-join-google-and-kaggle-s-new-ai-evaluation-intensive-cc0676b0.md",
+      "href": "./services/google-blog/2026-12-bringing-nano-banana-3-to-google-flow-78a590fe.md",
       "status": "published",
       "score": 36.0,
       "briefed_at": null,
-      "published_at": "2026-12-07",
-      "excerpt": "Google과 Kaggle이 2027년 1월 25~29일 무료로 '5-Day AI Evaluation Intensive'를 시행한다. 에이전트 검증을 목표로 플랫폼 중립적 화이트페이퍼·코드랩·사례·라이브스트림을 제공해 엄격한 평가 설계 역량을 배양한다.",
+      "published_at": "2026-12-08",
+      "excerpt": "Google Flow에 Nano Banana 3가 통합됐다. **최대 14개 레퍼런스 이미지**, 투명 PNG·최대 **8K 업스케일**, 레이어 추출과 인터랙티브 편집기, 웹 전용의 **8개 Flow Tools**가 도입되며 일부 고급 기능은 Pro·Ultra 구독자 전용이다.",
       "featured": false,
       "new": true
     },
@@ -17440,6 +17583,19 @@
       "excerpt": "앤트로픽이 'Claude Corps'라는 전국 펠로우십 프로그램을 발표했습니다. 피드 기준으로는 초기 경력자들을 대상으로 AI 혜택을 미국 전역의 커뮤니티로 확장하는 데 관심 있는 사람들을 지원하는 프로그램이라고 소개합니다. 세부 사항(선발 인원, 지원 자격, 기간, 자금 지원 등)은 피드 기준으로는 제공되지 않았습니다…",
       "featured": false,
       "new": false
+    },
+    {
+      "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-12-introducing-nano-banana-3-and-a-fresh-new-image-experience-in-gemini-6d1c9701.md",
+      "status": "published",
+      "score": 34.0,
+      "briefed_at": null,
+      "published_at": "2026-12-08",
+      "excerpt": "Google은 Gemini에 새 이미지 환경과 이미지 모델 'Nano Banana 3'를 발표했다. 객체 단위 편집·투명 배경·스타일 저장·최대 4장(유료 최대 10장) 동시 생성 등 정밀 편집과 워크플로우 개선이 핵심이다.",
+      "featured": false,
+      "new": true
     },
     {
       "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
