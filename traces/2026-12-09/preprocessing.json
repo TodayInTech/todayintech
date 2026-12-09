@@ -1,0 +1,348 @@
+{
+  "generated_at": "2026-12-09T06:20:45.869967+00:00",
+  "generated_for": "2026-12-09",
+  "stage": "preprocessing",
+  "status": "success",
+  "git_sha": "485e6bd9100f7c8d35ad2d0b6f298f8b5728609b",
+  "github_run_id": "48242822705",
+  "service_count": 5,
+  "duration_ms": 11,
+  "raw_count": 120,
+  "candidate_count": 18,
+  "excluded_count": 102,
+  "step_metrics": [
+    {
+      "step_name": "validation",
+      "input_count": 0,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 1,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "url_normalization",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 2,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "candidate_identity",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 2,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "run_deduplication",
+      "input_count": 120,
+      "output_count": 119,
+      "excluded_count": 1,
+      "duration_ms": 0,
+      "reason_counts": {
+        "duplicate_in_run": 1
+      }
+    },
+    {
+      "step_name": "briefed_article_filter",
+      "input_count": 119,
+      "output_count": 27,
+      "excluded_count": 92,
+      "duration_ms": 5,
+      "reason_counts": {
+        "already_briefed": 92
+      }
+    },
+    {
+      "step_name": "candidate_scoring",
+      "input_count": 27,
+      "output_count": 27,
+      "excluded_count": 0,
+      "duration_ms": 1,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "candidate_quality_gate",
+      "input_count": 27,
+      "output_count": 27,
+      "excluded_count": 0,
+      "duration_ms": 0,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "candidate_limiting",
+      "input_count": 27,
+      "output_count": 18,
+      "excluded_count": 9,
+      "duration_ms": 0,
+      "reason_counts": {
+        "service_candidate_limit": 9
+      }
+    }
+  ],
+  "services": [
+    {
+      "service_key": "anthropic-blog",
+      "service_name": "Anthropic Blog",
+      "raw_count": 20,
+      "candidate_count": 0,
+      "excluded_count": 20,
+      "top_candidates": [],
+      "excluded_reasons": {
+        "already_briefed": 20
+      }
+    },
+    {
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "raw_count": 10,
+      "candidate_count": 1,
+      "excluded_count": 9,
+      "top_candidates": [
+        {
+          "candidate_id": "github-blog:dffb78c814c98f33",
+          "title": "Secure your repository in two minutes with gh secure",
+          "normalized_url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+          "url_hash": "dffb78c814c98f33f03cf85c83d3a39e9f37cec38d23b455bb45809f5782dc8c",
+          "suggested_doc_key": "2026-12-secure-your-repository-in-two-minutes-with-gh-secure-dffb78c8",
+          "suggested_article_path": "docs/services/github-blog/2026-12-secure-your-repository-in-two-minutes-with-gh-secure-dffb78c8.md",
+          "candidate_score": 42.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 8점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "RSS 순위 1위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "already_briefed": 9
+      }
+    },
+    {
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "raw_count": 20,
+      "candidate_count": 4,
+      "excluded_count": 16,
+      "top_candidates": [
+        {
+          "candidate_id": "google-blog:dd8cfd0a4d0efedb",
+          "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+          "normalized_url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
+          "url_hash": "dd8cfd0a4d0efedb24b39632e582c75c0696a5b9bedef200d467bcd8e7722f00",
+          "suggested_doc_key": "2026-12-create-and-edit-images-in-search-with-nano-banana-3-our-best-image-model-dd8cfd0a",
+          "suggested_article_path": "docs/services/google-blog/2026-12-create-and-edit-images-in-search-with-nano-banana-3-our-best-image-model-dd8cfd0a.md",
+          "candidate_score": 45.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 2개를 감지해 가산했습니다.",
+            "RSS 순위 2위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "google-blog:65949432abcb606c",
+          "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+          "normalized_url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics",
+          "url_hash": "65949432abcb606cdc9b2665bf24ce55abaf5948fc40f3aaeb1c88039eb9338f",
+          "suggested_doc_key": "2026-12-see-what-worked-in-2026-before-you-plan-2027-with-ask-advisor-in-google-65949432",
+          "suggested_article_path": "docs/services/google-blog/2026-12-see-what-worked-in-2026-before-you-plan-2027-with-ask-advisor-in-google-65949432.md",
+          "candidate_score": 38.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "RSS 순위 4위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "google-blog:78a590fe7d646955",
+          "title": "Bringing Nano Banana 3 to Google Flow",
+          "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3",
+          "url_hash": "78a590fe7d646955f2794eaa0a121c958339b50fe1894bf22bb51d7ebe79884a",
+          "suggested_doc_key": "2026-12-bringing-nano-banana-3-to-google-flow-78a590fe",
+          "suggested_article_path": "docs/services/google-blog/2026-12-bringing-nano-banana-3-to-google-flow-78a590fe.md",
+          "candidate_score": 36.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "RSS 순위 1위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "google-blog:6d1c9701f922fad1",
+          "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+          "normalized_url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app",
+          "url_hash": "6d1c9701f922fad143d07c5cdb4b518c6c9412221c2df32faea95c6cd4cebcfc",
+          "suggested_doc_key": "2026-12-introducing-nano-banana-3-and-a-fresh-new-image-experience-in-gemini-6d1c9701",
+          "suggested_article_path": "docs/services/google-blog/2026-12-introducing-nano-banana-3-and-a-fresh-new-image-experience-in-gemini-6d1c9701.md",
+          "candidate_score": 34.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "RSS 순위 3위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "already_briefed": 16
+      }
+    },
+    {
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "raw_count": 20,
+      "candidate_count": 10,
+      "excluded_count": 10,
+      "top_candidates": [
+        {
+          "candidate_id": "hacker-news:f95960ba7f34ef7f",
+          "title": "GameStop exits its entire Bitcoin position at below purchase price",
+          "normalized_url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+          "url_hash": "f95960ba7f34ef7f62a18844ff0b539b8890a74a1c21e2a3b5cbd98a0e83affc",
+          "suggested_doc_key": "2026-12-gamestop-exits-its-entire-bitcoin-position-at-below-purchase-price-f95960ba",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-gamestop-exits-its-entire-bitcoin-position-at-below-purchase-price-f95960ba.md",
+          "candidate_score": 72.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "Hacker News 점수 214점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 122개를 토론 신호로 반영했습니다.",
+            "RSS 순위 3위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:dd3328d3d7bf3dee",
+          "title": "Ask HN: I'm burned out",
+          "normalized_url": "https://news.ycombinator.com/item?id=50808749",
+          "url_hash": "dd3328d3d7bf3dee1e6ba90d312e0472885a007d8a94dd937b733cc619947ba1",
+          "suggested_doc_key": "2026-12-ask-hn-i-m-burned-out-dd3328d3",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-ask-hn-i-m-burned-out-dd3328d3.md",
+          "candidate_score": 70.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 2개를 감지해 가산했습니다.",
+            "Hacker News 점수 782점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 428개를 토론 신호로 반영했습니다.",
+            "RSS 순위 18위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:81e805207dcd7f28",
+          "title": "After the Lead Detonation in Iowa",
+          "normalized_url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+          "url_hash": "81e805207dcd7f28106ffab92f810a208873a5298adb9e5815c2dd62dbc70816",
+          "suggested_doc_key": "2026-12-after-the-lead-detonation-in-iowa-81e80520",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-after-the-lead-detonation-in-iowa-81e80520.md",
+          "candidate_score": 66.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 324점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 209개를 토론 신호로 반영했습니다.",
+            "RSS 순위 4위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:7bf182a7c57873d1",
+          "title": "Nano Banana 3",
+          "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
+          "url_hash": "7bf182a7c57873d143276574f9c5f7d2c5712cfb2dcd3b57916ac874b82155db",
+          "suggested_doc_key": "2026-12-nano-banana-3-7bf182a7",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-nano-banana-3-7bf182a7.md",
+          "candidate_score": 65.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "Hacker News 점수 960점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 476개를 토론 신호로 반영했습니다.",
+            "RSS 순위 12위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:b52214ccbd596253",
+          "title": "Security Update Regarding HashiCorp CI Systems",
+          "normalized_url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+          "url_hash": "b52214ccbd59625347fc3748465e7cea764002bfb052966d2d930f1254793e8e",
+          "suggested_doc_key": "2026-12-security-update-regarding-hashicorp-ci-systems-b52214cc",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-security-update-regarding-hashicorp-ci-systems-b52214cc.md",
+          "candidate_score": 65.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "Hacker News 점수 772점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 331개를 토론 신호로 반영했습니다.",
+            "RSS 순위 19위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "duplicate_in_run": 1,
+        "service_candidate_limit": 9
+      }
+    },
+    {
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "raw_count": 50,
+      "candidate_count": 3,
+      "excluded_count": 47,
+      "top_candidates": [
+        {
+          "candidate_id": "openai-blog:ed1489c8631c87b3",
+          "title": "Scaling a coordinated response to critical vulnerabilities",
+          "normalized_url": "https://openai.com/index/vulnerability-response-with-ai",
+          "url_hash": "ed1489c8631c87b39cf4db2212ec22c0b90e2f6ca25a83a8e9bc7de3c28bb50a",
+          "suggested_doc_key": "2026-12-scaling-a-coordinated-response-to-critical-vulnerabilities-ed1489c8",
+          "suggested_article_path": "docs/services/openai-blog/2026-12-scaling-a-coordinated-response-to-critical-vulnerabilities-ed1489c8.md",
+          "candidate_score": 44.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "RSS 순위 1위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "openai-blog:9d9823e93f22dcd6",
+          "title": "Millennium expands access to OpenAI models and expertise",
+          "normalized_url": "https://openai.com/index/millennium-expands-openai-access",
+          "url_hash": "9d9823e93f22dcd61429d201f04c2608fbd34daff3296a2ba580357cd9a4a51c",
+          "suggested_doc_key": "2026-12-millennium-expands-access-to-openai-models-and-expertise-9d9823e9",
+          "suggested_article_path": "docs/services/openai-blog/2026-12-millennium-expands-access-to-openai-models-and-expertise-9d9823e9.md",
+          "candidate_score": 42.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "RSS 순위 3위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "openai-blog:6e720a665ec56d08",
+          "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+          "normalized_url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+          "url_hash": "6e720a665ec56d087e1ee86924c5959bb16e8bee84b3fa1eca18044464737fa5",
+          "suggested_doc_key": "2026-12-perplexity-builds-and-secures-ai-search-with-codex-and-daybreak-6e720a66",
+          "suggested_article_path": "docs/services/openai-blog/2026-12-perplexity-builds-and-secures-ai-search-with-codex-and-daybreak-6e720a66.md",
+          "candidate_score": 38.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "RSS 순위 2위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "already_briefed": 47
+      }
+    }
+  ]
+}

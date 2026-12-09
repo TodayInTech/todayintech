@@ -1,0 +1,283 @@
+{
+  "generated_at": "2026-12-09T06:26:28.806230+00:00",
+  "generated_for": "2026-12-09",
+  "stage": "writer",
+  "status": "success",
+  "agent": "openai",
+  "git_sha": "485e6bd9100f7c8d35ad2d0b6f298f8b5728609b",
+  "github_run_id": "48242822705",
+  "decision_count": 12,
+  "decision_counts": {
+    "published": 12
+  },
+  "decisions": [
+    {
+      "candidate_id": "github-blog:dffb78c814c98f33",
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "title": "Secure your repository in two minutes with gh secure",
+      "normalized_url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+      "article_doc_path": "docs/services/github-blog/2026-12-secure-your-repository-in-two-minutes-with-gh-secure-dffb78c8.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "Security",
+      "importance_level": "Medium",
+      "confidence_score": 0.9,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "근거가 명확하고 실무 적용 방법(설치 명령·옵션·켜는 설정 다섯 가지)이 포함된 도구 발표로 유지보수자 대상 가이드성 뉴스 가치가 있어 게시합니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002"
+      ],
+      "candidate_score": 42.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "google-blog:dd8cfd0a4d0efedb",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "normalized_url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
+      "article_doc_path": "docs/services/google-blog/2026-12-create-and-edit-images-in-search-with-nano-banana-3-our-best-image-model-dd8cfd0a.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "Search·AI",
+      "importance_level": "Medium",
+      "confidence_score": 0.9,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "Google 공식 블로그 본문에서 Nano Banana 3의 전세계 Search 배포와 기능(정밀 편집, 지시 이행 개선, 캐릭터 일관성, 실세계 지식 향상, 투명 배경 지원)·접근 경로를 직접 명시하고 있어 기술 뉴스 가치가 있음.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 45.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "google-blog:65949432abcb606c",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "normalized_url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics",
+      "article_doc_path": "docs/services/google-blog/2026-12-see-what-worked-in-2026-before-you-plan-2027-with-ask-advisor-in-google-65949432.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "Analytics",
+      "importance_level": "Medium",
+      "confidence_score": 0.9,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "Google이 공식 블로그로 발표한 제품 업데이트로, Gemini 기반 대화형 진단 도구가 Google Analytics에 베타로 추가되어 분석 워크플로우에 즉각적 영향을 줄 수 있어 기사화 가치가 있습니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 38.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "google-blog:78a590fe7d646955",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "title": "Bringing Nano Banana 3 to Google Flow",
+      "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3",
+      "article_doc_path": "docs/services/google-blog/2026-12-bringing-nano-banana-3-to-google-flow-78a590fe.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI 이미지/생성형 모델",
+      "importance_level": "중간",
+      "confidence_score": 0.9,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "Google이 Nano Banana 3를 Google Flow에 통합하고 이미지 편집기·8개의 Flow Tools를 공개했으며, 웹·모바일 순차 출시와 유료 구독자 전용 고급 기능을 함께 발표했기 때문에 보도할 가치가 있습니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 36.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "google-blog:6d1c9701f922fad1",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+      "normalized_url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app",
+      "article_doc_path": "docs/services/google-blog/2026-12-introducing-nano-banana-3-and-a-fresh-new-image-experience-in-gemini-6d1c9701.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI 이미지/생성형 AI",
+      "importance_level": "medium",
+      "confidence_score": 0.9,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "공식 블로그 글에서 Gemini의 새 이미지 경험과 새로운 이미지 모델 'Nano Banana 3'의 기능(객체 단위 편집, 투명 배경, 스타일 재사용, 동시 생성 수 등)과 SynthID·C2PA 검증 방식을 명확히 설명하고 있어 기술 독자에게 실무적 영향이 있는 변경사항으로 판단됩니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 34.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:f95960ba7f34ef7f",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "GameStop exits its entire Bitcoin position at below purchase price",
+      "normalized_url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+      "article_doc_path": "docs/services/hacker-news/2026-12-gamestop-exits-its-entire-bitcoin-position-at-below-purchase-price-f95960ba.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "cryptocurrency",
+      "importance_level": "medium",
+      "confidence_score": 0.75,
+      "summary_scope": "feed_metadata_only",
+      "publish_reason_ko": "피드 메타데이터(제목·원문 URL·회사 보도자료 링크·Hacker News 반응)를 통해 핵심 사실(보유 비트코인 전량 처분, 처분가가 매입가보다 거의 20% 낮음)과 공론화 규모(Hacker News 포인트·댓글)를 확인할 수 있어 짧은 브리핑 가치가 있음.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "candidate_id: hacker-news:f95960ba7f34ef7f",
+        "title: GameStop exits its entire Bitcoin position at below purchase price",
+        "source_url: https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+        "published_at: 2026-12-09T00:32:14+00:00",
+        "feed_summary (investor link): https://investor.gamestop.com/news-releases/news-details/202...",
+        "metadata.hn_points: 214",
+        "metadata.hn_comments_url: https://news.ycombinator.com/item?id=50816784"
+      ],
+      "candidate_score": 72.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:dd3328d3d7bf3dee",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Ask HN: I'm burned out",
+      "normalized_url": "https://news.ycombinator.com/item?id=50808749",
+      "article_doc_path": "docs/services/hacker-news/2026-12-ask-hn-i-m-burned-out-dd3328d3.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "커뮤니티·업계 동향",
+      "importance_level": "중간",
+      "confidence_score": 0.75,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "Hacker News에 올라온 글이 높은 참여(785점, 434댓글)를 기록하며 AI·에이전트 코딩 시대의 창작자 피로와 주목 분산 문제를 직접적으로 제기하고 있어 기술 독자들에게 공감과 토론을 촉발할 가치가 있습니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 70.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:81e805207dcd7f28",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "After the Lead Detonation in Iowa",
+      "normalized_url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+      "article_doc_path": "docs/services/hacker-news/2026-12-after-the-lead-detonation-in-iowa-81e80520.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "과학/환경",
+      "importance_level": "중간",
+      "confidence_score": 0.7,
+      "summary_scope": "feed_metadata_only",
+      "publish_reason_ko": "피드 메타데이터상으로 해당 글이 2026-12-08에 게시됐고 Hacker News에서 324점·댓글 209개로 높은 주목을 받아 독자 관심 신호가 분명합니다. 본문 내용은 제공되지 않았으나 메타데이터 자체로 커뮤니티 반응을 알리는 짧은 브리핑 가치가 있어 게재를 권합니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "candidate_id: hacker-news:81e805207dcd7f28",
+        "source_url: https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+        "normalized_url: https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+        "published_at: 2026-12-08T20:58:32+00:00",
+        "collected_at: 2026-12-09T06:20:55.363698+00:00",
+        "feed_summary: Article URL: https://www.science.org/content/blog-post/after-lead-detonation-iowa\nComments URL: https://news.ycombinator.com/item?id=50814491\nPoints: 324\n# Comments: 209",
+        "metadata.hn_points: 324",
+        "metadata.hn_comments: 209",
+        "metadata.hn_comments_url: https://news.ycombinator.com/item?id=50814491"
+      ],
+      "candidate_score": 66.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:7bf182a7c57873d1",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Nano Banana 3",
+      "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
+      "article_doc_path": "docs/services/hacker-news/2026-12-nano-banana-3-7bf182a7.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "Generative AI",
+      "importance_level": "high",
+      "confidence_score": 0.9,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "Google 공식 블로그의 전체 근거가 있는 제품 출시 공지로, 이미지 편집 워크플로를 바꾸는 세부 기능(픽셀 경계 분리·레이어화·벡터 출력·투명 배경 등)과 검증 수단(SynthID·C2PA), 주요 통합(Adobe·Figma·Unreal 등) 및 접근 경로가 명확하게 제시되어 있어 기술 독자 대상 보도 가치가 높다고 판단했습니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002"
+      ],
+      "candidate_score": 65.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "openai-blog:ed1489c8631c87b3",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "normalized_url": "https://openai.com/index/vulnerability-response-with-ai",
+      "article_doc_path": "docs/services/openai-blog/2026-12-scaling-a-coordinated-response-to-critical-vulnerabilities-ed1489c8.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "Security",
+      "importance_level": "High",
+      "confidence_score": 0.88,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "OpenAI가 Codex와 Daybreak를 실제 취약점 사례(NemesIIS)에서 사용해 바이너리 분석, 영향 범위 추적, 임시 보호책 실험까지 수행한 내용을 공개했고, Daybreak 접근을 보안 연구자·유지관리자 등으로 확대했다는 점이 보안 실무에 즉각적 의미가 있어 Today in Tech 독자에게 유용하다고 판단했습니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 44.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "openai-blog:9d9823e93f22dcd6",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "normalized_url": "https://openai.com/index/millennium-expands-openai-access",
+      "article_doc_path": "docs/services/openai-blog/2026-12-millennium-expands-access-to-openai-models-and-expertise-9d9823e9.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "Company",
+      "importance_level": "Medium",
+      "confidence_score": 0.88,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "Millennium의 다년(멀티이어) 계약으로 ChatGPT·Codex와 OpenAI 엔지니어링 지원 접근이 확대되며, GPT‑6 계열 모델의 금융권 채택 흐름과 맞물려 산업적 영향이 커 보입니다. 단일 출처(OpenAI 블로그)로 사실이 명확해 기술·금융 독자에게 가치가 있습니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 42.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "openai-blog:6e720a665ec56d08",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "normalized_url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "article_doc_path": "docs/services/openai-blog/2026-12-perplexity-builds-and-secures-ai-search-with-codex-and-daybreak-6e720a66.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI/Enterprise",
+      "importance_level": "medium",
+      "confidence_score": 0.86,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "제공된 근거는 Perplexity가 **GPT‑6 Astra/GPT‑6 Sol**, **Codex**, **Daybreak** 등 OpenAI 제품을 실무 생산성과 보안 검토에 적용한 구체적 사례를 담고 있어 기술 독자에게 실무적 의미가 있어 게시할 가치가 있습니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 38.0,
+      "error_message": null
+    }
+  ]
+}
