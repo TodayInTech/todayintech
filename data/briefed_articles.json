@@ -15880,6 +15880,146 @@
       "status": "published",
       "briefed_at": "2026-12-09T06:26:28.189565Z",
       "candidate_score": 38.0
+    },
+    "f70619603c0a936bf4a44669fb2af3da53417f1482512f9493133a773044320c": {
+      "normalized_url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
+      "title_fingerprint": "12 years of the github security bug bounty program",
+      "service_key": "github-blog",
+      "title": "12 years of the GitHub Security Bug Bounty program",
+      "article_doc_path": "docs/services/github-blog/2026-12-12-years-of-the-github-security-bug-bounty-program-f7061960.md",
+      "status": "published",
+      "briefed_at": "2026-12-10T10:13:01.303309Z",
+      "candidate_score": 40.0
+    },
+    "f6ededc1f32da3900b7bd343102d7c9cfde88eb1d6efa5b8933fdb76dc94ada9": {
+      "normalized_url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026",
+      "title_fingerprint": "github availability report november 2026",
+      "service_key": "github-blog",
+      "title": "GitHub availability report: November 2026",
+      "article_doc_path": "docs/services/github-blog/2026-12-github-availability-report-november-2026-f6ededc1.md",
+      "status": "published",
+      "briefed_at": "2026-12-10T10:13:01.303346Z",
+      "candidate_score": 37.0
+    },
+    "16554cb7e0fe292ab4bef795cf8090332583954f80ac0ca8d43c503f5dabf0b8": {
+      "normalized_url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
+      "title_fingerprint": "creative coding from algoraves to quantum computing",
+      "service_key": "github-blog",
+      "title": "Creative coding from algoraves to quantum computing",
+      "article_doc_path": "docs/services/github-blog/2026-12-creative-coding-from-algoraves-to-quantum-computing-16554cb7.md",
+      "status": "published",
+      "briefed_at": "2026-12-10T10:13:01.303360Z",
+      "candidate_score": 32.0
+    },
+    "12209bdd0e40eb459a2230a2d9fad1f8c0fef9e3935fce14e19f86202dc81735": {
+      "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship",
+      "title_fingerprint": "google deepmind and cancer research uk are launching a new fellowship for data science",
+      "service_key": "google-blog",
+      "title": "Google DeepMind and Cancer Research UK are launching a new fellowship for data science.",
+      "article_doc_path": "docs/services/google-blog/2026-12-google-deepmind-and-cancer-research-uk-are-launching-a-new-fellowship-fo-12209bdd.md",
+      "status": "published",
+      "briefed_at": "2026-12-10T10:13:01.303369Z",
+      "candidate_score": 47.0
+    },
+    "e472e806ce2378d49626034f519d5e7a6429e47d61c0cfbf939eae910a07ea13": {
+      "normalized_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+      "title_fingerprint": "try your google ai ultra plan in eligible coding agents",
+      "service_key": "google-blog",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "article_doc_path": "docs/services/google-blog/2026-12-try-your-google-ai-ultra-plan-in-eligible-coding-agents-e472e806.md",
+      "status": "published",
+      "briefed_at": "2026-12-10T10:13:01.303377Z",
+      "candidate_score": 40.0
+    },
+    "ab54aee8fed58cfbedbc06778f1cdf2b5785d3f9a2f185765bb6dae9ffdb6b2d": {
+      "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
+      "title_fingerprint": "we re co designing an ai research assistant for policymakers",
+      "service_key": "google-blog",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "article_doc_path": "docs/services/google-blog/2026-12-we-re-co-designing-an-ai-research-assistant-for-policymakers-ab54aee8.md",
+      "status": "published",
+      "briefed_at": "2026-12-10T10:13:01.303385Z",
+      "candidate_score": 38.0
+    },
+    "33b81cd4895a6a78e3f448bbdb9e7c0e64b45131a6a5e080180222d9888b9f5c": {
+      "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026",
+      "title_fingerprint": "these organizations are applying ai to climate and nature solutions",
+      "service_key": "google-blog",
+      "title": "These organizations are applying AI to climate and nature solutions",
+      "article_doc_path": "docs/services/google-blog/2026-12-these-organizations-are-applying-ai-to-climate-and-nature-solutions-33b81cd4.md",
+      "status": "published",
+      "briefed_at": "2026-12-10T10:13:01.303392Z",
+      "candidate_score": 36.0
+    },
+    "394475ebb23c8637e4f02fd4e6fceb3a88f4e066f93eabff1029539d0aaf8934": {
+      "normalized_url": "https://github.com/facebookresearch/universal-brain",
+      "title_fingerprint": "meta s universal brain model one encoder for five brain devices 113k hours",
+      "service_key": "hacker-news",
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "article_doc_path": "docs/services/hacker-news/2026-12-meta-s-universal-brain-model-one-encoder-for-five-brain-devices-113k-hou-394475eb.md",
+      "status": "published",
+      "briefed_at": "2026-12-10T10:13:01.303400Z",
+      "candidate_score": 68.0
+    },
+    "d4a88347296af20ba00bbe0f8b0d795fe72f5cad62b39802a5d0a4c9b90db375": {
+      "normalized_url": "https://github.com/tiann/iDroid",
+      "title_fingerprint": "run ios 27 as an app on android",
+      "service_key": "hacker-news",
+      "title": "Run iOS 27 as an App on Android",
+      "article_doc_path": "docs/services/hacker-news/2026-12-run-ios-27-as-an-app-on-android-d4a88347.md",
+      "status": "published",
+      "briefed_at": "2026-12-10T10:13:01.303407Z",
+      "candidate_score": 65.0
+    },
+    "b5c656f20056f3c178e8e856b0e92a3291eeb53d85d1e7269b883233e592d4d0": {
+      "normalized_url": "https://weightspacelabs.ai/theta",
+      "title_fingerprint": "theta a foundation model trained on neural network weights directly",
+      "service_key": "hacker-news",
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "article_doc_path": "docs/services/hacker-news/2026-12-theta-a-foundation-model-trained-on-neural-network-weights-directly-b5c656f2.md",
+      "status": "published",
+      "briefed_at": "2026-12-10T10:13:01.303415Z",
+      "candidate_score": 65.0
+    },
+    "8f147ba9fed4a2f6276aff7ba1cd358488747daefc9525902ed629d47f89d7f4": {
+      "normalized_url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "title_fingerprint": "a bill to provide for federal oversight of frontier ai pdf",
+      "service_key": "hacker-news",
+      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "article_doc_path": "docs/services/hacker-news/2026-12-a-bill-to-provide-for-federal-oversight-of-frontier-ai-pdf-8f147ba9.md",
+      "status": "published",
+      "briefed_at": "2026-12-10T10:13:01.303422Z",
+      "candidate_score": 64.0
+    },
+    "8e6b1c07d0ac437b58100fdee9843adc06ea50c106339b955acb3268c9d0f688": {
+      "normalized_url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "title_fingerprint": "how mazda and openai are rethinking automotive design with astra",
+      "service_key": "openai-blog",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "article_doc_path": "docs/services/openai-blog/2026-12-how-mazda-and-openai-are-rethinking-automotive-design-with-astra-8e6b1c07.md",
+      "status": "published",
+      "briefed_at": "2026-12-10T10:13:01.303430Z",
+      "candidate_score": 43.0
+    },
+    "d07834eb3d561c9210d3e3314faa5df7893738c66f1541e095ef4fcc465a8bfc": {
+      "normalized_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "title_fingerprint": "how much water and electricity does ai use",
+      "service_key": "openai-blog",
+      "title": "How much water and electricity does AI use?",
+      "article_doc_path": "docs/services/openai-blog/2026-12-how-much-water-and-electricity-does-ai-use-d07834eb.md",
+      "status": "published",
+      "briefed_at": "2026-12-10T10:13:01.303437Z",
+      "candidate_score": 37.0
+    },
+    "9aaa3714ce73d7126d38cbb6fd0357227840ca3e19df23203b05498194216ec6": {
+      "normalized_url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "title_fingerprint": "openai and moonshot partner to introduce earlier interventions to help prevent violence related harm",
+      "service_key": "openai-blog",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "article_doc_path": "docs/services/openai-blog/2026-12-openai-and-moonshot-partner-to-introduce-earlier-interventions-to-help-p-9aaa3714.md",
+      "status": "published",
+      "briefed_at": "2026-12-10T10:13:01.303451Z",
+      "candidate_score": 35.0
     }
   }
 }
