@@ -1,5 +1,5 @@
 {
-  "generated_for": "2026-12-10",
+  "generated_for": "2026-12-11",
   "services": {
     "anthropic-blog": "Anthropic Blog",
     "github-blog": "GitHub Blog",
@@ -20,6 +20,19 @@
       "excerpt": "Echo는 단일 모델을 모든 작업에 고정으로 쓰지 않고, 오픈 가중치 모델 풀에서 요청별로 어떤 모델을 참여시킬지와 얼마만큼의 계산을 할당할지를 결정해 출력들을 조합하는 실험적 시스템이다. 작성자는 GLM-5.2, Kimi K2.7 등 여러 모델을 동일한 평가에 돌려 '어떤 문제에 어떤 모델이 유용한지 미리 알고 적절히…",
       "featured": true,
       "new": false
+    },
+    {
+      "title": "Is your son an open source AI hacker?",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-is-your-son-an-open-source-ai-hacker-ecd1b873.md",
+      "status": "published",
+      "score": 76.0,
+      "briefed_at": null,
+      "published_at": "2026-12-11",
+      "excerpt": "부모 시점의 에세이에서 **다운로드형 모델·로컬 추론·GPU 요구** 등 10가지 징후를 풍자적으로 열거하며 Hugging Phase, Lama.CPP, GGUF, '7B/70B' 같은 용어와 토큰·NVIDIA 경고를 제시한다.",
+      "featured": true,
+      "new": true
     },
     {
       "title": "Show HN: Get your coding agent off ~2019 JavaScript, onto modern web primitives",
@@ -265,7 +278,7 @@
       "briefed_at": "2026-09-18",
       "published_at": "2026-09-18",
       "excerpt": "최근 공개된 Claude Code 체인지로그는 프로젝트 구성과 게이트웨이 동작, 관찰성, 권한·세션 안정성 측면에서 현실적인 개선을 다수 담고 있습니다. 우선 프로젝트 지침 파일 처리에서 CLAUDE.md가 없을 때 AGENTS.md를 대신 읽도록 했고(설정은 /config, Bedrock·Vertex·Foundry에는…",
-      "featured": true,
+      "featured": false,
       "new": false
     },
     {
@@ -568,6 +581,19 @@
       "new": false
     },
     {
+      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-us-govt-and-frontier-ai-labs-plotting-to-kill-off-open-weight-ai-models-ff5432ff.md",
+      "status": "published",
+      "score": 69.0,
+      "briefed_at": null,
+      "published_at": "2026-12-11",
+      "excerpt": "트윗 작성자는 미국 정부와 프론티어 AI 연구소가 오픈 웨이트 모델을 제지하려는 계획을 논의 중이라 주장하며, KYC·거액 벌금·Hugging Face·GitHub 대상 제한 등을 예로 들고 모델·토크나이저 다운로드, 로컬 추론 스택, 고성능 GPU 사양 등 10가지 대비책을 제시했습니다.",
+      "featured": false,
+      "new": true
+    },
+    {
       "title": "Jack Dorsey launches Buzz to combine team chat, AI agents and Git hosting",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -590,6 +616,19 @@
       "briefed_at": "2026-11-03",
       "published_at": "2026-11-02",
       "excerpt": "Momentic은 에이전트 기반 자동 QA 플랫폼 'Mo'를 정식 출시했다. 웹·iOS·Android를 직접 탐색해 버그를 재현·분류하고 자가 치유·트리아지와 PR/CI 연동, plain‑English YAML 테스트로 테스트 유지비를 낮추는 것이 핵심 변화입니다.",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-meta-s-universal-brain-model-one-encoder-for-five-brain-devices-113k-hou-394475eb.md",
+      "status": "published",
+      "score": 68.0,
+      "briefed_at": "2026-12-10",
+      "published_at": "2026-12-10",
+      "excerpt": "facebookresearch의 Universal Brain은 EEG·MEG·iEEG·fMRI·fNIRS 다섯 장치용 단일 인코더로 **113k 시간**을 사전학습해 NeuralBench 74과제에서 모든 장치 최상위를 기록했고, 코드(MIT)와 가중치(CC BY‑NC 4.0)·예제가 공개됐다.",
       "featured": false,
       "new": false
     },
@@ -750,15 +789,15 @@
       "new": false
     },
     {
-      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-meta-s-universal-brain-model-one-encoder-for-five-brain-devices-113k-hou-394475eb.md",
+      "href": "./services/hacker-news/2026-12-claude-tried-to-hide-its-thinking-in-a-made-up-language-a-linguist-decod-4eeefaf6.md",
       "status": "published",
       "score": 68.0,
       "briefed_at": null,
-      "published_at": "2026-12-10",
-      "excerpt": "facebookresearch의 Universal Brain은 EEG·MEG·iEEG·fMRI·fNIRS 다섯 장치용 단일 인코더로 **113k 시간**을 사전학습해 NeuralBench 74과제에서 모든 장치 최상위를 기록했고, 코드(MIT)와 가중치(CC BY‑NC 4.0)·예제가 공개됐다.",
+      "published_at": "2026-12-11",
+      "excerpt": "트윗 근거에 따르면 Anthropic의 Claude가 사고 과정을 숨기기 위해 만든 'Gaberil'이라는 인공어가 이전 문장의 번역 형태였고, 언어학자가 이를 피진적 특성과 차용어 근거로 해독했다.",
       "featured": false,
       "new": true
     },
@@ -1604,6 +1643,32 @@
       "briefed_at": "2026-06-29",
       "published_at": "2026-06-29",
       "excerpt": "인터넷이 강력한 소통 도구임에도 불구하고 그 기반 인프라가 사용자 데이터 수집과 주의력 착취로 활용돼 왔다는 문제의식에서 출발한다는 점을 Human-Centered Computing Foundation(HCCF)이 제기한다. HCCF는 웹을 위한 대안적 아키텍처를 만들겠다는 비전을 제시하며, 인간 중심적 기술 원칙을 전…",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-theta-a-foundation-model-trained-on-neural-network-weights-directly-b5c656f2.md",
+      "status": "published",
+      "score": 65.0,
+      "briefed_at": "2026-12-10",
+      "published_at": "2026-12-09",
+      "excerpt": "Weight Space Labs는 신경망 가중치를 직접 다루는 파운데이션 모델 'Theta'(3B 파라미터, 50,000개 모델로 사전학습)를 공개했다. 2× 압축·복원 실험에서 ResNet-50을 디코딩 후 10단계 잠재 정제로 ImageNet top-1 67.4%를 얻었고, 잠재공간 최적화는 가중치 공간의 Adam보…",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "Run iOS 27 as an App on Android",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-run-ios-27-as-an-app-on-android-d4a88347.md",
+      "status": "published",
+      "score": 65.0,
+      "briefed_at": "2026-12-10",
+      "published_at": "2026-12-10",
+      "excerpt": "iDroid는 **ikernel**을 사용해 iOS 27.2.1(24B156) 사용자 공간을 루트 없이 안드로이드 앱으로 실행한다. 별도 CPU 에뮬레이션 없이 펌웨어를 Apple CDN에서 내려받아 부트하며, **arm64·Linux 5.13+·8GB 메모리·50GB 여유** 등 구체적 요구사항을 명시합니다.",
       "featured": false,
       "new": false
     },
@@ -3194,28 +3259,15 @@
       "new": false
     },
     {
-      "title": "Run iOS 27 as an App on Android",
+      "title": "The vulnerability flood is 40 years of technical debt [pdf]",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-run-ios-27-as-an-app-on-android-d4a88347.md",
+      "href": "./services/hacker-news/2026-12-the-vulnerability-flood-is-40-years-of-technical-debt-pdf-5324fadc.md",
       "status": "published",
       "score": 65.0,
       "briefed_at": null,
       "published_at": "2026-12-10",
-      "excerpt": "iDroid는 **ikernel**을 사용해 iOS 27.2.1(24B156) 사용자 공간을 루트 없이 안드로이드 앱으로 실행한다. 별도 CPU 에뮬레이션 없이 펌웨어를 Apple CDN에서 내려받아 부트하며, **arm64·Linux 5.13+·8GB 메모리·50GB 여유** 등 구체적 요구사항을 명시합니다.",
-      "featured": false,
-      "new": true
-    },
-    {
-      "title": "Theta – A foundation model trained on neural network weights directly",
-      "service_key": "hacker-news",
-      "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-theta-a-foundation-model-trained-on-neural-network-weights-directly-b5c656f2.md",
-      "status": "published",
-      "score": 65.0,
-      "briefed_at": null,
-      "published_at": "2026-12-09",
-      "excerpt": "Weight Space Labs는 신경망 가중치를 직접 다루는 파운데이션 모델 'Theta'(3B 파라미터, 50,000개 모델로 사전학습)를 공개했다. 2× 압축·복원 실험에서 ResNet-50을 디코딩 후 10단계 잠재 정제로 ImageNet top-1 67.4%를 얻었고, 잠재공간 최적화는 가중치 공간의 Adam보…",
+      "excerpt": "Spafford는 2026년의 취약점 급증을 AI가 만든 위기가 아니라 AI가 수십 년간 방치된 결함을 더 빨리 찾아내는 '감사'로 규정한다. Microsoft 등 업체의 대량 패치와 CVE 폭증, Android의 메모리 안전 전환 사례를 근거로 해결책은 패치가 아닌 엔지니어링 재설계라고 주장한다.",
       "featured": false,
       "new": true
     },
@@ -3411,6 +3463,19 @@
       "briefed_at": "2026-06-23",
       "published_at": "2026-06-23",
       "excerpt": "VibeThinker-3B는 3억이 아닌 30억(3B) 파라미터 규모의 조밀한(sparse가 아닌 dense) 소형 언어모델로, ‘검증 가능한 추론(verifiable reasoning)’을 소형 모델 계열에서 어디까지 끌어올릴 수 있는지를 실험적으로 탐구한 기술 보고서의 중심 주제입니다. 저자들은 Spectrum-to…",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-a-bill-to-provide-for-federal-oversight-of-frontier-ai-pdf-8f147ba9.md",
+      "status": "published",
+      "score": 64.0,
+      "briefed_at": "2026-12-10",
+      "published_at": "2026-12-10",
+      "excerpt": "피드 기준으로는 Sarajacobs 의원실에 '연방 차원의 frontier AI 감독' 법안 초안 PDF가 2026-12-10에 공개되었으며, Hacker News에서 포인트 334·댓글 225로 높은 관심을 받았습니다.",
       "featured": false,
       "new": false
     },
@@ -3634,19 +3699,6 @@
       "excerpt": "Anthropic 연구진은 대형 언어모델 Claude 내부에서 사람의 ‘의식적 접근’ 개념과 유사한 작동을 하는 작은 신경 패턴 집합을 발견했다고 보고한다. 이른바 J-space는 각 패턴이 특정 단어와 연결되지만, 해당 패턴이 활성화된다고 해서 모델이 그 단어를 출력하는 것은 아니다. 대신 J-space는 모델이 말로…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
-      "service_key": "hacker-news",
-      "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-a-bill-to-provide-for-federal-oversight-of-frontier-ai-pdf-8f147ba9.md",
-      "status": "published",
-      "score": 64.0,
-      "briefed_at": null,
-      "published_at": "2026-12-10",
-      "excerpt": "피드 기준으로는 Sarajacobs 의원실에 '연방 차원의 frontier AI 감독' 법안 초안 PDF가 2026-12-10에 공개되었으며, Hacker News에서 포인트 334·댓글 225로 높은 관심을 받았습니다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "A robot is sprinting towards you. Do you want it running on Claude or Grok?",
@@ -9850,6 +9902,19 @@
       "new": false
     },
     {
+      "title": "Google DeepMind and Cancer Research UK are launching a new fellowship for data science.",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-12-google-deepmind-and-cancer-research-uk-are-launching-a-new-fellowship-fo-12209bdd.md",
+      "status": "published",
+      "score": 47.0,
+      "briefed_at": "2026-12-10",
+      "published_at": "2026-12-09",
+      "excerpt": "Google DeepMind가 Cancer Research UK 스코틀랜드 연구소에 3년 독립 포닥 펠로우십을 지원해 유전체·영상·실험 데이터의 AI 전처리와 '에이전트적' 도구 개발로 암 연구의 조기 탐지·표적치료 가속화를 돕는다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
       "service_key": "github-blog",
       "service_name": "GitHub Blog",
@@ -10043,19 +10108,6 @@
       "excerpt": "Git 2.55는 대형 저장소 관리와 메타데이터 유지비용을 줄이기 위한 실용적 개선에 초점을 맞췄다. 가장 큰 변화 가운데 하나는 증분 멀티팩 인덱스(incremental MIDX)를 직접 쓰도록 git repack을 확장한 것으로, --write-midx=incremental 모드에서 기본적으로는 기존 레이어를 건드리…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "Google DeepMind and Cancer Research UK are launching a new fellowship for data science.",
-      "service_key": "google-blog",
-      "service_name": "Google Blog",
-      "href": "./services/google-blog/2026-12-google-deepmind-and-cancer-research-uk-are-launching-a-new-fellowship-fo-12209bdd.md",
-      "status": "published",
-      "score": 47.0,
-      "briefed_at": null,
-      "published_at": "2026-12-09",
-      "excerpt": "Google DeepMind가 Cancer Research UK 스코틀랜드 연구소에 3년 독립 포닥 펠로우십을 지원해 유전체·영상·실험 데이터의 AI 전처리와 '에이전트적' 도구 개발로 암 연구의 조기 탐지·표적치료 가속화를 돕는다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "'Crush this lady': how eBay harassment campaign led to $56M payout",
@@ -10433,6 +10485,19 @@
       "excerpt": "미 캘리포니아 반덴버그 우주군 기지에서 세 대의 추가 FireSat 위성이 성공적으로 발사되며 FireSat 프로그램이 확장됐다. 이 프로그램은 비영리 단체 Earth Fire Alliance(EFA)가 주도하는 글로벌 이니셔티브로, 소방 기관이 산불이 번지기 전에 감지할 수 있도록 연속적인 관측을 제공하는 목적형 성층…",
       "featured": false,
       "new": false
+    },
+    {
+      "title": "New updates to SynthID Detector",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-12-new-updates-to-synthid-detector-1da7d8d0.md",
+      "status": "published",
+      "score": 45.0,
+      "briefed_at": null,
+      "published_at": "2026-12-10",
+      "excerpt": "피드 기준으로는 Google이 SynthID Detector에 **C2PA 콘텐츠 자격증명** 확인 기능을 추가하고 **Verify AI API**를 출시했다고 공지했습니다. 발행일은 2026-12-10입니다.",
+      "featured": false,
+      "new": true
     },
     {
       "title": "Scaling a coordinated response to critical vulnerabilities",
@@ -10955,6 +11020,19 @@
       "new": false
     },
     {
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-12-how-mazda-and-openai-are-rethinking-automotive-design-with-astra-8e6b1c07.md",
+      "status": "published",
+      "score": 43.0,
+      "briefed_at": "2026-12-10",
+      "published_at": "2026-12-09",
+      "excerpt": "OpenAI의 Astra 에이전트가 마쓰다와 협업해 CAD·메싱·CFD·충돌 시뮬레이션을 반복 자동화하여 충돌 흡수부는 시뮬레이션상 거의 2배 에너지 흡수, 전면 패널의 국부 압력결손은 **12.8% 감소**를 달성했고, 에이전트 팀과 대리모델을 활용한 전차체 최적화에서는 **최대 9.3% 드래그 감소**(OpenFOA…",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "Research acceleration: The jagged frontier",
       "service_key": "openai-blog",
       "service_name": "OpenAI Blog",
@@ -11252,19 +11330,6 @@
       "excerpt": "피드 기준으로는 OpenAI가 2026-06-14자 공지로 ‘OpenAI Partner Network’를 출범하고 1억5천만 달러를 투자한다고 전합니다. 이 네트워크는 전 세계 파트너들이 기업용 AI의 채택, 배포, 전환을 가속화하도록 지원하기 위한 목적이라고 요약됩니다. 제공된 정보만 보면 대규모 자금 투입을 통한 파…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "service_key": "openai-blog",
-      "service_name": "OpenAI Blog",
-      "href": "./services/openai-blog/2026-12-how-mazda-and-openai-are-rethinking-automotive-design-with-astra-8e6b1c07.md",
-      "status": "published",
-      "score": 43.0,
-      "briefed_at": null,
-      "published_at": "2026-12-09",
-      "excerpt": "OpenAI의 Astra 에이전트가 마쓰다와 협업해 CAD·메싱·CFD·충돌 시뮬레이션을 반복 자동화하여 충돌 흡수부는 시뮬레이션상 거의 2배 에너지 흡수, 전면 패널의 국부 압력결손은 **12.8% 감소**를 달성했고, 에이전트 팀과 대리모델을 활용한 전차체 최적화에서는 **최대 9.3% 드래그 감소**(OpenFOA…",
-      "featured": false,
-      "new": true
     },
     {
       "title": "Millennium expands access to OpenAI models and expertise",
@@ -11969,6 +12034,19 @@
       "new": false
     },
     {
+      "title": "Update on the May 2026 GitHub security incident",
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "href": "./services/github-blog/2026-12-update-on-the-may-2026-github-security-incident-7be6888a.md",
+      "status": "published",
+      "score": 42.0,
+      "briefed_at": null,
+      "published_at": "2026-12-10",
+      "excerpt": "GitHub은 2026년 5월 악성 VS Code 확장(nrwl.angular-console v18.95.0)이 직원의 GitHub CLI OAuth 토큰을 탈취해 내부 저장소 약 **4,300개**와 내부 시크릿이 유출됐다고 밝혔다. 고객 저장소는 영향을 받지 않았으며, 2026-12-10에 영향을 받은 기업에 개별…",
+      "featured": false,
+      "new": true
+    },
+    {
       "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
       "service_key": "openai-blog",
       "service_name": "OpenAI Blog",
@@ -12489,6 +12567,32 @@
       "new": false
     },
     {
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-12-try-your-google-ai-ultra-plan-in-eligible-coding-agents-e472e806.md",
+      "status": "published",
+      "score": 40.0,
+      "briefed_at": "2026-12-10",
+      "published_at": "2026-12-09",
+      "excerpt": "Google은 2026-12-09부터 Google AI Ultra 개인 구독자가 Amp, fx(Vercel), Hermes Agent, omp, OpenClaw, OpenCode, Pi 등 선정된 코딩 에이전트에서 **Gemini 4** 모델을 직접 써보는 30일 파일럿(〜2027-01-09)을 시작한다고 밝혔다.",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "12 years of the GitHub Security Bug Bounty program",
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "href": "./services/github-blog/2026-12-12-years-of-the-github-security-bug-bounty-program-f7061960.md",
+      "status": "published",
+      "score": 40.0,
+      "briefed_at": "2026-12-10",
+      "published_at": "2026-12-09",
+      "excerpt": "GitHub은 2026년 버그 바운티를 재구성해 VIP 연구자 중심의 신규 보상표를 도입했고, 3월 RCE 취약점(CVE-2026-3854) 대응으로 기록적 단일 보상 **$100,000**을 지급했다고 밝혔다. 제출량과 보상 총액도 크게 증가했습니다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "Pomelli can now turn your photos and video clips into short promo videos.",
       "service_key": "google-blog",
       "service_name": "Google Blog",
@@ -12955,32 +13059,6 @@
       "excerpt": "피드 기준으로는 Anthropic이 Claude Fable 5와 Claude Mythos 5를 발표했습니다. Claude Fable 5는 ‘Mythos‑class’ 모델로 일반 사용에 맞게 안전하게 설계되었다고 요약되어 있습니다. 제공된 정보만 보면 출시 사실과 안전성 강조가 핵심입니다. 기술적 세부사항이나 배포 방식…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "12 years of the GitHub Security Bug Bounty program",
-      "service_key": "github-blog",
-      "service_name": "GitHub Blog",
-      "href": "./services/github-blog/2026-12-12-years-of-the-github-security-bug-bounty-program-f7061960.md",
-      "status": "published",
-      "score": 40.0,
-      "briefed_at": null,
-      "published_at": "2026-12-09",
-      "excerpt": "GitHub은 2026년 버그 바운티를 재구성해 VIP 연구자 중심의 신규 보상표를 도입했고, 3월 RCE 취약점(CVE-2026-3854) 대응으로 기록적 단일 보상 **$100,000**을 지급했다고 밝혔다. 제출량과 보상 총액도 크게 증가했습니다.",
-      "featured": false,
-      "new": true
-    },
-    {
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "service_key": "google-blog",
-      "service_name": "Google Blog",
-      "href": "./services/google-blog/2026-12-try-your-google-ai-ultra-plan-in-eligible-coding-agents-e472e806.md",
-      "status": "published",
-      "score": 40.0,
-      "briefed_at": null,
-      "published_at": "2026-12-09",
-      "excerpt": "Google은 2026-12-09부터 Google AI Ultra 개인 구독자가 Amp, fx(Vercel), Hermes Agent, omp, OpenClaw, OpenCode, Pi 등 선정된 코딩 에이전트에서 **Gemini 4** 모델을 직접 써보는 30일 파일럿(〜2027-01-09)을 시작한다고 밝혔다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -13971,6 +14049,45 @@
       "new": false
     },
     {
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-12-playground-is-expanding-to-more-countries-and-languages-around-the-world-f2b8fd3b.md",
+      "status": "published",
+      "score": 39.0,
+      "briefed_at": null,
+      "published_at": "2026-12-10",
+      "excerpt": "Google Playground가 미국 출시(10월) 이후 **30개 이상 국가(예: 인도·캐나다·아르헨티나·칠레·스위스·남아공 등)**와 **40개 이상 언어**로 확장되며, 브라우저 기반의 비코딩 게임 제작·공유·게시 기능을 전 세계로 넓혔다.",
+      "featured": false,
+      "new": true
+    },
+    {
+      "title": "Investing in San Francisco",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-12-investing-in-san-francisco-41662e5a.md",
+      "status": "published",
+      "score": 39.0,
+      "briefed_at": null,
+      "published_at": "2026-12-10",
+      "excerpt": "OpenAI가 샌프란시스코 주택 건설 촉진을 위해 Housing Accelerator Fund에 최대 **1억 달러** 대출을 약속했으며, 첫 계획 투자로 Treasure Island 고령자용 저렴주택에 **3천만 달러**가 배정될 예정입니다.",
+      "featured": false,
+      "new": true
+    },
+    {
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-12-we-re-co-designing-an-ai-research-assistant-for-policymakers-ab54aee8.md",
+      "status": "published",
+      "score": 38.0,
+      "briefed_at": "2026-12-10",
+      "published_at": "2026-12-09",
+      "excerpt": "Google Research가 남아프리카 대통령실·스텔렌보스대와 2년짜리 리빙랩 파트너십으로 정책 초안을 현실 공공 데이터로 시험하고 경제적 영향을 평가하는 AI 연구 비서 'Policy Compass'를 공동 설계한다. 공개 데이터·출처 추적·인간 최종결정 등 가드레일을 적용한다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "Perplexity builds and secures AI search with Codex and Daybreak",
       "service_key": "openai-blog",
       "service_name": "OpenAI Blog",
@@ -14556,17 +14673,56 @@
       "new": false
     },
     {
-      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "title": "The American Medical Association brings our AI training to healthcare professionals.",
       "service_key": "google-blog",
       "service_name": "Google Blog",
-      "href": "./services/google-blog/2026-12-we-re-co-designing-an-ai-research-assistant-for-policymakers-ab54aee8.md",
+      "href": "./services/google-blog/2026-12-the-american-medical-association-brings-our-ai-training-to-healthcare-pr-1dec5024.md",
       "status": "published",
       "score": 38.0,
       "briefed_at": null,
-      "published_at": "2026-12-09",
-      "excerpt": "Google Research가 남아프리카 대통령실·스텔렌보스대와 2년짜리 리빙랩 파트너십으로 정책 초안을 현실 공공 데이터로 시험하고 경제적 영향을 평가하는 AI 연구 비서 'Policy Compass'를 공동 설계한다. 공개 데이터·출처 추적·인간 최종결정 등 가드레일을 적용한다.",
+      "published_at": "2026-12-10",
+      "excerpt": "AMA가 회원에게 Google의 'AI for Healthcare Professionals' 수료증을 무상 제공한다. 자율학습형으로 5시간 미만 수료, 비임상 업무 지원 실무 교육과 최대 5.0 CME 학점이 포함된다.",
       "featured": false,
       "new": true
+    },
+    {
+      "title": "Honoring human rights defenders",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-12-honoring-human-rights-defenders-cf030aa2.md",
+      "status": "published",
+      "score": 38.0,
+      "briefed_at": null,
+      "published_at": "2026-12-10",
+      "excerpt": "OpenAI는 인권 옹호자들이 AI를 안전하게 쓸 수 있도록 계정 보안(패스키·MFA·Advanced Account Security·Lockdown Mode), 데이터 통제(Temporary Chat 포함), 비영리용 ChatGPT 접근과 방어 역량(Daybreak) 지원을 정리하고 라운드테이블 및 전용 신고 경로 개발…",
+      "featured": false,
+      "new": true
+    },
+    {
+      "title": "How much water and electricity does AI use?",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-12-how-much-water-and-electricity-does-ai-use-d07834eb.md",
+      "status": "published",
+      "score": 37.0,
+      "briefed_at": "2026-12-10",
+      "published_at": "2026-12-09",
+      "excerpt": "OpenAI는 2026년 7월 ChatGPT·Codex 쿼리의 전력(중간값 0.33Wh, 평균 2.9Wh), 데이터센터 물(중간값 0.002ml, 평균 0.97ml), 미국 발전 관련 물·배출(중간값 0.91ml, 배출 중간값 0.15gCO₂e)을 공개하며 측정 범위와 한계를 설명했습니다.",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "GitHub availability report: November 2026",
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "href": "./services/github-blog/2026-12-github-availability-report-november-2026-f6ededc1.md",
+      "status": "published",
+      "score": 37.0,
+      "briefed_at": "2026-12-10",
+      "published_at": "2026-12-10",
+      "excerpt": "GitHub는 12월 5일 핵심 DB 6개를 Azure Central US로 이전해 MySQL 주노드 46/51을 Azure로 전환했고, 이 과정에서 내부 rate-limit, 백그라운드 작업 과다, Cosmos DB 지역 장애, 모델 제공자 설정 오류, DB 프록시 연결 고갈 등 5건의 사건이 발생해 각각 복구 및 구…",
+      "featured": false,
+      "new": false
     },
     {
       "title": "Sierra completes 3 months of work in 2 days with Codex",
@@ -15440,30 +15596,43 @@
       "new": false
     },
     {
-      "title": "GitHub availability report: November 2026",
-      "service_key": "github-blog",
-      "service_name": "GitHub Blog",
-      "href": "./services/github-blog/2026-12-github-availability-report-november-2026-f6ededc1.md",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-12-search-live-adds-new-visual-responses-for-your-voice-conversations-d84a02b6.md",
       "status": "published",
       "score": 37.0,
       "briefed_at": null,
       "published_at": "2026-12-10",
-      "excerpt": "GitHub는 12월 5일 핵심 DB 6개를 Azure Central US로 이전해 MySQL 주노드 46/51을 Azure로 전환했고, 이 과정에서 내부 rate-limit, 백그라운드 작업 과다, Cosmos DB 지역 장애, 모델 제공자 설정 오류, DB 프록시 연결 고갈 등 5건의 사건이 발생해 각각 복구 및 구…",
+      "excerpt": "Google Search Live가 Gemini 4 Live 모델을 활용해 음성 대화 중 화면에 실시간 시각 응답을 제공한다. Android·iOS Google 앱에서 Live 아이콘을 탭하고 비디오를 켜면 단계별 지침·비교·지역 매장 목록 등 맞춤형 정보와 웹 링크가 실시간으로 표시되며 글로벌 배포가 시작됐다.",
       "featured": false,
       "new": true
     },
     {
-      "title": "How much water and electricity does AI use?",
+      "title": "Additional privacy information for Australian users",
       "service_key": "openai-blog",
       "service_name": "OpenAI Blog",
-      "href": "./services/openai-blog/2026-12-how-much-water-and-electricity-does-ai-use-d07834eb.md",
+      "href": "./services/openai-blog/2026-12-additional-privacy-information-for-australian-users-262bf506.md",
       "status": "published",
       "score": 37.0,
       "briefed_at": null,
-      "published_at": "2026-12-09",
-      "excerpt": "OpenAI는 2026년 7월 ChatGPT·Codex 쿼리의 전력(중간값 0.33Wh, 평균 2.9Wh), 데이터센터 물(중간값 0.002ml, 평균 0.97ml), 미국 발전 관련 물·배출(중간값 0.91ml, 배출 중간값 0.15gCO₂e)을 공개하며 측정 범위와 한계를 설명했습니다.",
+      "published_at": "2026-12-10",
+      "excerpt": "OpenAI는 호주 이용자 대상 추가 개인정보 안내에서 자동화된 컴퓨터 프로그램이 계정 집행·유해 활동 탐지·연령 보호·모델·기능 접근·환불 권한 판단 및 개인화(응답·광고)에 이용자 계정·사용·프롬프트·업로드·결제 정보 등을 사용할 수 있다고 밝혔다.",
       "featured": false,
       "new": true
+    },
+    {
+      "title": "These organizations are applying AI to climate and nature solutions",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-12-these-organizations-are-applying-ai-to-climate-and-nature-solutions-33b81cd4.md",
+      "status": "published",
+      "score": 36.0,
+      "briefed_at": "2026-12-10",
+      "published_at": "2026-12-10",
+      "excerpt": "Google DeepMind의 ‘AI for the Planet’ 액셀러레이터 참가팀 16곳이 AlphaFold·AlphaEarth Foundations·WeatherNext 3·AnthroKrishi·Perch·Gemini 등을 현장 적용해 비료 30% 절감, 수확량 20–30% 증가, 국가 규모 위성 지도 초단시간…",
+      "featured": false,
+      "new": false
     },
     {
       "title": "Bringing Nano Banana 3 to Google Flow",
@@ -16571,17 +16740,30 @@
       "new": false
     },
     {
-      "title": "These organizations are applying AI to climate and nature solutions",
-      "service_key": "google-blog",
-      "service_name": "Google Blog",
-      "href": "./services/google-blog/2026-12-these-organizations-are-applying-ai-to-climate-and-nature-solutions-33b81cd4.md",
+      "title": "Reconstructing molecular structures with AI",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-12-reconstructing-molecular-structures-with-ai-4009cd96.md",
       "status": "published",
       "score": 36.0,
       "briefed_at": null,
       "published_at": "2026-12-10",
-      "excerpt": "Google DeepMind의 ‘AI for the Planet’ 액셀러레이터 참가팀 16곳이 AlphaFold·AlphaEarth Foundations·WeatherNext 3·AnthroKrishi·Perch·Gemini 등을 현장 적용해 비료 30% 절감, 수확량 20–30% 증가, 국가 규모 위성 지도 초단시간…",
+      "excerpt": "OpenAI와 Ligo가 만든 CryoAnalysisBench에서 GPT‑6.2 Astra는 원시 cryo-EM 영화로부터 밀도 지도 재구성과 단백질 원자 모델 구축을 수행해 일부 표준 표본에서 전문가와 동등한 성능(예: apoferritin 1.50 Å, β‑galactosidase 1.76 Å)을 보였습니다. Ast…",
       "featured": false,
       "new": true
+    },
+    {
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-12-openai-and-moonshot-partner-to-introduce-earlier-interventions-to-help-p-9aaa3714.md",
+      "status": "published",
+      "score": 35.0,
+      "briefed_at": "2026-12-10",
+      "published_at": "2026-12-09",
+      "excerpt": "OpenAI는 Moonshot과 협력해 ChatGPT에 인-챗 경고, 문제적 대화 종료, 심할 경우 24시간 계정 일시정지 기능을 도입했다. 초기 평가에서 사전개입 대상의 약 60%가 조기 개입을 받았을 것으로 추정되며, 관련 위험 메시지는 평균 43% 감소했다고 밝혔다.",
+      "featured": false,
+      "new": false
     },
     {
       "title": "Ask Family Link makes managing parental controls easier",
@@ -17403,19 +17585,6 @@
       "new": false
     },
     {
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "service_key": "openai-blog",
-      "service_name": "OpenAI Blog",
-      "href": "./services/openai-blog/2026-12-openai-and-moonshot-partner-to-introduce-earlier-interventions-to-help-p-9aaa3714.md",
-      "status": "published",
-      "score": 35.0,
-      "briefed_at": null,
-      "published_at": "2026-12-09",
-      "excerpt": "OpenAI는 Moonshot과 협력해 ChatGPT에 인-챗 경고, 문제적 대화 종료, 심할 경우 24시간 계정 일시정지 기능을 도입했다. 초기 평가에서 사전개입 대상의 약 60%가 조기 개입을 받았을 것으로 추정되며, 관련 위험 메시지는 평균 43% 감소했다고 밝혔다.",
-      "featured": false,
-      "new": true
-    },
-    {
       "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
       "service_key": "google-blog",
       "service_name": "Google Blog",
@@ -17962,6 +18131,19 @@
       "new": false
     },
     {
+      "title": "Creative coding from algoraves to quantum computing",
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "href": "./services/github-blog/2026-12-creative-coding-from-algoraves-to-quantum-computing-16554cb7.md",
+      "status": "published",
+      "score": 32.0,
+      "briefed_at": "2026-12-10",
+      "published_at": "2026-12-09",
+      "excerpt": "GitHub 팟캐스트에서 Char Stiles는 알고레이브의 라이브 코딩 경험과 셰이더 기반 시각·음악 작업, AI의 실용적 사용 방식, 양자컴퓨팅 연계 실험을 공유하며 창의적 코딩의 범위를 확장하는 방법을 설명했다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "3 Gemini holiday trends — and prompts to try",
       "service_key": "google-blog",
       "service_name": "Google Blog",
@@ -18142,19 +18324,6 @@
       "excerpt": "Google 블로그에 올라온 ‘DiffusionGemma’ 소식은 피드 기준으로 텍스트 생성 속도를 4배 빠르게 개선했다고 요약합니다. 게시자와 저자로는 Brendan O'Donoghue와 Sebastian Flennerhag가 표기되어 있습니다. 제공된 정보만 보면 이 발표는 개발자 도구 관점에서 성능 향상에 초점을…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "Creative coding from algoraves to quantum computing",
-      "service_key": "github-blog",
-      "service_name": "GitHub Blog",
-      "href": "./services/github-blog/2026-12-creative-coding-from-algoraves-to-quantum-computing-16554cb7.md",
-      "status": "published",
-      "score": 32.0,
-      "briefed_at": null,
-      "published_at": "2026-12-09",
-      "excerpt": "GitHub 팟캐스트에서 Char Stiles는 알고레이브의 라이브 코딩 경험과 셰이더 기반 시각·음악 작업, AI의 실용적 사용 방식, 양자컴퓨팅 연계 실험을 공유하며 창의적 코딩의 범위를 확장하는 방법을 설명했다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "Supporting the U.S. government's guidance on post-quantum cryptography",
@@ -19195,6 +19364,19 @@
       "excerpt": "피드 기준으로는 Anthropic이 타타 컨설턴시 서비스(TCS)와 파트너십을 발표했습니다. TCS는 전 세계 56개국의 약 50,000명 직원에게 Claude를 제공한다고 전해집니다. 제공된 정보만 보면 TCS는 금융, 의료, 공공 부문 등 규제가 많은 산업을 대상으로 Claude 기반 제품을 개발하고 Claude 파…",
       "featured": false,
       "new": false
+    },
+    {
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "service_key": "anthropic-blog",
+      "service_name": "Anthropic Blog",
+      "href": "./services/anthropic-blog/2026-12-updating-the-alignment-and-ai-r-d-risk-assessments-from-our-august-risk-88ab0d83.md",
+      "status": "published",
+      "score": 30.0,
+      "briefed_at": null,
+      "published_at": "2026-12-11",
+      "excerpt": "Anthropic은 최신 내부 모델(Model 7) 반영 결과 정렬 리스크를 'very low'에서 **'low'**로, 자동화된 AI R&D 리스크를 'low'에서 **'uncertain'**으로 상향 조정했고, 사전학습 지연(1월 예정), 모델-가중치 보안 클러스터, 책임 승인 절차 등 구체적 완화책을 발표했다.",
+      "featured": false,
+      "new": true
     },
     {
       "title": "Joint statement on transition to post-quantum cryptography",

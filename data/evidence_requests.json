@@ -532,13 +532,13 @@
       ],
       "excluded_reason": null
     },
-    "status": "pending",
-    "attempts": 3,
-    "next_attempt_at": "2026-11-25T03:16:58.694969Z",
-    "last_failure": "access_denied",
-    "recovered_at": null,
-    "extraction_method": null,
-    "token_count": 0
+    "status": "ready",
+    "attempts": 4,
+    "next_attempt_at": "2026-12-18T11:21:31.722170Z",
+    "last_failure": null,
+    "recovered_at": "2026-12-11T11:21:31.722170Z",
+    "extraction_method": "precision",
+    "token_count": 715
   },
   "https://openai.com/index/legora": {
     "candidate": {
@@ -583,13 +583,13 @@
       ],
       "excluded_reason": null
     },
-    "status": "pending",
-    "attempts": 3,
-    "next_attempt_at": "2026-11-25T03:16:58.694969Z",
-    "last_failure": "access_denied",
-    "recovered_at": null,
-    "extraction_method": null,
-    "token_count": 0
+    "status": "ready",
+    "attempts": 4,
+    "next_attempt_at": "2026-12-18T11:21:31.722170Z",
+    "last_failure": null,
+    "recovered_at": "2026-12-11T11:21:31.722170Z",
+    "extraction_method": "precision",
+    "token_count": 1804
   },
   "https://openai.com/index/the-future-of-the-firm": {
     "candidate": {
@@ -693,8 +693,8 @@
       "excluded_reason": null
     },
     "status": "pending",
-    "attempts": 3,
-    "next_attempt_at": "2026-11-26T02:55:42.408895Z",
+    "attempts": 4,
+    "next_attempt_at": "2026-12-18T11:21:31.722170Z",
     "last_failure": "access_denied",
     "recovered_at": null,
     "extraction_method": null,
@@ -5910,8 +5910,8 @@
       "excluded_reason": null
     },
     "status": "pending",
-    "attempts": 0,
-    "next_attempt_at": "2026-11-25T05:43:49.650371Z",
+    "attempts": 1,
+    "next_attempt_at": "2026-12-13T11:21:31.722170Z",
     "last_failure": "thin_content",
     "recovered_at": null,
     "extraction_method": null,
@@ -5962,8 +5962,8 @@
       "excluded_reason": null
     },
     "status": "pending",
-    "attempts": 0,
-    "next_attempt_at": "2026-11-25T05:43:49.650371Z",
+    "attempts": 1,
+    "next_attempt_at": "2026-12-13T11:21:31.722170Z",
     "last_failure": "thin_content",
     "recovered_at": null,
     "extraction_method": null,
@@ -6924,6 +6924,59 @@
     "attempts": 0,
     "next_attempt_at": "2026-12-11T10:07:49.020214Z",
     "last_failure": "policy_rejected",
+    "recovered_at": null,
+    "extraction_method": null,
+    "token_count": 0
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector": {
+    "candidate": {
+      "candidate_id": "google-blog:1da7d8d014844a5c",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "article": {
+        "source": "Google Blog",
+        "title": "New updates to SynthID Detector",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+        "published_at": "2026-12-10T17:00:00Z",
+        "collected_at": "2026-12-11T11:21:28.227109Z",
+        "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp\" />Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+        "authors": [],
+        "tags": [
+          "AI"
+        ],
+        "metadata": {
+          "rss_rank": 2
+        }
+      },
+      "normalized_url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
+      "url_hash": "1da7d8d014844a5c36126ac1653f2ba664c43d113170fbf2832171544437318e",
+      "title_fingerprint": "new updates to synthid detector",
+      "feed_summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp\" />Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+      "suggested_doc_key": "2026-12-new-updates-to-synthid-detector-1da7d8d0",
+      "suggested_article_path": "docs/services/google-blog/2026-12-new-updates-to-synthid-detector-1da7d8d0.md",
+      "candidate_score": 45.0,
+      "ranking_signals": {
+        "source_priority": 7,
+        "age_days": 0,
+        "freshness_score": 20.0,
+        "high_signal_count": 2,
+        "low_signal_count": 0,
+        "hn_points_score": null,
+        "hn_comments_score": null,
+        "rss_rank_score": 8.0
+      },
+      "ranking_reasons_ko": [
+        "서비스 기본 가중치 7점을 적용했습니다.",
+        "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+        "중요 키워드 2개를 감지해 가산했습니다.",
+        "RSS 순위 2위를 우선순위 신호로 반영했습니다."
+      ],
+      "excluded_reason": null
+    },
+    "status": "pending",
+    "attempts": 0,
+    "next_attempt_at": "2026-12-12T11:21:31.721048Z",
+    "last_failure": "thin_content",
     "recovered_at": null,
     "extraction_method": null,
     "token_count": 0

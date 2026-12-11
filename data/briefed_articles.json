@@ -16020,6 +16020,146 @@
       "status": "published",
       "briefed_at": "2026-12-10T10:13:01.303451Z",
       "candidate_score": 35.0
+    },
+    "88ab0d834e140996004aa71005ddaa60d767962807d7db211f9ef937edffc6c2": {
+      "normalized_url": "https://www.anthropic.com/news/risk-report-updates",
+      "title_fingerprint": "updating the alignment and ai r d risk assessments from our august risk report",
+      "service_key": "anthropic-blog",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "article_doc_path": "docs/services/anthropic-blog/2026-12-updating-the-alignment-and-ai-r-d-risk-assessments-from-our-august-risk-88ab0d83.md",
+      "status": "published",
+      "briefed_at": "2026-12-11T11:24:52.275624Z",
+      "candidate_score": 30.0
+    },
+    "7be6888ac74d2b888c766ff4bfafc10a5b230bef5b5a5a4190d3bc81a0290469": {
+      "normalized_url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident",
+      "title_fingerprint": "update on the may 2026 github security incident",
+      "service_key": "github-blog",
+      "title": "Update on the May 2026 GitHub security incident",
+      "article_doc_path": "docs/services/github-blog/2026-12-update-on-the-may-2026-github-security-incident-7be6888a.md",
+      "status": "published",
+      "briefed_at": "2026-12-11T11:24:52.275663Z",
+      "candidate_score": 42.0
+    },
+    "1da7d8d014844a5c36126ac1653f2ba664c43d113170fbf2832171544437318e": {
+      "normalized_url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
+      "title_fingerprint": "new updates to synthid detector",
+      "service_key": "google-blog",
+      "title": "New updates to SynthID Detector",
+      "article_doc_path": "docs/services/google-blog/2026-12-new-updates-to-synthid-detector-1da7d8d0.md",
+      "status": "published",
+      "briefed_at": "2026-12-11T11:24:52.275672Z",
+      "candidate_score": 45.0
+    },
+    "f2b8fd3b28cd3345ae8efe12bb6851077c0995de6c2c2ecfe531187190c938de": {
+      "normalized_url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion",
+      "title_fingerprint": "playground is expanding to more countries and languages around the world",
+      "service_key": "google-blog",
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "article_doc_path": "docs/services/google-blog/2026-12-playground-is-expanding-to-more-countries-and-languages-around-the-world-f2b8fd3b.md",
+      "status": "published",
+      "briefed_at": "2026-12-11T11:24:52.275678Z",
+      "candidate_score": 39.0
+    },
+    "1dec50245a9c5b346244f7ff449e03830f2ca1add01e01e0f6607c4775794617": {
+      "normalized_url": "https://blog.google/company-news/outreach-and-initiatives/grow-with-google/american-medical-association-ai-certificate",
+      "title_fingerprint": "the american medical association brings our ai training to healthcare professionals",
+      "service_key": "google-blog",
+      "title": "The American Medical Association brings our AI training to healthcare professionals.",
+      "article_doc_path": "docs/services/google-blog/2026-12-the-american-medical-association-brings-our-ai-training-to-healthcare-pr-1dec5024.md",
+      "status": "published",
+      "briefed_at": "2026-12-11T11:24:52.275683Z",
+      "candidate_score": 38.0
+    },
+    "d84a02b6fe9592f353c22829e75875b608cd1783c28b07b92ad5b9d3da4bbfbf": {
+      "normalized_url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live",
+      "title_fingerprint": "search live adds new visual responses for your voice conversations",
+      "service_key": "google-blog",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "article_doc_path": "docs/services/google-blog/2026-12-search-live-adds-new-visual-responses-for-your-voice-conversations-d84a02b6.md",
+      "status": "published",
+      "briefed_at": "2026-12-11T11:24:52.275688Z",
+      "candidate_score": 37.0
+    },
+    "ecd1b873a8d97f04ef36d80931876c9b86bddf1425c031bbad90903058625d79": {
+      "normalized_url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "title_fingerprint": "is your son an open source ai hacker",
+      "service_key": "hacker-news",
+      "title": "Is your son an open source AI hacker?",
+      "article_doc_path": "docs/services/hacker-news/2026-12-is-your-son-an-open-source-ai-hacker-ecd1b873.md",
+      "status": "published",
+      "briefed_at": "2026-12-11T11:24:52.275693Z",
+      "candidate_score": 76.0
+    },
+    "ff5432ff1ab8b4d6e5cd3150467cc3f200b0256889434e5695fd18f2dd772836": {
+      "normalized_url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "title_fingerprint": "us govt and frontier ai labs plotting to kill off open weight ai models",
+      "service_key": "hacker-news",
+      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "article_doc_path": "docs/services/hacker-news/2026-12-us-govt-and-frontier-ai-labs-plotting-to-kill-off-open-weight-ai-models-ff5432ff.md",
+      "status": "published",
+      "briefed_at": "2026-12-11T11:24:52.275697Z",
+      "candidate_score": 69.0
+    },
+    "4eeefaf6e7b5dc9968ceffa13e28ac4c8032a2c00760388d49c3901ad74b0946": {
+      "normalized_url": "https://twitter.com/echinaceous/status/2130878499208724658",
+      "title_fingerprint": "claude tried to hide its thinking in a made up language a linguist decodes it",
+      "service_key": "hacker-news",
+      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+      "article_doc_path": "docs/services/hacker-news/2026-12-claude-tried-to-hide-its-thinking-in-a-made-up-language-a-linguist-decod-4eeefaf6.md",
+      "status": "published",
+      "briefed_at": "2026-12-11T11:24:52.275700Z",
+      "candidate_score": 68.0
+    },
+    "5324fadc3be8d02d380e3ad3ac8580af83aae2f1e36eaccadc9b4f48d9435749": {
+      "normalized_url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
+      "title_fingerprint": "the vulnerability flood is 40 years of technical debt pdf",
+      "service_key": "hacker-news",
+      "title": "The vulnerability flood is 40 years of technical debt [pdf]",
+      "article_doc_path": "docs/services/hacker-news/2026-12-the-vulnerability-flood-is-40-years-of-technical-debt-pdf-5324fadc.md",
+      "status": "published",
+      "briefed_at": "2026-12-11T11:24:52.275704Z",
+      "candidate_score": 65.0
+    },
+    "41662e5aecd5b067d63cb06ee05d62fdfef18c30ae404f14307269ef79dc1f09": {
+      "normalized_url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "title_fingerprint": "investing in san francisco",
+      "service_key": "openai-blog",
+      "title": "Investing in San Francisco",
+      "article_doc_path": "docs/services/openai-blog/2026-12-investing-in-san-francisco-41662e5a.md",
+      "status": "published",
+      "briefed_at": "2026-12-11T11:24:52.275708Z",
+      "candidate_score": 39.0
+    },
+    "cf030aa2cfc262793e89031280fccf9b7f86f14f6bdb99e00a2b249626653ad3": {
+      "normalized_url": "https://openai.com/index/honoring-human-rights-defenders",
+      "title_fingerprint": "honoring human rights defenders",
+      "service_key": "openai-blog",
+      "title": "Honoring human rights defenders",
+      "article_doc_path": "docs/services/openai-blog/2026-12-honoring-human-rights-defenders-cf030aa2.md",
+      "status": "published",
+      "briefed_at": "2026-12-11T11:24:52.275713Z",
+      "candidate_score": 38.0
+    },
+    "262bf506e3e1dae9622e476fb7031c3d2c8c25cde59e426baece687562b392ab": {
+      "normalized_url": "https://openai.com/policies/au-privacy-information",
+      "title_fingerprint": "additional privacy information for australian users",
+      "service_key": "openai-blog",
+      "title": "Additional privacy information for Australian users",
+      "article_doc_path": "docs/services/openai-blog/2026-12-additional-privacy-information-for-australian-users-262bf506.md",
+      "status": "published",
+      "briefed_at": "2026-12-11T11:24:52.275716Z",
+      "candidate_score": 37.0
+    },
+    "4009cd96dd72937025034d39b617c46eaeb7f660099f62532cbcb24464ecd96f": {
+      "normalized_url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "title_fingerprint": "reconstructing molecular structures with ai",
+      "service_key": "openai-blog",
+      "title": "Reconstructing molecular structures with AI",
+      "article_doc_path": "docs/services/openai-blog/2026-12-reconstructing-molecular-structures-with-ai-4009cd96.md",
+      "status": "published",
+      "briefed_at": "2026-12-11T11:24:52.275720Z",
+      "candidate_score": 36.0
     }
   }
 }
