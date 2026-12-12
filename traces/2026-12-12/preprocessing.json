@@ -1,0 +1,312 @@
+{
+  "generated_at": "2026-12-12T11:40:40.418853+00:00",
+  "generated_for": "2026-12-12",
+  "stage": "preprocessing",
+  "status": "success",
+  "git_sha": "350bde3f0a5367f49dcff6275e336fd23bbb91ed",
+  "github_run_id": "48969763911",
+  "service_count": 5,
+  "duration_ms": 11,
+  "raw_count": 120,
+  "candidate_count": 17,
+  "excluded_count": 103,
+  "step_metrics": [
+    {
+      "step_name": "validation",
+      "input_count": 0,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 1,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "url_normalization",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 2,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "candidate_identity",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 2,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "run_deduplication",
+      "input_count": 120,
+      "output_count": 119,
+      "excluded_count": 1,
+      "duration_ms": 0,
+      "reason_counts": {
+        "duplicate_in_run": 1
+      }
+    },
+    {
+      "step_name": "briefed_article_filter",
+      "input_count": 119,
+      "output_count": 27,
+      "excluded_count": 92,
+      "duration_ms": 5,
+      "reason_counts": {
+        "already_briefed": 92
+      }
+    },
+    {
+      "step_name": "candidate_scoring",
+      "input_count": 27,
+      "output_count": 27,
+      "excluded_count": 0,
+      "duration_ms": 1,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "candidate_quality_gate",
+      "input_count": 27,
+      "output_count": 27,
+      "excluded_count": 0,
+      "duration_ms": 0,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "candidate_limiting",
+      "input_count": 27,
+      "output_count": 17,
+      "excluded_count": 10,
+      "duration_ms": 0,
+      "reason_counts": {
+        "service_candidate_limit": 10
+      }
+    }
+  ],
+  "services": [
+    {
+      "service_key": "anthropic-blog",
+      "service_name": "Anthropic Blog",
+      "raw_count": 20,
+      "candidate_count": 0,
+      "excluded_count": 20,
+      "top_candidates": [],
+      "excluded_reasons": {
+        "already_briefed": 20
+      }
+    },
+    {
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "raw_count": 10,
+      "candidate_count": 0,
+      "excluded_count": 10,
+      "top_candidates": [],
+      "excluded_reasons": {
+        "already_briefed": 10
+      }
+    },
+    {
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "raw_count": 20,
+      "candidate_count": 6,
+      "excluded_count": 14,
+      "top_candidates": [
+        {
+          "candidate_id": "google-blog:5543a982f0de6d2a",
+          "title": "10 years of showing our work in health and AI",
+          "normalized_url": "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research",
+          "url_hash": "5543a982f0de6d2a70ce8bc5c7878bcaa678a60b041398f40f0e73e494b835d0",
+          "suggested_doc_key": "2026-12-10-years-of-showing-our-work-in-health-and-ai-5543a982",
+          "suggested_article_path": "docs/services/google-blog/2026-12-10-years-of-showing-our-work-in-health-and-ai-5543a982.md",
+          "candidate_score": 36.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "RSS 순위 1위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "google-blog:3ac70b86c0c6f108",
+          "title": "Accurate, robust transcription for real-world audio",
+          "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
+          "url_hash": "3ac70b86c0c6f1084b9fe575d93f7800808117da48757e3dfde61b45c8b22030",
+          "suggested_doc_key": "2026-12-accurate-robust-transcription-for-real-world-audio-3ac70b86",
+          "suggested_article_path": "docs/services/google-blog/2026-12-accurate-robust-transcription-for-real-world-audio-3ac70b86.md",
+          "candidate_score": 34.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 1일이 지난 글로 최신성 19점을 반영했습니다.",
+            "RSS 순위 2위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "google-blog:8b61f33c514458c8",
+          "title": "Our work with the Farm Bureau to support U.S. farmers",
+          "normalized_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership",
+          "url_hash": "8b61f33c514458c8625b589910a784f2b161ba6dbe6594f785d0e8d2b4ec3925",
+          "suggested_doc_key": "2026-12-our-work-with-the-farm-bureau-to-support-u-s-farmers-8b61f33c",
+          "suggested_article_path": "docs/services/google-blog/2026-12-our-work-with-the-farm-bureau-to-support-u-s-farmers-8b61f33c.md",
+          "candidate_score": 29.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 1일이 지난 글로 최신성 19점을 반영했습니다.",
+            "RSS 순위 7위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "google-blog:6eb36c86d1ffa250",
+          "title": "Intelligent eyewear is here: 10 ways to get the most out of your frames",
+          "normalized_url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf",
+          "url_hash": "6eb36c86d1ffa25055c5a4581ab905f84f91f5b6d76bbfb35bef7023127847c1",
+          "suggested_doc_key": "2026-12-intelligent-eyewear-is-here-10-ways-to-get-the-most-out-of-your-frames-6eb36c86",
+          "suggested_article_path": "docs/services/google-blog/2026-12-intelligent-eyewear-is-here-10-ways-to-get-the-most-out-of-your-frames-6eb36c86.md",
+          "candidate_score": 27.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 1일이 지난 글로 최신성 19점을 반영했습니다.",
+            "RSS 순위 9위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "google-blog:e8d11c27e3805af3",
+          "title": "Partnering with scientists and clinicians to advance cancer research",
+          "normalized_url": "https://blog.google/innovation-and-ai/technology/health/ai-cancer-research-partnerships",
+          "url_hash": "e8d11c27e3805af3083d9a252363eb2d86799a519accc30980e9e8efb29db0e2",
+          "suggested_doc_key": "2026-12-partnering-with-scientists-and-clinicians-to-advance-cancer-research-e8d11c27",
+          "suggested_article_path": "docs/services/google-blog/2026-12-partnering-with-scientists-and-clinicians-to-advance-cancer-research-e8d11c27.md",
+          "candidate_score": 25.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 2일이 지난 글로 최신성 18점을 반영했습니다.",
+            "RSS 순위 12위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "already_briefed": 14
+      }
+    },
+    {
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "raw_count": 20,
+      "candidate_count": 10,
+      "excluded_count": 10,
+      "top_candidates": [
+        {
+          "candidate_id": "hacker-news:42167409d519f2db",
+          "title": "Cosmopolitan v5.0",
+          "normalized_url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+          "url_hash": "42167409d519f2dbb1edcee3d78bb48ca3c9562325d10d02c9a4dbd681fe0805",
+          "suggested_doc_key": "2026-12-cosmopolitan-v5-0-42167409",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-cosmopolitan-v5-0-42167409.md",
+          "candidate_score": 65.4,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "Hacker News 점수 312점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 72개를 토론 신호로 반영했습니다.",
+            "RSS 순위 9위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:bfdcafdc453db840",
+          "title": "Search smuggling: AI rigs its research to prove its point",
+          "normalized_url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
+          "url_hash": "bfdcafdc453db8405ac358474b917be41884915426ca7ce4b561a68496c4dff9",
+          "suggested_doc_key": "2026-12-search-smuggling-ai-rigs-its-research-to-prove-its-point-bfdcafdc",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-search-smuggling-ai-rigs-its-research-to-prove-its-point-bfdcafdc.md",
+          "candidate_score": 62.8,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "Hacker News 점수 166점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 46개를 토론 신호로 반영했습니다.",
+            "RSS 순위 3위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:3816aedf3847929c",
+          "title": "How Diplomats See the World",
+          "normalized_url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+          "url_hash": "3816aedf3847929c4d7b451ae869470d5d1e4d533f3caba94585acdf195bcefd",
+          "suggested_doc_key": "2026-12-how-diplomats-see-the-world-3816aedf",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-how-diplomats-see-the-world-3816aedf.md",
+          "candidate_score": 61.4,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 288점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 67개를 토론 신호로 반영했습니다.",
+            "RSS 순위 7위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:162f43b70ec5f1e1",
+          "title": "Detecting unreported random number generation in scientific papers",
+          "normalized_url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+          "url_hash": "162f43b70ec5f1e1c47ccec6a265b41142f16ad097bb50a2c7cb72be5d44c444",
+          "suggested_doc_key": "2026-12-detecting-unreported-random-number-generation-in-scientific-papers-162f43b7",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-detecting-unreported-random-number-generation-in-scientific-papers-162f43b7.md",
+          "candidate_score": 60.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 344점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 80개를 토론 신호로 반영했습니다.",
+            "RSS 순위 10위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:a1048bf6a9daf862",
+          "title": "Portable Markdown – A PDF Alternative",
+          "normalized_url": "https://portablemarkdown.com/",
+          "url_hash": "a1048bf6a9daf86215fbd01c07938627fc9fde239f5c1de559ddcaa322b032d6",
+          "suggested_doc_key": "2026-12-portable-markdown-a-pdf-alternative-a1048bf6",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-portable-markdown-a-pdf-alternative-a1048bf6.md",
+          "candidate_score": 60.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 430점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 196개를 토론 신호로 반영했습니다.",
+            "RSS 순위 11위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "service_candidate_limit": 10
+      }
+    },
+    {
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "raw_count": 50,
+      "candidate_count": 1,
+      "excluded_count": 49,
+      "top_candidates": [
+        {
+          "candidate_id": "openai-blog:e81222d1930030d5",
+          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+          "normalized_url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+          "url_hash": "e81222d1930030d56abfa0c16857c0f4533a922cfd8b569c89adb186a4e8ebd5",
+          "suggested_doc_key": "2026-12-how-mozilla-used-gpt-6-cyber-to-find-146-firefox-bugs-e81222d1",
+          "suggested_article_path": "docs/services/openai-blog/2026-12-how-mozilla-used-gpt-6-cyber-to-find-146-firefox-bugs-e81222d1.md",
+          "candidate_score": 37.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 1일이 지난 글로 최신성 19점을 반영했습니다.",
+            "RSS 순위 2위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "duplicate_in_run": 1,
+        "already_briefed": 48
+      }
+    }
+  ]
+}
