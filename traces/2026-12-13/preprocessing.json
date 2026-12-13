@@ -1,0 +1,323 @@
+{
+  "generated_at": "2026-12-13T09:24:49.358909+00:00",
+  "generated_for": "2026-12-13",
+  "stage": "preprocessing",
+  "status": "success",
+  "git_sha": "350bde3f0a5367f49dcff6275e336fd23bbb91ed",
+  "github_run_id": "49092351586",
+  "service_count": 5,
+  "duration_ms": 9,
+  "raw_count": 120,
+  "candidate_count": 18,
+  "excluded_count": 102,
+  "step_metrics": [
+    {
+      "step_name": "validation",
+      "input_count": 0,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 0,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "url_normalization",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 2,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "candidate_identity",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 2,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "run_deduplication",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 0,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "briefed_article_filter",
+      "input_count": 120,
+      "output_count": 28,
+      "excluded_count": 92,
+      "duration_ms": 4,
+      "reason_counts": {
+        "already_briefed": 92
+      }
+    },
+    {
+      "step_name": "candidate_scoring",
+      "input_count": 28,
+      "output_count": 28,
+      "excluded_count": 0,
+      "duration_ms": 1,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "candidate_quality_gate",
+      "input_count": 28,
+      "output_count": 28,
+      "excluded_count": 0,
+      "duration_ms": 0,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "candidate_limiting",
+      "input_count": 28,
+      "output_count": 18,
+      "excluded_count": 10,
+      "duration_ms": 0,
+      "reason_counts": {
+        "service_candidate_limit": 10
+      }
+    }
+  ],
+  "services": [
+    {
+      "service_key": "anthropic-blog",
+      "service_name": "Anthropic Blog",
+      "raw_count": 20,
+      "candidate_count": 0,
+      "excluded_count": 20,
+      "top_candidates": [],
+      "excluded_reasons": {
+        "already_briefed": 20
+      }
+    },
+    {
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "raw_count": 10,
+      "candidate_count": 0,
+      "excluded_count": 10,
+      "top_candidates": [],
+      "excluded_reasons": {
+        "already_briefed": 10
+      }
+    },
+    {
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "raw_count": 20,
+      "candidate_count": 6,
+      "excluded_count": 14,
+      "top_candidates": [
+        {
+          "candidate_id": "google-blog:5543a982f0de6d2a",
+          "title": "10 years of showing our work in health and AI",
+          "normalized_url": "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research",
+          "url_hash": "5543a982f0de6d2a70ce8bc5c7878bcaa678a60b041398f40f0e73e494b835d0",
+          "suggested_doc_key": "2026-12-10-years-of-showing-our-work-in-health-and-ai-5543a982",
+          "suggested_article_path": "docs/services/google-blog/2026-12-10-years-of-showing-our-work-in-health-and-ai-5543a982.md",
+          "candidate_score": 35.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 1일이 지난 글로 최신성 19점을 반영했습니다.",
+            "RSS 순위 1위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "google-blog:3ac70b86c0c6f108",
+          "title": "Accurate, robust transcription for real-world audio",
+          "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
+          "url_hash": "3ac70b86c0c6f1084b9fe575d93f7800808117da48757e3dfde61b45c8b22030",
+          "suggested_doc_key": "2026-12-accurate-robust-transcription-for-real-world-audio-3ac70b86",
+          "suggested_article_path": "docs/services/google-blog/2026-12-accurate-robust-transcription-for-real-world-audio-3ac70b86.md",
+          "candidate_score": 33.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 2일이 지난 글로 최신성 18점을 반영했습니다.",
+            "RSS 순위 2위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "google-blog:8b61f33c514458c8",
+          "title": "Our work with the Farm Bureau to support U.S. farmers",
+          "normalized_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership",
+          "url_hash": "8b61f33c514458c8625b589910a784f2b161ba6dbe6594f785d0e8d2b4ec3925",
+          "suggested_doc_key": "2026-12-our-work-with-the-farm-bureau-to-support-u-s-farmers-8b61f33c",
+          "suggested_article_path": "docs/services/google-blog/2026-12-our-work-with-the-farm-bureau-to-support-u-s-farmers-8b61f33c.md",
+          "candidate_score": 28.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 2일이 지난 글로 최신성 18점을 반영했습니다.",
+            "RSS 순위 7위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "google-blog:6eb36c86d1ffa250",
+          "title": "Intelligent eyewear is here: 10 ways to get the most out of your frames",
+          "normalized_url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf",
+          "url_hash": "6eb36c86d1ffa25055c5a4581ab905f84f91f5b6d76bbfb35bef7023127847c1",
+          "suggested_doc_key": "2026-12-intelligent-eyewear-is-here-10-ways-to-get-the-most-out-of-your-frames-6eb36c86",
+          "suggested_article_path": "docs/services/google-blog/2026-12-intelligent-eyewear-is-here-10-ways-to-get-the-most-out-of-your-frames-6eb36c86.md",
+          "candidate_score": 26.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 2일이 지난 글로 최신성 18점을 반영했습니다.",
+            "RSS 순위 9위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "google-blog:e8d11c27e3805af3",
+          "title": "Partnering with scientists and clinicians to advance cancer research",
+          "normalized_url": "https://blog.google/innovation-and-ai/technology/health/ai-cancer-research-partnerships",
+          "url_hash": "e8d11c27e3805af3083d9a252363eb2d86799a519accc30980e9e8efb29db0e2",
+          "suggested_doc_key": "2026-12-partnering-with-scientists-and-clinicians-to-advance-cancer-research-e8d11c27",
+          "suggested_article_path": "docs/services/google-blog/2026-12-partnering-with-scientists-and-clinicians-to-advance-cancer-research-e8d11c27.md",
+          "candidate_score": 24.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 3일이 지난 글로 최신성 17점을 반영했습니다.",
+            "RSS 순위 12위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "already_briefed": 14
+      }
+    },
+    {
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "raw_count": 20,
+      "candidate_count": 10,
+      "excluded_count": 10,
+      "top_candidates": [
+        {
+          "candidate_id": "hacker-news:92166f5e6b0d0983",
+          "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+          "normalized_url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+          "url_hash": "92166f5e6b0d0983ad797ce56c50e91ebd5d1ffd1e6a5053d3bc981106e0182b",
+          "suggested_doc_key": "2026-12-mediatek-ap-driver-wpa2-wpa3-auth-bypass-sae-key-recovery-pre-auth-dos-m-92166f5e",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-mediatek-ap-driver-wpa2-wpa3-auth-bypass-sae-key-recovery-pre-auth-dos-m-92166f5e.md",
+          "candidate_score": 65.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "Hacker News 점수 335점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 96개를 토론 신호로 반영했습니다.",
+            "RSS 순위 20위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:90a5db8fd3faf5cd",
+          "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+          "normalized_url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+          "url_hash": "90a5db8fd3faf5cd00d952825c17f2e345907e049b8c0be6a1a2a4d5fa51eefe",
+          "suggested_doc_key": "2026-12-seagate-has-sold-out-all-of-next-years-hdd-supply-raising-prices-to-test-90a5db8f",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-seagate-has-sold-out-all-of-next-years-hdd-supply-raising-prices-to-test-90a5db8f.md",
+          "candidate_score": 60.4,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 194점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 138개를 토론 신호로 반영했습니다.",
+            "RSS 순위 9위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:78abf4bc5cc370ba",
+          "title": "The extended Riemann hypothesis",
+          "normalized_url": "https://math.mit.edu/~drew/erh",
+          "url_hash": "78abf4bc5cc370ba832f930be1045778c3c3db584d8ea4f4337399398e1b2c58",
+          "suggested_doc_key": "2026-12-the-extended-riemann-hypothesis-78abf4bc",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-the-extended-riemann-hypothesis-78abf4bc.md",
+          "candidate_score": 60.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 362점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 184개를 토론 신호로 반영했습니다.",
+            "RSS 순위 13위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:7b27f3116d91b544",
+          "title": "I found re-used images in Alzheimer's papers",
+          "normalized_url": "https://science.caseyhandmer.com/alzheimers",
+          "url_hash": "7b27f3116d91b54422d8d01a613327e1e8c7bfeab4cb8b45373d08eb28757a40",
+          "suggested_doc_key": "2026-12-i-found-re-used-images-in-alzheimer-s-papers-7b27f311",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-i-found-re-used-images-in-alzheimer-s-papers-7b27f311.md",
+          "candidate_score": 60.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 508점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 231개를 토론 신호로 반영했습니다.",
+            "RSS 순위 15위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:2f57bf61f3ea7bd0",
+          "title": "Cat Petting Simulator",
+          "normalized_url": "https://pet-the-cat.pages.dev/",
+          "url_hash": "2f57bf61f3ea7bd020fecb2528fbaa564d09c049f2b07986947af333dd268b48",
+          "suggested_doc_key": "2026-12-cat-petting-simulator-2f57bf61",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-cat-petting-simulator-2f57bf61.md",
+          "candidate_score": 60.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 286점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 92개를 토론 신호로 반영했습니다.",
+            "RSS 순위 18위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "service_candidate_limit": 10
+      }
+    },
+    {
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "raw_count": 50,
+      "candidate_count": 2,
+      "excluded_count": 48,
+      "top_candidates": [
+        {
+          "candidate_id": "openai-blog:c530ccf1893932c2",
+          "title": "Introducing GPT‑6.3 Astra",
+          "normalized_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "url_hash": "c530ccf1893932c2fbedac9b46a0d4f901a4378a2b857fe3e29a786adbda1aa3",
+          "suggested_doc_key": "2026-12-introducing-gpt-6-3-astra-c530ccf1",
+          "suggested_article_path": "docs/services/openai-blog/2026-12-introducing-gpt-6-3-astra-c530ccf1.md",
+          "candidate_score": 43.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 1일이 지난 글로 최신성 19점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "RSS 순위 1위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "openai-blog:e81222d1930030d5",
+          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+          "normalized_url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+          "url_hash": "e81222d1930030d56abfa0c16857c0f4533a922cfd8b569c89adb186a4e8ebd5",
+          "suggested_doc_key": "2026-12-how-mozilla-used-gpt-6-cyber-to-find-146-firefox-bugs-e81222d1",
+          "suggested_article_path": "docs/services/openai-blog/2026-12-how-mozilla-used-gpt-6-cyber-to-find-146-firefox-bugs-e81222d1.md",
+          "candidate_score": 36.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 2일이 지난 글로 최신성 18점을 반영했습니다.",
+            "RSS 순위 2위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "already_briefed": 48
+      }
+    }
+  ]
+}
