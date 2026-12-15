@@ -1,0 +1,373 @@
+{
+  "generated_at": "2026-12-15T15:54:49.178770+00:00",
+  "generated_for": "2026-12-15",
+  "stage": "preprocessing",
+  "status": "success",
+  "git_sha": "350bde3f0a5367f49dcff6275e336fd23bbb91ed",
+  "github_run_id": "49581854288",
+  "service_count": 5,
+  "duration_ms": 12,
+  "raw_count": 120,
+  "candidate_count": 27,
+  "excluded_count": 93,
+  "step_metrics": [
+    {
+      "step_name": "validation",
+      "input_count": 0,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 0,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "url_normalization",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 2,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "candidate_identity",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 2,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "run_deduplication",
+      "input_count": 120,
+      "output_count": 119,
+      "excluded_count": 1,
+      "duration_ms": 0,
+      "reason_counts": {
+        "duplicate_in_run": 1
+      }
+    },
+    {
+      "step_name": "briefed_article_filter",
+      "input_count": 119,
+      "output_count": 37,
+      "excluded_count": 82,
+      "duration_ms": 6,
+      "reason_counts": {
+        "already_briefed": 82
+      }
+    },
+    {
+      "step_name": "candidate_scoring",
+      "input_count": 37,
+      "output_count": 37,
+      "excluded_count": 0,
+      "duration_ms": 1,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "candidate_quality_gate",
+      "input_count": 37,
+      "output_count": 37,
+      "excluded_count": 0,
+      "duration_ms": 0,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "candidate_limiting",
+      "input_count": 37,
+      "output_count": 27,
+      "excluded_count": 10,
+      "duration_ms": 0,
+      "reason_counts": {
+        "service_candidate_limit": 10
+      }
+    }
+  ],
+  "services": [
+    {
+      "service_key": "anthropic-blog",
+      "service_name": "Anthropic Blog",
+      "raw_count": 20,
+      "candidate_count": 0,
+      "excluded_count": 20,
+      "top_candidates": [],
+      "excluded_reasons": {
+        "already_briefed": 20
+      }
+    },
+    {
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "raw_count": 10,
+      "candidate_count": 0,
+      "excluded_count": 10,
+      "top_candidates": [],
+      "excluded_reasons": {
+        "already_briefed": 10
+      }
+    },
+    {
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "raw_count": 20,
+      "candidate_count": 8,
+      "excluded_count": 12,
+      "top_candidates": [
+        {
+          "candidate_id": "google-blog:8ab900543df3dcc0",
+          "title": "How scientists really use AI, according to new data",
+          "normalized_url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
+          "url_hash": "8ab900543df3dcc01ff47d56905f575fb1672db6e76081b75ea2648c9f72086e",
+          "suggested_doc_key": "2026-12-how-scientists-really-use-ai-according-to-new-data-8ab90054",
+          "suggested_article_path": "docs/services/google-blog/2026-12-how-scientists-really-use-ai-according-to-new-data-8ab90054.md",
+          "candidate_score": 36.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "RSS 순위 1위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "google-blog:b0ddd4a0b8bbb833",
+          "title": "3 things we learned from 60 million AI interactions",
+          "normalized_url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
+          "url_hash": "b0ddd4a0b8bbb833b466fcaddaf7eb77dc732ec78ada0dda984567c8409f6a27",
+          "suggested_doc_key": "2026-12-3-things-we-learned-from-60-million-ai-interactions-b0ddd4a0",
+          "suggested_article_path": "docs/services/google-blog/2026-12-3-things-we-learned-from-60-million-ai-interactions-b0ddd4a0.md",
+          "candidate_score": 35.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "RSS 순위 2위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "google-blog:5543a982f0de6d2a",
+          "title": "10 years of showing our work in health and AI",
+          "normalized_url": "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research",
+          "url_hash": "5543a982f0de6d2a70ce8bc5c7878bcaa678a60b041398f40f0e73e494b835d0",
+          "suggested_doc_key": "2026-12-10-years-of-showing-our-work-in-health-and-ai-5543a982",
+          "suggested_article_path": "docs/services/google-blog/2026-12-10-years-of-showing-our-work-in-health-and-ai-5543a982.md",
+          "candidate_score": 31.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 3일이 지난 글로 최신성 17점을 반영했습니다.",
+            "RSS 순위 3위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "google-blog:3ac70b86c0c6f108",
+          "title": "Accurate, robust transcription for real-world audio",
+          "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
+          "url_hash": "3ac70b86c0c6f1084b9fe575d93f7800808117da48757e3dfde61b45c8b22030",
+          "suggested_doc_key": "2026-12-accurate-robust-transcription-for-real-world-audio-3ac70b86",
+          "suggested_article_path": "docs/services/google-blog/2026-12-accurate-robust-transcription-for-real-world-audio-3ac70b86.md",
+          "candidate_score": 29.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 4일이 지난 글로 최신성 16점을 반영했습니다.",
+            "RSS 순위 4위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "google-blog:8b61f33c514458c8",
+          "title": "Our work with the Farm Bureau to support U.S. farmers",
+          "normalized_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership",
+          "url_hash": "8b61f33c514458c8625b589910a784f2b161ba6dbe6594f785d0e8d2b4ec3925",
+          "suggested_doc_key": "2026-12-our-work-with-the-farm-bureau-to-support-u-s-farmers-8b61f33c",
+          "suggested_article_path": "docs/services/google-blog/2026-12-our-work-with-the-farm-bureau-to-support-u-s-farmers-8b61f33c.md",
+          "candidate_score": 24.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 4일이 지난 글로 최신성 16점을 반영했습니다.",
+            "RSS 순위 9위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "already_briefed": 12
+      }
+    },
+    {
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "raw_count": 20,
+      "candidate_count": 10,
+      "excluded_count": 10,
+      "top_candidates": [
+        {
+          "candidate_id": "hacker-news:36f69b9bba569b80",
+          "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "normalized_url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+          "url_hash": "36f69b9bba569b8009a09041d569d3b45dd778e8f4834ab1f443049e765b8940",
+          "suggested_doc_key": "2026-12-gpt-6-3-astra-is-a-beast-at-video-creation-and-3d-modeling-36f69b9b",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-gpt-6-3-astra-is-a-beast-at-video-creation-and-3d-modeling-36f69b9b.md",
+          "candidate_score": 67.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "Hacker News 점수 786점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 368개를 토론 신호로 반영했습니다.",
+            "RSS 순위 8위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:f06994123d4382f1",
+          "title": "Principles of Loop Engineering",
+          "normalized_url": "https://jonathannen.com/principles-of-loop-engineering",
+          "url_hash": "f06994123d4382f1317974d80410d199b5fb5ac3ca7825bb8e04a20246abb7d0",
+          "suggested_doc_key": "2026-12-principles-of-loop-engineering-f0699412",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-principles-of-loop-engineering-f0699412.md",
+          "candidate_score": 65.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 285점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 169개를 토론 신호로 반영했습니다.",
+            "RSS 순위 5위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:501879353eb15e53",
+          "title": "I got hacked and now treat local security with more care",
+          "normalized_url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment",
+          "url_hash": "501879353eb15e537bdfcf1c1f87477db48ec4ac56c2c8cc715d6ff83a2a122a",
+          "suggested_doc_key": "2026-12-i-got-hacked-and-now-treat-local-security-with-more-care-50187935",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-i-got-hacked-and-now-treat-local-security-with-more-care-50187935.md",
+          "candidate_score": 65.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "Hacker News 점수 384점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 170개를 토론 신호로 반영했습니다.",
+            "RSS 순위 13위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:300e45c3aa4c8ab1",
+          "title": "Gemini Agent",
+          "normalized_url": "https://gemini.google/overview/agent",
+          "url_hash": "300e45c3aa4c8ab1fa28521d0bd20f81a6a30ec55d6cfded8e0ecc5ac64cc275",
+          "suggested_doc_key": "2026-12-gemini-agent-300e45c3",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-gemini-agent-300e45c3.md",
+          "candidate_score": 65.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "Hacker News 점수 596점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 294개를 토론 신호로 반영했습니다.",
+            "RSS 순위 20위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:9c2712d132aff7f7",
+          "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+          "normalized_url": "https://taggart-tech.com/edge",
+          "url_hash": "9c2712d132aff7f794000e0942d3a0565805ff10065c98c6d7bbe8128e848a3d",
+          "suggested_doc_key": "2026-12-kill-your-darlings-your-network-edge-needs-to-go-9c2712d1",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-kill-your-darlings-your-network-edge-needs-to-go-9c2712d1.md",
+          "candidate_score": 60.7,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 177점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 87개를 토론 신호로 반영했습니다.",
+            "RSS 순위 7위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "service_candidate_limit": 10
+      }
+    },
+    {
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "raw_count": 50,
+      "candidate_count": 9,
+      "excluded_count": 41,
+      "top_candidates": [
+        {
+          "candidate_id": "openai-blog:297804c941d40c1c",
+          "title": "AI use is accelerating. So is the gap between companies.",
+          "normalized_url": "https://openai.com/index/enterprise-ai-in-2027",
+          "url_hash": "297804c941d40c1c012f72d70b2a5da4ea9afbf66e2acce5afbdc0f93fcf8ee8",
+          "suggested_doc_key": "2026-12-ai-use-is-accelerating-so-is-the-gap-between-companies-297804c9",
+          "suggested_article_path": "docs/services/openai-blog/2026-12-ai-use-is-accelerating-so-is-the-gap-between-companies-297804c9.md",
+          "candidate_score": 44.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "RSS 순위 1위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "openai-blog:cf43bdf1328935a6",
+          "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+          "normalized_url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+          "url_hash": "cf43bdf1328935a67eb62f09b147a6ee4728b5f278a5c60ee30c6406fa3d5850",
+          "suggested_doc_key": "2026-12-ollive-ai-keeps-agents-in-check-with-the-decisions-api-and-codex-cf43bdf1",
+          "suggested_article_path": "docs/services/openai-blog/2026-12-ollive-ai-keeps-agents-in-check-with-the-decisions-api-and-codex-cf43bdf1.md",
+          "candidate_score": 41.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 1일이 지난 글로 최신성 19점을 반영했습니다.",
+            "중요 키워드 2개를 감지해 가산했습니다.",
+            "RSS 순위 8위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "openai-blog:07658956d3a44794",
+          "title": "Is insurance the answer?",
+          "normalized_url": "https://openai.com/index/is-insurance-the-answer",
+          "url_hash": "07658956d3a447949aaa42a85203b590dac7c5815a5bfaf086ad7426a5294f7d",
+          "suggested_doc_key": "2026-12-is-insurance-the-answer-07658956",
+          "suggested_article_path": "docs/services/openai-blog/2026-12-is-insurance-the-answer-07658956.md",
+          "candidate_score": 40.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "RSS 순위 5위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "openai-blog:062ab09e0119b326",
+          "title": "Preserving human understanding in the age of superintelligence",
+          "normalized_url": "https://openai.com/index/preserving-human-understanding",
+          "url_hash": "062ab09e0119b326dbd6b47a0a2cfe800aa96f0d55912f45376c9dc2a8543813",
+          "suggested_doc_key": "2026-12-preserving-human-understanding-in-the-age-of-superintelligence-062ab09e",
+          "suggested_article_path": "docs/services/openai-blog/2026-12-preserving-human-understanding-in-the-age-of-superintelligence-062ab09e.md",
+          "candidate_score": 36.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "RSS 순위 4위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "openai-blog:974ad9b2839a5e5f",
+          "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+          "normalized_url": "https://openai.com/index/norad-tracks-santa-2026",
+          "url_hash": "974ad9b2839a5e5f6e747d1b846e20bd9010fda999333e476faaa061c472365a",
+          "suggested_doc_key": "2026-12-openai-and-norad-bring-more-holiday-magic-to-norad-tracks-santa-974ad9b2",
+          "suggested_article_path": "docs/services/openai-blog/2026-12-openai-and-norad-bring-more-holiday-magic-to-norad-tracks-santa-974ad9b2.md",
+          "candidate_score": 34.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "낮은 신호 키워드 1개를 감지해 감점했습니다.",
+            "RSS 순위 2위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "duplicate_in_run": 1,
+        "already_briefed": 40
+      }
+    }
+  ]
+}
