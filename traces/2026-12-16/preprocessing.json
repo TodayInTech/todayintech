@@ -1,0 +1,419 @@
+{
+  "generated_at": "2026-12-16T09:41:50.055666+00:00",
+  "generated_for": "2026-12-16",
+  "stage": "preprocessing",
+  "status": "success",
+  "git_sha": "350bde3f0a5367f49dcff6275e336fd23bbb91ed",
+  "github_run_id": "49766439343",
+  "service_count": 5,
+  "duration_ms": 10,
+  "raw_count": 120,
+  "candidate_count": 33,
+  "excluded_count": 87,
+  "step_metrics": [
+    {
+      "step_name": "validation",
+      "input_count": 0,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 0,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "url_normalization",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 2,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "candidate_identity",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 1,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "run_deduplication",
+      "input_count": 120,
+      "output_count": 118,
+      "excluded_count": 2,
+      "duration_ms": 0,
+      "reason_counts": {
+        "duplicate_in_run": 2
+      }
+    },
+    {
+      "step_name": "briefed_article_filter",
+      "input_count": 118,
+      "output_count": 46,
+      "excluded_count": 72,
+      "duration_ms": 5,
+      "reason_counts": {
+        "already_briefed": 72
+      }
+    },
+    {
+      "step_name": "candidate_scoring",
+      "input_count": 46,
+      "output_count": 46,
+      "excluded_count": 0,
+      "duration_ms": 1,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "candidate_quality_gate",
+      "input_count": 46,
+      "output_count": 46,
+      "excluded_count": 0,
+      "duration_ms": 0,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "candidate_limiting",
+      "input_count": 46,
+      "output_count": 33,
+      "excluded_count": 13,
+      "duration_ms": 0,
+      "reason_counts": {
+        "service_candidate_limit": 13
+      }
+    }
+  ],
+  "services": [
+    {
+      "service_key": "anthropic-blog",
+      "service_name": "Anthropic Blog",
+      "raw_count": 20,
+      "candidate_count": 2,
+      "excluded_count": 18,
+      "top_candidates": [
+        {
+          "candidate_id": "anthropic-blog:18c4d44b746c5f8c",
+          "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+          "normalized_url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+          "url_hash": "18c4d44b746c5f8c78752765e2e6d63fafeb1df0921ef37c22e5f05a4c900921",
+          "suggested_doc_key": "2026-12-policy-principles-for-embedding-independent-evaluators-in-frontier-ai-co-18c4d44b",
+          "suggested_article_path": "docs/services/anthropic-blog/2026-12-policy-principles-for-embedding-independent-evaluators-in-frontier-ai-co-18c4d44b.md",
+          "candidate_score": 30.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "anthropic-blog:8613b98d30c20058",
+          "title": "Disrupting a deceptive recruitment operation",
+          "normalized_url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+          "url_hash": "8613b98d30c20058ed6a42d168c33a0fcff9968ef4f6730cbe8aed5d9a1a6ec5",
+          "suggested_doc_key": "2026-12-disrupting-a-deceptive-recruitment-operation-8613b98d",
+          "suggested_article_path": "docs/services/anthropic-blog/2026-12-disrupting-a-deceptive-recruitment-operation-8613b98d.md",
+          "candidate_score": 30.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "already_briefed": 18
+      }
+    },
+    {
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "raw_count": 10,
+      "candidate_count": 1,
+      "excluded_count": 9,
+      "top_candidates": [
+        {
+          "candidate_id": "github-blog:e77b64fd43265927",
+          "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+          "normalized_url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
+          "url_hash": "e77b64fd43265927c0212ee1329784bc7bb8389c45ab2f96577ad52f0e66e92e",
+          "suggested_doc_key": "2026-12-how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks-e77b64fd",
+          "suggested_article_path": "docs/services/github-blog/2026-12-how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks-e77b64fd.md",
+          "candidate_score": 42.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 8점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "RSS 순위 1위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "already_briefed": 9
+      }
+    },
+    {
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "raw_count": 20,
+      "candidate_count": 10,
+      "excluded_count": 10,
+      "top_candidates": [
+        {
+          "candidate_id": "google-blog:a1bd67d3452098ef",
+          "title": "A more helpful creative agent in Google Flow",
+          "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+          "url_hash": "a1bd67d3452098ef5127f855d06e716e96f7e2faa94491c7f6515272180fc169",
+          "suggested_doc_key": "2026-12-a-more-helpful-creative-agent-in-google-flow-a1bd67d3",
+          "suggested_article_path": "docs/services/google-blog/2026-12-a-more-helpful-creative-agent-in-google-flow-a1bd67d3.md",
+          "candidate_score": 45.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 2개를 감지해 가산했습니다.",
+            "RSS 순위 2위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "google-blog:c876e3b0ceac1fe4",
+          "title": "Gemini Decision 2: A frontier decision model",
+          "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
+          "url_hash": "c876e3b0ceac1fe4b518e30c1426f4d4266c84d3291405edbb256d986edafb0c",
+          "suggested_doc_key": "2026-12-gemini-decision-2-a-frontier-decision-model-c876e3b0",
+          "suggested_article_path": "docs/services/google-blog/2026-12-gemini-decision-2-a-frontier-decision-model-c876e3b0.md",
+          "candidate_score": 41.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "RSS 순위 1위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "google-blog:4301242bde4fbe09",
+          "title": "Lyria 4: Evolving music generation into co-production",
+          "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4",
+          "url_hash": "4301242bde4fbe093399f48c6a7a0e75a39d9acf71bd7eda5a7d334425cec384",
+          "suggested_doc_key": "2026-12-lyria-4-evolving-music-generation-into-co-production-4301242b",
+          "suggested_article_path": "docs/services/google-blog/2026-12-lyria-4-evolving-music-generation-into-co-production-4301242b.md",
+          "candidate_score": 34.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "RSS 순위 3위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "google-blog:7a6dc645d37c2de9",
+          "title": "Introducing Lyria 4 in Google Flow Music",
+          "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4",
+          "url_hash": "7a6dc645d37c2de9317c777c618f3f66b65917b368268778c1a5f7c91488d177",
+          "suggested_doc_key": "2026-12-introducing-lyria-4-in-google-flow-music-7a6dc645",
+          "suggested_article_path": "docs/services/google-blog/2026-12-introducing-lyria-4-in-google-flow-music-7a6dc645.md",
+          "candidate_score": 33.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "RSS 순위 4위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "google-blog:902824ab64e6f77c",
+          "title": "Announcing the first research projects selected for REPLIQA",
+          "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa",
+          "url_hash": "902824ab64e6f77ce08d3b90c867cacae6e04e068d5ef7c27fde87d621d3c85f",
+          "suggested_doc_key": "2026-12-announcing-the-first-research-projects-selected-for-repliqa-902824ab",
+          "suggested_article_path": "docs/services/google-blog/2026-12-announcing-the-first-research-projects-selected-for-repliqa-902824ab.md",
+          "candidate_score": 32.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "RSS 순위 5위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "already_briefed": 8,
+        "service_candidate_limit": 2
+      }
+    },
+    {
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "raw_count": 20,
+      "candidate_count": 10,
+      "excluded_count": 10,
+      "top_candidates": [
+        {
+          "candidate_id": "hacker-news:fec49a11119163b3",
+          "title": "We call upon Congress to protect open source and open-weight A.I.",
+          "normalized_url": "https://openintelligence.foundation/protect-open-models",
+          "url_hash": "fec49a11119163b33d13769dded6d56dc068d237641ee16dc95e97c3cba4bc26",
+          "suggested_doc_key": "2026-12-we-call-upon-congress-to-protect-open-source-and-open-weight-a-i-fec49a11",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-we-call-upon-congress-to-protect-open-source-and-open-weight-a-i-fec49a11.md",
+          "candidate_score": 70.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 2개를 감지해 가산했습니다.",
+            "Hacker News 점수 786점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 269개를 토론 신호로 반영했습니다.",
+            "RSS 순위 10위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:54c34293906ccea5",
+          "title": "AI attack tools are making margin calls on tech debt",
+          "normalized_url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
+          "url_hash": "54c34293906ccea5624bdeb9e2063b238e9aa58135a034bfb249ddeea904a706",
+          "suggested_doc_key": "2026-12-ai-attack-tools-are-making-margin-calls-on-tech-debt-54c34293",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-ai-attack-tools-are-making-margin-calls-on-tech-debt-54c34293.md",
+          "candidate_score": 68.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "Hacker News 점수 210점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 134개를 토론 신호로 반영했습니다.",
+            "RSS 순위 7위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:1339d007df05eab4",
+          "title": "I figured out how to handle cell phones in my classroom",
+          "normalized_url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+          "url_hash": "1339d007df05eab4dbf223177cd40760b88dd3f1c6802918dea9c08932504b98",
+          "suggested_doc_key": "2026-12-i-figured-out-how-to-handle-cell-phones-in-my-classroom-1339d007",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-i-figured-out-how-to-handle-cell-phones-in-my-classroom-1339d007.md",
+          "candidate_score": 67.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 327점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 220개를 토론 신호로 반영했습니다.",
+            "RSS 순위 3위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:aac0e6565cdfb04a",
+          "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+          "normalized_url": "https://www.health100.com/phr_privacy_policy",
+          "url_hash": "aac0e6565cdfb04ab0860617c0fe7e73f653291589967b25235b0a0c2adbdd28",
+          "suggested_doc_key": "2026-12-privacy-and-security-notice-health100-personal-health-records-privacy-po-aac0e656",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-privacy-and-security-notice-health100-personal-health-records-privacy-po-aac0e656.md",
+          "candidate_score": 65.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "Hacker News 점수 371점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 105개를 토론 신호로 반영했습니다.",
+            "RSS 순위 16위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:1331141b491dc772",
+          "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+          "normalized_url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+          "url_hash": "1331141b491dc77296cd713446c88877ae2fa232f6ebd03dadb8ba7fd29f8192",
+          "suggested_doc_key": "2026-12-rtings-discovers-tv-firmware-mentioning-their-name-used-to-cheat-during-1331141b",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-rtings-discovers-tv-firmware-mentioning-their-name-used-to-cheat-during-1331141b.md",
+          "candidate_score": 60.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 653점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 154개를 토론 신호로 반영했습니다.",
+            "RSS 순위 11위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "duplicate_in_run": 2,
+        "service_candidate_limit": 8
+      }
+    },
+    {
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "raw_count": 50,
+      "candidate_count": 10,
+      "excluded_count": 40,
+      "top_candidates": [
+        {
+          "candidate_id": "openai-blog:e86aae62215a24bc",
+          "title": "Dynamic Weird Machine Programming",
+          "normalized_url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "url_hash": "e86aae62215a24bc76a7862cd15a735f9bd214f565c5b86e64468bb6043a84b7",
+          "suggested_doc_key": "2026-12-dynamic-weird-machine-programming-e86aae62",
+          "suggested_article_path": "docs/services/openai-blog/2026-12-dynamic-weird-machine-programming-e86aae62.md",
+          "candidate_score": 43.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "RSS 순위 2위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "openai-blog:297804c941d40c1c",
+          "title": "AI use is accelerating. So is the gap between companies.",
+          "normalized_url": "https://openai.com/index/enterprise-ai-in-2027",
+          "url_hash": "297804c941d40c1c012f72d70b2a5da4ea9afbf66e2acce5afbdc0f93fcf8ee8",
+          "suggested_doc_key": "2026-12-ai-use-is-accelerating-so-is-the-gap-between-companies-297804c9",
+          "suggested_article_path": "docs/services/openai-blog/2026-12-ai-use-is-accelerating-so-is-the-gap-between-companies-297804c9.md",
+          "candidate_score": 42.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "RSS 순위 3위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "openai-blog:4e15380ee7ce05b5",
+          "title": "The judgement bubble",
+          "normalized_url": "https://openai.com/index/the-judgement-bubble",
+          "url_hash": "4e15380ee7ce05b52ce0f9e57bdece7ab77b75b2f7ffc583299d1c50c253e6b0",
+          "suggested_doc_key": "2026-12-the-judgement-bubble-4e15380e",
+          "suggested_article_path": "docs/services/openai-blog/2026-12-the-judgement-bubble-4e15380e.md",
+          "candidate_score": 39.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "RSS 순위 1위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "openai-blog:cf43bdf1328935a6",
+          "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+          "normalized_url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+          "url_hash": "cf43bdf1328935a67eb62f09b147a6ee4728b5f278a5c60ee30c6406fa3d5850",
+          "suggested_doc_key": "2026-12-ollive-ai-keeps-agents-in-check-with-the-decisions-api-and-codex-cf43bdf1",
+          "suggested_article_path": "docs/services/openai-blog/2026-12-ollive-ai-keeps-agents-in-check-with-the-decisions-api-and-codex-cf43bdf1.md",
+          "candidate_score": 39.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 2일이 지난 글로 최신성 18점을 반영했습니다.",
+            "중요 키워드 2개를 감지해 가산했습니다.",
+            "RSS 순위 9위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "openai-blog:4e8d7ac29fe69b03",
+          "title": "How Meesho lets AI clear low-risk pull requests",
+          "normalized_url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+          "url_hash": "4e8d7ac29fe69b03c9dcc68b0be44b51fb9700b8a8bc000be8e2aa223bf27a5c",
+          "suggested_doc_key": "2026-12-how-meesho-lets-ai-clear-low-risk-pull-requests-4e8d7ac2",
+          "suggested_article_path": "docs/services/openai-blog/2026-12-how-meesho-lets-ai-clear-low-risk-pull-requests-4e8d7ac2.md",
+          "candidate_score": 36.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "RSS 순위 4위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "already_briefed": 37,
+        "service_candidate_limit": 3
+      }
+    }
+  ]
+}
