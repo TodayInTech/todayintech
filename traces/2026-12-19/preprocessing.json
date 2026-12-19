@@ -1,0 +1,478 @@
+{
+  "generated_at": "2026-12-19T00:59:44.624692+00:00",
+  "generated_for": "2026-12-19",
+  "stage": "preprocessing",
+  "status": "success",
+  "git_sha": "350bde3f0a5367f49dcff6275e336fd23bbb91ed",
+  "github_run_id": "50421955888",
+  "service_count": 5,
+  "duration_ms": 11,
+  "raw_count": 120,
+  "candidate_count": 37,
+  "excluded_count": 83,
+  "step_metrics": [
+    {
+      "step_name": "validation",
+      "input_count": 0,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 0,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "url_normalization",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 1,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "candidate_identity",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 1,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "run_deduplication",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 0,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "briefed_article_filter",
+      "input_count": 120,
+      "output_count": 71,
+      "excluded_count": 49,
+      "duration_ms": 6,
+      "reason_counts": {
+        "already_briefed": 49
+      }
+    },
+    {
+      "step_name": "candidate_scoring",
+      "input_count": 71,
+      "output_count": 71,
+      "excluded_count": 0,
+      "duration_ms": 1,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "candidate_quality_gate",
+      "input_count": 71,
+      "output_count": 70,
+      "excluded_count": 1,
+      "duration_ms": 0,
+      "reason_counts": {
+        "low_quality": 1
+      }
+    },
+    {
+      "step_name": "candidate_limiting",
+      "input_count": 70,
+      "output_count": 37,
+      "excluded_count": 33,
+      "duration_ms": 0,
+      "reason_counts": {
+        "service_candidate_limit": 33
+      }
+    }
+  ],
+  "services": [
+    {
+      "service_key": "anthropic-blog",
+      "service_name": "Anthropic Blog",
+      "raw_count": 20,
+      "candidate_count": 3,
+      "excluded_count": 17,
+      "top_candidates": [
+        {
+          "candidate_id": "anthropic-blog:cf141fdc12f8c7b1",
+          "title": "Advancing the Model Hardware Standard with Arm",
+          "normalized_url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+          "url_hash": "cf141fdc12f8c7b19cbcf64507cfe5ff563ea38aa496005d2a8c26f92cba0a45",
+          "suggested_doc_key": "2026-12-advancing-the-model-hardware-standard-with-arm-cf141fdc",
+          "suggested_article_path": "docs/services/anthropic-blog/2026-12-advancing-the-model-hardware-standard-with-arm-cf141fdc.md",
+          "candidate_score": 38.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 2일이 지난 글로 최신성 18점을 반영했습니다.",
+            "중요 키워드 2개를 감지해 가산했습니다."
+          ]
+        },
+        {
+          "candidate_id": "anthropic-blog:8613b98d30c20058",
+          "title": "Disrupting a deceptive recruitment operation",
+          "normalized_url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+          "url_hash": "8613b98d30c20058ed6a42d168c33a0fcff9968ef4f6730cbe8aed5d9a1a6ec5",
+          "suggested_doc_key": "2026-12-disrupting-a-deceptive-recruitment-operation-8613b98d",
+          "suggested_article_path": "docs/services/anthropic-blog/2026-12-disrupting-a-deceptive-recruitment-operation-8613b98d.md",
+          "candidate_score": 30.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "anthropic-blog:18c4d44b746c5f8c",
+          "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+          "normalized_url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+          "url_hash": "18c4d44b746c5f8c78752765e2e6d63fafeb1df0921ef37c22e5f05a4c900921",
+          "suggested_doc_key": "2026-12-policy-principles-for-embedding-independent-evaluators-in-frontier-ai-co-18c4d44b",
+          "suggested_article_path": "docs/services/anthropic-blog/2026-12-policy-principles-for-embedding-independent-evaluators-in-frontier-ai-co-18c4d44b.md",
+          "candidate_score": 28.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 2일이 지난 글로 최신성 18점을 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "already_briefed": 17
+      }
+    },
+    {
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "raw_count": 10,
+      "candidate_count": 4,
+      "excluded_count": 6,
+      "top_candidates": [
+        {
+          "candidate_id": "github-blog:0e5303179f5d3997",
+          "title": "Adding custom CodeQL queries to Code Scanning",
+          "normalized_url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
+          "url_hash": "0e5303179f5d39976e0206901a5abd29903238f565f66fcceaffbed0ba432548",
+          "suggested_doc_key": "2026-12-adding-custom-codeql-queries-to-code-scanning-0e530317",
+          "suggested_article_path": "docs/services/github-blog/2026-12-adding-custom-codeql-queries-to-code-scanning-0e530317.md",
+          "candidate_score": 42.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 8점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "RSS 순위 1위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "github-blog:9cbec51ba202a55e",
+          "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+          "normalized_url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+          "url_hash": "9cbec51ba202a55e26356e5dbc50e6db7504feb4f76bfbb4104aabe61d320022",
+          "suggested_doc_key": "2026-12-how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-9cbec51b",
+          "suggested_article_path": "docs/services/github-blog/2026-12-how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-9cbec51b.md",
+          "candidate_score": 40.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 8점을 적용했습니다.",
+            "발행 후 1일이 지난 글로 최신성 19점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "RSS 순위 2위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "github-blog:e77b64fd43265927",
+          "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+          "normalized_url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
+          "url_hash": "e77b64fd43265927c0212ee1329784bc7bb8389c45ab2f96577ad52f0e66e92e",
+          "suggested_doc_key": "2026-12-how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks-e77b64fd",
+          "suggested_article_path": "docs/services/github-blog/2026-12-how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks-e77b64fd.md",
+          "candidate_score": 36.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 8점을 적용했습니다.",
+            "발행 후 3일이 지난 글로 최신성 17점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "RSS 순위 4위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "github-blog:59bc889e8b953000",
+          "title": "How to use evals to make GitHub Copilot more effective",
+          "normalized_url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
+          "url_hash": "59bc889e8b95300072b5c59c9372646886efb24e4fc3e8613497e42a63c4465d",
+          "suggested_doc_key": "2026-12-how-to-use-evals-to-make-github-copilot-more-effective-59bc889e",
+          "suggested_article_path": "docs/services/github-blog/2026-12-how-to-use-evals-to-make-github-copilot-more-effective-59bc889e.md",
+          "candidate_score": 33.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 8점을 적용했습니다.",
+            "발행 후 2일이 지난 글로 최신성 18점을 반영했습니다.",
+            "RSS 순위 3위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "already_briefed": 6
+      }
+    },
+    {
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "raw_count": 20,
+      "candidate_count": 10,
+      "excluded_count": 10,
+      "top_candidates": [
+        {
+          "candidate_id": "google-blog:4f3661a595576792",
+          "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "normalized_url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+          "url_hash": "4f3661a5955767928c8c801bcc573ca9ebac4a3959326534f2cb0a4cb9808a3b",
+          "suggested_doc_key": "2026-12-google-s-2026-year-in-review-research-breakthroughs-for-the-agentic-era-4f3661a5",
+          "suggested_article_path": "docs/services/google-blog/2026-12-google-s-2026-year-in-review-research-breakthroughs-for-the-agentic-era-4f3661a5.md",
+          "candidate_score": 41.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "RSS 순위 1위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "google-blog:c9b9055a5b4c9d15",
+          "title": "Here’s how we help cities time traffic lights to cut emissions.",
+          "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video",
+          "url_hash": "c9b9055a5b4c9d154877fe302a14e235bea1d4e9dcb4e65ec781ac323f447cf8",
+          "suggested_doc_key": "2026-12-here-s-how-we-help-cities-time-traffic-lights-to-cut-emissions-c9b9055a",
+          "suggested_article_path": "docs/services/google-blog/2026-12-here-s-how-we-help-cities-time-traffic-lights-to-cut-emissions-c9b9055a.md",
+          "candidate_score": 39.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 1일이 지난 글로 최신성 19점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "RSS 순위 2위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "google-blog:11371d5175f359ec",
+          "title": "Here’s how we're helping communities and public health teams with Outbreak Resilience.",
+          "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience",
+          "url_hash": "11371d5175f359ec60c71f7bfe57465d248497d8967567678288befee9951657",
+          "suggested_doc_key": "2026-12-here-s-how-we-re-helping-communities-and-public-health-teams-with-outbre-11371d51",
+          "suggested_article_path": "docs/services/google-blog/2026-12-here-s-how-we-re-helping-communities-and-public-health-teams-with-outbre-11371d51.md",
+          "candidate_score": 36.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 2일이 지난 글로 최신성 18점을 반영했습니다.",
+            "중요 키워드 2개를 감지해 가산했습니다.",
+            "RSS 순위 9위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "google-blog:78f8c504bb7bc87e",
+          "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+          "normalized_url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
+          "url_hash": "78f8c504bb7bc87e0a2761dad1ef2fb445399ccbf573531d7b95bd787ed818bb",
+          "suggested_doc_key": "2026-12-try-the-new-google-finance-app-on-ios-for-real-time-market-data-and-inst-78f8c504",
+          "suggested_article_path": "docs/services/google-blog/2026-12-try-the-new-google-finance-app-on-ios-for-real-time-market-data-and-inst-78f8c504.md",
+          "candidate_score": 35.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 1일이 지난 글로 최신성 19점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "RSS 순위 6위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "google-blog:a1bd67d3452098ef",
+          "title": "A more helpful creative agent in Google Flow",
+          "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+          "url_hash": "a1bd67d3452098ef5127f855d06e716e96f7e2faa94491c7f6515272180fc169",
+          "suggested_doc_key": "2026-12-a-more-helpful-creative-agent-in-google-flow-a1bd67d3",
+          "suggested_article_path": "docs/services/google-blog/2026-12-a-more-helpful-creative-agent-in-google-flow-a1bd67d3.md",
+          "candidate_score": 34.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 3일이 지난 글로 최신성 17점을 반영했습니다.",
+            "중요 키워드 2개를 감지해 가산했습니다.",
+            "RSS 순위 13위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "low_quality": 1,
+        "service_candidate_limit": 9
+      }
+    },
+    {
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "raw_count": 20,
+      "candidate_count": 10,
+      "excluded_count": 10,
+      "top_candidates": [
+        {
+          "candidate_id": "hacker-news:3989a83618124f0d",
+          "title": "Muse Glimmer 1.5",
+          "normalized_url": "https://dev.meta.ai/models/muse-glimmer",
+          "url_hash": "3989a83618124f0d54a2ba2003e015dd048b30c3233a1d40a72ab2714eaab546",
+          "suggested_doc_key": "2026-12-muse-glimmer-1-5-3989a836",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-muse-glimmer-1-5-3989a836.md",
+          "candidate_score": 69.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "Hacker News 점수 263점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 92개를 토론 신호로 반영했습니다.",
+            "RSS 순위 6위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:bbc9f70e777a5d3f",
+          "title": "Gemini Helium",
+          "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+          "url_hash": "bbc9f70e777a5d3f8d06111446e26bf1546bf7ef56c81e07383bff1960beda53",
+          "suggested_doc_key": "2026-12-gemini-helium-bbc9f70e",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-gemini-helium-bbc9f70e.md",
+          "candidate_score": 65.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "Hacker News 점수 596점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 478개를 토론 신호로 반영했습니다.",
+            "RSS 순위 18위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:b2d1bae88ddc4645",
+          "title": "GTA VI Now Playable at 30 FPS on Linux",
+          "normalized_url": "https://portwatch-vi.xyz/",
+          "url_hash": "b2d1bae88ddc464505f3d0f9cb70c9e561d26617d3da6a23a767393f957d2562",
+          "suggested_doc_key": "2026-12-gta-vi-now-playable-at-30-fps-on-linux-b2d1bae8",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-gta-vi-now-playable-at-30-fps-on-linux-b2d1bae8.md",
+          "candidate_score": 62.7,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 177점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 139개를 토론 신호로 반영했습니다.",
+            "RSS 순위 5위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:0be6a64da4d73cbd",
+          "title": "New versions of CockroachDB are going to be closed source",
+          "normalized_url": "https://www.cockroachlabs.com/blog/source-code-protection",
+          "url_hash": "0be6a64da4d73cbdc0d5f57f7acbaaa00e6d66f723ca59617c58b664a3781aa6",
+          "suggested_doc_key": "2026-12-new-versions-of-cockroachdb-are-going-to-be-closed-source-0be6a64d",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-new-versions-of-cockroachdb-are-going-to-be-closed-source-0be6a64d.md",
+          "candidate_score": 60.4,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 194점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 122개를 토론 신호로 반영했습니다.",
+            "RSS 순위 9위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:35137318e647d858",
+          "title": "Anna's Archive Torrent Swarm Triage",
+          "normalized_url": "https://project-elyx.github.io/ATor",
+          "url_hash": "35137318e647d85871d3474c65b0a51fef28cbbd46f61580df6d6b4dc4fa159c",
+          "suggested_doc_key": "2026-12-anna-s-archive-torrent-swarm-triage-35137318",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-anna-s-archive-torrent-swarm-triage-35137318.md",
+          "candidate_score": 60.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 840점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 269개를 토론 신호로 반영했습니다.",
+            "RSS 순위 14위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "service_candidate_limit": 10
+      }
+    },
+    {
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "raw_count": 50,
+      "candidate_count": 10,
+      "excluded_count": 40,
+      "top_candidates": [
+        {
+          "candidate_id": "openai-blog:88f5bfc0a828ea1a",
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "normalized_url": "https://openai.com/index/human-oversight-of-ai-research",
+          "url_hash": "88f5bfc0a828ea1a25fbd3dade3d11c31c145a64263a73f382c8a996f73bbf1b",
+          "suggested_doc_key": "2026-12-staying-in-the-loop-measuring-human-oversight-of-agent-mediated-ai-resea-88f5bfc0",
+          "suggested_article_path": "docs/services/openai-blog/2026-12-staying-in-the-loop-measuring-human-oversight-of-agent-mediated-ai-resea-88f5bfc0.md",
+          "candidate_score": 44.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "RSS 순위 1위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "openai-blog:59a3bc9939b05d6b",
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
+          "normalized_url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "url_hash": "59a3bc9939b05d6be576fd5ba5ef2c0e1ebd43a8bf11d7e72caa69cf3a495dc2",
+          "suggested_doc_key": "2026-12-introducing-gpt-live-1-2-with-full-duplex-video-59a3bc99",
+          "suggested_article_path": "docs/services/openai-blog/2026-12-introducing-gpt-live-1-2-with-full-duplex-video-59a3bc99.md",
+          "candidate_score": 42.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "RSS 순위 3위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "openai-blog:88243b2551bd3a7b",
+          "title": "How we built Intelligent UI in ChatGPT",
+          "normalized_url": "https://openai.com/index/how-we-built-intelligent-ui",
+          "url_hash": "88243b2551bd3a7bd598ae39367eb34c85d84f73edfe6f007b0c220e0c760908",
+          "suggested_doc_key": "2026-12-how-we-built-intelligent-ui-in-chatgpt-88243b25",
+          "suggested_article_path": "docs/services/openai-blog/2026-12-how-we-built-intelligent-ui-in-chatgpt-88243b25.md",
+          "candidate_score": 38.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "RSS 순위 2위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "openai-blog:30bc467cf00aa228",
+          "title": "From better models to faster inference with Etched",
+          "normalized_url": "https://openai.com/index/faster-inference-with-etched",
+          "url_hash": "30bc467cf00aa22895aa281c0ff961cff00c559abb4cd26957464d22fe0b9183",
+          "suggested_doc_key": "2026-12-from-better-models-to-faster-inference-with-etched-30bc467c",
+          "suggested_article_path": "docs/services/openai-blog/2026-12-from-better-models-to-faster-inference-with-etched-30bc467c.md",
+          "candidate_score": 37.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 1일이 지난 글로 최신성 19점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "RSS 순위 7위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "openai-blog:5bd559d3620895a8",
+          "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+          "normalized_url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+          "url_hash": "5bd559d3620895a8d14f1b8d6d49da251f77dd161633872d0d346daa4bad5349",
+          "suggested_doc_key": "2026-12-how-a-small-wealth-firm-puts-chatgpt-codex-and-dots-to-work-5bd559d3",
+          "suggested_article_path": "docs/services/openai-blog/2026-12-how-a-small-wealth-firm-puts-chatgpt-codex-and-dots-to-work-5bd559d3.md",
+          "candidate_score": 35.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 1일이 지난 글로 최신성 19점을 반영했습니다.",
+            "RSS 순위 4위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "already_briefed": 26,
+        "service_candidate_limit": 14
+      }
+    }
+  ]
+}
