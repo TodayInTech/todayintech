@@ -1,0 +1,276 @@
+{
+  "generated_at": "2026-12-28T16:32:27.068462+00:00",
+  "generated_for": "2026-12-18",
+  "stage": "writer",
+  "status": "success",
+  "agent": "openai",
+  "git_sha": "811a1a3950768f1b08e9ce14cc6046b9cf15b67a",
+  "github_run_id": "52337043121",
+  "decision_count": 12,
+  "decision_counts": {
+    "published": 7,
+    "skipped": 5
+  },
+  "decisions": [
+    {
+      "candidate_id": "github-blog:9cbec51ba202a55e",
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "normalized_url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+      "article_doc_path": "docs/services/github-blog/2026-12-how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-9cbec51b.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI",
+      "importance_level": "medium",
+      "confidence_score": 0.97,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "Copilot Fusion의 모델 선택 방식과 비용 구조, 코드 리뷰 및 클라우드 에이전트의 관리 기능을 구체적으로 설명해 개발팀에 실용적입니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002"
+      ],
+      "candidate_score": 42.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "google-blog:c9b9055a5b4c9d15",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "title": "Here’s how we help cities time traffic lights to cut emissions.",
+      "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video",
+      "article_doc_path": "docs/services/google-blog/2026-12-here-s-how-we-help-cities-time-traffic-lights-to-cut-emissions-c9b9055a.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "Google Research",
+      "importance_level": "low",
+      "confidence_score": 0.96,
+      "summary_scope": "feed_metadata_only",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "기존 Green Light 이니셔티브를 소개하는 영상이라는 사실 외에 새로운 변화나 기술적 세부사항이 확인되지 않아 독립 기사로 다루기에는 정보가 부족합니다.",
+      "evidence_basis_ko": [
+        "피드 제목",
+        "피드 설명"
+      ],
+      "candidate_score": 41.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "google-blog:11371d5175f359ec",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "title": "Here’s how we're helping communities and public health teams with Outbreak Resilience.",
+      "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience",
+      "article_doc_path": "docs/services/google-blog/2026-12-here-s-how-we-re-helping-communities-and-public-health-teams-with-outbre-11371d51.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI·공중보건",
+      "importance_level": "medium",
+      "confidence_score": 0.97,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "Google Earth AI의 지리공간 데이터를 공중보건에 적용한 신규 서비스와 세 지역의 초기 활용 사례가 확인됩니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 38.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "google-blog:78f8c504bb7bc87e",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "normalized_url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
+      "article_doc_path": "docs/services/google-blog/2026-12-try-the-new-google-finance-app-on-ios-for-real-time-market-data-and-inst-78f8c504.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "제품",
+      "importance_level": "low",
+      "confidence_score": 0.96,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "구글 파이낸스의 iOS 출시와 소비자용 기능을 소개하는 공지로, 기술 독자에게 유용한 구현·성능·개발자 관련 정보가 부족합니다.",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 37.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "google-blog:d17bd20c43cb3188",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "title": "Inside our project to curb stop-and-go traffic",
+      "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction",
+      "article_doc_path": "docs/services/google-blog/2026-12-inside-our-project-to-curb-stop-and-go-traffic-d17bd20c.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI",
+      "importance_level": "medium",
+      "confidence_score": 0.94,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "Google의 교통신호 최적화 프로젝트가 지도 데이터와 AI를 활용하는 방식, 적용 범위와 자체 측정 성과를 구체적으로 설명해 기술 독자에게 유용합니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 35.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:2ea3de41600aa857",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "normalized_url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "article_doc_path": "docs/services/hacker-news/2026-12-keycloak-authentication-bypass-account-takeover-vulnerability-2ea3de41.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "보안",
+      "importance_level": "판단 보류",
+      "confidence_score": 0.96,
+      "summary_scope": "feed_metadata_only",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "인증 우회와 계정 탈취라는 제목 외에 영향받는 버전, 공격 조건, 대응 방법을 확인할 근거가 없어 보안 브리핑으로 게시하기에는 정보가 부족합니다.",
+      "evidence_basis_ko": [
+        "title",
+        "source_url",
+        "feed_summary"
+      ],
+      "candidate_score": 70.4,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:8cb6b6a4d1d1c7e3",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+      "normalized_url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+      "article_doc_path": "docs/services/hacker-news/2026-12-cve-2026-128988-php-shell-escaping-bypass-legacy-charsets-command-inject-8cb6b6a4.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "보안",
+      "importance_level": "높음",
+      "confidence_score": 0.98,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "PHP의 셸 이스케이프와 문자 인코딩 경계에서 발생하는 명령 주입 취약점으로, 영향 조건과 임시 완화책, 플랫폼별 수정 제약이 구체적으로 제시돼 있습니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002"
+      ],
+      "candidate_score": 70.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:293e9cf8213772ef",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "normalized_url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "article_doc_path": "docs/services/hacker-news/2026-12-1password-autofill-leaked-name-email-and-partial-card-numbers-293e9cf8.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "보안",
+      "importance_level": "high",
+      "confidence_score": 0.98,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "널리 쓰이는 비밀번호 관리자의 자동완성 정보 노출과 수정 현황을 구체적으로 다루며, 사용자가 취할 수 있는 설정 변경도 확인된다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 65.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:de8f6d27aee50bd0",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Bill C-22's passage is a generational mistake",
+      "normalized_url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "article_doc_path": "docs/services/hacker-news/2026-12-bill-c-22-s-passage-is-a-generational-mistake-de8f6d27.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "정책·보안",
+      "importance_level": "high",
+      "confidence_score": 0.96,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "캐나다의 디지털 서비스 제공자에게 영향을 줄 수 있는 감시·메타데이터 보존 법안과 암호화 보호 논쟁을 구체적으로 다룹니다. 다만 시민단체의 주장과 법안의 입법 단계를 구분해야 합니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 65.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "openai-blog:a9e79e8ade0e8634",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "normalized_url": "https://openai.com/business/customer-stories/perfectted",
+      "article_doc_path": "docs/services/openai-blog/2026-12-perfectted-is-making-ai-everyone-s-advantage-a9e79e8a.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "AI 활용",
+      "importance_level": "낮음",
+      "confidence_score": 0.91,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "OpenAI의 고객 홍보 사례로, 업무 자동화 흐름은 소개하지만 기술 구현이나 성과 측정 방식이 부족해 기술 독자를 위한 독립적인 기사 가치가 낮습니다.",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 42.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "openai-blog:87588e29dd0215bb",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "title": "Global post-election report",
+      "normalized_url": "https://openai.com/index/global-post-election-report",
+      "article_doc_path": "docs/services/openai-blog/2026-12-global-post-election-report-87588e29.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI 정책·보안",
+      "importance_level": "high",
+      "confidence_score": 0.97,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "선거 정보 제공과 생성 미디어 표시, 악용 탐지·계정 제재의 구체적인 적용 현황을 공개해 AI 서비스 운영과 선거 보안에 유용하다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002",
+        "chunk-0003",
+        "chunk-0004"
+      ],
+      "candidate_score": 39.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "openai-blog:620dd4cd8a62a45f",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "normalized_url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "article_doc_path": "docs/services/openai-blog/2026-12-how-brex-is-testing-daybreak-to-speed-up-security-reviews-620dd4cd.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "보안",
+      "importance_level": "낮음",
+      "confidence_score": 0.93,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "고객사의 초기 시험 사례이지만 오탐 감소를 뒷받침할 수치나 구체적인 취약점·도구 동작 설명이 없다. 단일 저장소를 활용한 검증도 제안 단계여서 기술 독자에게 전달할 만한 새로운 정보가 부족하다.",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 39.0,
+      "error_message": null
+    }
+  ]
+}
