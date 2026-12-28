@@ -1,0 +1,168 @@
+{
+  "generated_at": "2026-12-28T17:33:45.859560+00:00",
+  "generated_for": "2026-12-20",
+  "stage": "writer",
+  "status": "success",
+  "agent": "openai",
+  "git_sha": "dac31000f5efeeaf2e00ebe7f754b185b9a3b166",
+  "github_run_id": "52348185962",
+  "decision_count": 7,
+  "decision_counts": {
+    "published": 4,
+    "skipped": 3
+  },
+  "decisions": [
+    {
+      "candidate_id": "anthropic-blog:d6aa18c5f02ff355",
+      "service_key": "anthropic-blog",
+      "service_name": "Anthropic Blog",
+      "title": "Expanding our safeguards on AI research",
+      "normalized_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "article_doc_path": "docs/services/anthropic-blog/2026-12-expanding-our-safeguards-on-ai-research-d6aa18c5.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI",
+      "importance_level": "상",
+      "confidence_score": 0.99,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "차기 Opus의 LLM 연구 제한과 공개 모델 학습 변경은 연구자와 API 개발자의 사용 범위에 직접 영향을 미치는 중요한 정책 변화다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002"
+      ],
+      "candidate_score": 35.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "google-blog:c9b9055a5b4c9d15",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "title": "Here’s how we help cities time traffic lights to cut emissions.",
+      "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video",
+      "article_doc_path": "docs/services/google-blog/2026-12-here-s-how-we-help-cities-time-traffic-lights-to-cut-emissions-c9b9055a.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "교통 기술",
+      "importance_level": "낮음",
+      "confidence_score": 0.97,
+      "summary_scope": "feed_metadata_only",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "기존 Green Light 이니셔티브를 소개하는 영상이라는 사실 외에 새로운 기술 변화나 구체적인 성과가 확인되지 않아 기술 독자에게 제공할 정보가 부족합니다.",
+      "evidence_basis_ko": [
+        "title",
+        "feed_summary",
+        "tags"
+      ],
+      "candidate_score": 38.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "google-blog:78f8c504bb7bc87e",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "normalized_url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
+      "article_doc_path": "docs/services/google-blog/2026-12-try-the-new-google-finance-app-on-ios-for-real-time-market-data-and-inst-78f8c504.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "제품 출시",
+      "importance_level": "낮음",
+      "confidence_score": 0.96,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "iOS 앱 출시와 소비자용 기능을 소개하는 공지로, 기술적 변화나 구현에 관한 정보가 없어 기술 독자에게 제공할 추가 맥락이 부족합니다.",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 34.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:c26f7d3e6897d4dc",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Don't Pay Claude API Rates",
+      "normalized_url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "article_doc_path": "docs/services/hacker-news/2026-12-don-t-pay-claude-api-rates-c26f7d3e.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI",
+      "importance_level": "medium",
+      "confidence_score": 0.93,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "API 모델 선택에서 토큰 단가와 작업당 비용이 달라질 수 있음을 구체적인 벤치마크 비교로 보여줍니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002"
+      ],
+      "candidate_score": 73.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:74ceec1c306f237a",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "normalized_url": "https://news.ycombinator.com/item?id=50968353",
+      "article_doc_path": "docs/services/hacker-news/2026-12-tell-hn-opus-5-5-refuses-to-work-on-any-biology-adjacent-code-74ceec1c.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI",
+      "importance_level": "medium",
+      "confidence_score": 0.91,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "생의학 연구자가 AI 코딩 도구에서 겪은 작업 거부 사례로, 안전장치가 연구 워크플로에 미치는 영향을 보여준다. 다만 단일 이용자의 주장이므로 범위와 원인은 단정하지 않는다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 68.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:2134ee52dfd1c03f",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "normalized_url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "article_doc_path": "docs/services/hacker-news/2026-12-1password-to-stop-using-linux-devices-after-fake-job-interview-led-to-br-2134ee52.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "보안",
+      "importance_level": "low",
+      "confidence_score": 0.99,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "제공된 근거는 기사 제목과 짧은 소개가 포함된 페이지 목록뿐입니다. 침해 경위와 리눅스 기기 정책 변경의 범위를 설명할 본문 근거가 없어 기술 독자를 위한 브리핑으로 게시하기 어렵습니다.",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "title"
+      ],
+      "candidate_score": 65.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:946100f682f1d1b9",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
+      "normalized_url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated",
+      "article_doc_path": "docs/services/hacker-news/2026-12-self-hosting-your-own-media-considered-harmful-according-to-youtube-2025-946100f6.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "플랫폼",
+      "importance_level": "보통",
+      "confidence_score": 0.94,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "자체 호스팅 기술을 다룬 영상의 삭제와 복구 사례를 통해 플랫폼 정책 집행의 영향과 콘텐츠 제작자의 대안 선택 문제를 구체적으로 보여준다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 60.0,
+      "error_message": null
+    }
+  ]
+}
