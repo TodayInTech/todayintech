@@ -1,0 +1,238 @@
+{
+  "generated_at": "2026-12-28T18:12:05.293125+00:00",
+  "generated_for": "2026-12-23",
+  "stage": "writer",
+  "status": "success",
+  "agent": "openai",
+  "git_sha": "b830bff6354cff05e5c6fda811682e0807cf54b0",
+  "github_run_id": "52354713279",
+  "decision_count": 10,
+  "decision_counts": {
+    "published": 8,
+    "skipped": 2
+  },
+  "decisions": [
+    {
+      "candidate_id": "github-blog:a4b0cfc676150df2",
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "title": "What if your data analytics agent can learn in between requests?",
+      "normalized_url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+      "article_doc_path": "docs/services/github-blog/2026-12-what-if-your-data-analytics-agent-can-learn-in-between-requests-a4b0cfc6.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI·개발 도구",
+      "importance_level": "medium",
+      "confidence_score": 0.98,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "실제 분석 에이전트가 쿼리 기록과 세션 로그를 활용해 개선되는 두 가지 방식을 구체적인 평가 결과와 함께 소개한다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002"
+      ],
+      "candidate_score": 42.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "github-blog:55fe23636d6382f5",
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "title": "Highlights from Git 2.98",
+      "normalized_url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
+      "article_doc_path": "docs/services/github-blog/2026-12-highlights-from-git-2-98-55fe2363.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "개발 도구",
+      "importance_level": "높음",
+      "confidence_score": 0.99,
+      "summary_scope": "chunk_selection",
+      "publish_reason_ko": "대형 저장소의 push·fetch 성능과 개발자 명령에 영향을 주는 변경이 구체적인 측정치와 함께 제시됐으며, Git 3.0의 기본값 변경 계획도 도구 유지보수자에게 중요합니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002",
+        "chunk-0003",
+        "chunk-0006"
+      ],
+      "candidate_score": 35.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "google-blog:570a1880712614bb",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "title": "Bringing real-time security oversight to AI agents",
+      "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents",
+      "article_doc_path": "docs/services/google-blog/2026-12-bringing-real-time-security-oversight-to-ai-agents-570a1880.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI 보안",
+      "importance_level": "medium",
+      "confidence_score": 0.96,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "AI 에이전트의 실행 전 보안 점검 방식과 시험 결과가 구체적으로 제시돼 기술 독자에게 유용합니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 50.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "google-blog:c9b9055a5b4c9d15",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "title": "Here’s how we help cities time traffic lights to cut emissions.",
+      "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video",
+      "article_doc_path": "docs/services/google-blog/2026-12-here-s-how-we-help-cities-time-traffic-lights-to-cut-emissions-c9b9055a.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "교통 기술",
+      "importance_level": "낮음",
+      "confidence_score": 0.97,
+      "summary_scope": "feed_metadata_only",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "기존 Green Light 이니셔티브를 소개하는 영상 안내로, 피드에는 새로운 기술 변화나 성과를 확인할 정보가 없어 기술 독자를 위한 브리핑으로는 부족합니다.",
+      "evidence_basis_ko": [
+        "title",
+        "feed_summary",
+        "tags"
+      ],
+      "candidate_score": 32.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:c05100c725de54f9",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Google got Gemini back to the frontier",
+      "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+      "article_doc_path": "docs/services/hacker-news/2026-12-google-got-gemini-back-to-the-frontier-c05100c7.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "인공지능",
+      "importance_level": "high",
+      "confidence_score": 0.95,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "Google이 Gemini의 코딩·에이전트 학습 방식과 Helium의 내부 평가 결과, 안전장치를 구체적으로 설명해 기술 독자에게 유용합니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002"
+      ],
+      "candidate_score": 65.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:f18b22b215bb0ed7",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "The Blood programming language",
+      "normalized_url": "https://github.com/anomalyco/blood",
+      "article_doc_path": "docs/services/hacker-news/2026-12-the-blood-programming-language-f18b22b2.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "프로그래밍 언어",
+      "importance_level": "medium",
+      "confidence_score": 0.97,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "네이티브와 WebAssembly를 대상으로 하는 새 시스템 언어의 증분 검사, 테스트 및 동시성 설계가 구체적으로 공개됐다. 초기 단계의 안전성 제약도 명시돼 기술 독자의 평가에 유용하다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002"
+      ],
+      "candidate_score": 60.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:7de1d1a9e2b79462",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "OpenRouter Introduces \"Verified ZDR\"",
+      "normalized_url": "https://openrouter.ai/blog/announcements/verified-zdr",
+      "article_doc_path": "docs/services/hacker-news/2026-12-openrouter-introduces-verified-zdr-7de1d1a9.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI",
+      "importance_level": "high",
+      "confidence_score": 0.97,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "여러 AI 모델 제공업체에 요청을 중계하는 서비스에서 데이터 보존 정책과 검증 방식을 바꾼 발표로, API 사용자와 기업 관리자에게 실질적인 의미가 있다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002"
+      ],
+      "candidate_score": 60.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:dd3a5bb2e1da0ec7",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Starship Caught",
+      "normalized_url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "article_doc_path": "docs/services/hacker-news/2026-12-starship-caught-dd3a5bb2.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "우주항공",
+      "importance_level": "high",
+      "confidence_score": 0.98,
+      "summary_scope": "chunk_selection",
+      "publish_reason_ko": "궤도 비행에 사용된 로켓의 두 단을 같은 임무에서 모두 회수한 사례로, 재사용 발사체 개발의 중요한 진전을 구체적인 비행 과정과 함께 전한다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002",
+        "chunk-0004"
+      ],
+      "candidate_score": 60.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "openai-blog:485b3725f878d0a2",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "normalized_url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "article_doc_path": "docs/services/openai-blog/2026-12-the-new-chatgpt-for-financial-services-gets-smarter-with-gpt-6-3-astra-485b3725.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI",
+      "importance_level": "high",
+      "confidence_score": 0.97,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "금융 문서 검색과 기업 선별 기능, 데이터 연동 및 기업 관리 기능이 함께 확대돼 금융 분야 AI 활용을 살펴보는 기술 독자에게 유용하다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002"
+      ],
+      "candidate_score": 39.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "openai-blog:f0d10c2831494cc6",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "title": "Opening an OpenAI Office in Canada",
+      "normalized_url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "article_doc_path": "docs/services/openai-blog/2026-12-opening-an-openai-office-in-canada-f0d10c28.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "기업",
+      "importance_level": "낮음",
+      "confidence_score": 0.93,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "토론토 사무소 개설과 현지 채용을 알리는 기업 공지로, 채용 규모나 개설 일정이 없고 소개된 고객 사례도 기술적 세부사항이 부족해 기술 독자에게 제공할 새로운 정보가 제한적입니다.",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 36.0,
+      "error_message": null
+    }
+  ]
+}
