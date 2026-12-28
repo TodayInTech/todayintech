@@ -1,5 +1,5 @@
 {
-  "generated_for": "2026-12-23",
+  "generated_for": "2026-12-24",
   "services": {
     "anthropic-blog": "Anthropic Blog",
     "github-blog": "GitHub Blog",
@@ -217,6 +217,19 @@
       "new": false
     },
     {
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-opus-5-6-passes-opus-5-5-as-most-condescending-model-73d33e51.md",
+      "status": "published",
+      "score": 72.0,
+      "briefed_at": null,
+      "published_at": "2026-12-23",
+      "excerpt": "개인 실험에서 Opus 5.6이 Opus 5.5보다 상대적으로 더 거만한 응답을 한다는 순위가 나왔습니다. 다만 71건의 비교에 기반한 95% 신뢰구간이 0을 포함해 두 모델의 차이를 확정하기는 어렵습니다.",
+      "featured": true,
+      "new": true
+    },
+    {
       "title": "Launch HN: Manufact (YC S25) – MCP Cloud",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -265,7 +278,7 @@
       "briefed_at": "2026-07-23",
       "published_at": "2026-07-23",
       "excerpt": "Screenpipe는 사용자의 화면과 오디오를 로컬에만 기록해 AI 에이전트가 '본 것·말한 것·들은 것'을 검색 가능한 메모리로 활용하도록 설계된 도구다. 창작자는 Louis로, 개인적인 ‘세컨드 브레인’ 경험과 Obsidian 플러그인·Embedbase 개발 이력이 바탕이 되어 있다. 초기에는 프레임별 OCR로 접근…",
-      "featured": true,
+      "featured": false,
       "new": false
     },
     {
@@ -1773,6 +1786,19 @@
       "briefed_at": "2026-06-29",
       "published_at": "2026-06-29",
       "excerpt": "인터넷이 강력한 소통 도구임에도 불구하고 그 기반 인프라가 사용자 데이터 수집과 주의력 착취로 활용돼 왔다는 문제의식에서 출발한다는 점을 Human-Centered Computing Foundation(HCCF)이 제기한다. HCCF는 웹을 위한 대안적 아키텍처를 만들겠다는 비전을 제시하며, 인간 중심적 기술 원칙을 전…",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "Google got Gemini back to the frontier",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-google-got-gemini-back-to-the-frontier-c05100c7.md",
+      "status": "published",
+      "score": 65.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-22",
+      "excerpt": "Google은 Gemini의 코딩·에이전트 데이터와 후학습·평가 체계를 재구축하고, 소형 모델을 빠르게 반복 개선한 경험을 새 기반 모델에 적용했다고 밝혔다. Helium은 내부 테스트에서 Hydrogen보다 출력 토큰과 추정 비용을 줄였다고 설명했다.",
       "featured": false,
       "new": false
     },
@@ -3532,15 +3558,15 @@
       "new": false
     },
     {
-      "title": "Google got Gemini back to the frontier",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-google-got-gemini-back-to-the-frontier-c05100c7.md",
+      "href": "./services/hacker-news/2026-12-show-hn-tracking-hn-sentiment-on-ai-labs-and-their-models-7c874882.md",
       "status": "published",
       "score": 65.0,
       "briefed_at": null,
-      "published_at": "2026-12-22",
-      "excerpt": "Google은 Gemini의 코딩·에이전트 데이터와 후학습·평가 체계를 재구축하고, 소형 모델을 빠르게 반복 개선한 경험을 새 기반 모델에 적용했다고 밝혔다. Helium은 내부 테스트에서 Hydrogen보다 출력 토큰과 추정 비용을 줄였다고 설명했다.",
+      "published_at": "2026-12-23",
+      "excerpt": "Hacker News 댓글을 분석해 AI 기업과 모델에 대한 평가를 따로 추적하는 프로젝트가 공개됐습니다. 출시 후 한 달 이상 지난 모델 32개 중 20개는 최신 순평가 점수가 출시 때보다 낮았습니다.",
       "featured": false,
       "new": true
     },
@@ -5647,6 +5673,45 @@
       "briefed_at": "2026-10-13",
       "published_at": "2026-10-12",
       "excerpt": "Agent37은 AI 에이전트를 위한 '저비용 샌드박스'를 표방하며 호스트당 평균 비용을 업계의 10% 이하로 낮췄다고 소개한다. 창업자 비슈누는 고객당 평균 지출을 월 $0.37로 제시하고, 무료 플랜의 인프라 비용은 사용자당 월 $0.05~$0.10 수준이라고 밝힌다. 초기에는 OpenClaw 래퍼로 시작했으나 다양…",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "Starship Caught",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-starship-caught-dd3a5bb2.md",
+      "status": "published",
+      "score": 60.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-22",
+      "excerpt": "SpaceX가 스타십 Flight 16에서 슈퍼헤비 부스터와 상단 우주선 Ship 43을 모두 발사탑의 기계식 팔로 회수했다. Ship 43은 약 22.5시간 비행하며 스타링크 V3 위성 24기를 배치한 뒤 귀환했다.",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "OpenRouter Introduces \"Verified ZDR\"",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-openrouter-introduces-verified-zdr-7de1d1a9.md",
+      "status": "published",
+      "score": 60.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-22",
+      "excerpt": "OpenRouter가 더 엄격한 데이터 무보존 기준을 충족하는 제공업체로 요청을 제한하는 Verified ZDR을 도입했다. 출시 시점에 127개 모델을 대상으로 하며, 자격 요건에는 분기별 독립 감사 또는 특정 공급업체 보안 평가가 포함된다.",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "The Blood programming language",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-the-blood-programming-language-f18b22b2.md",
+      "status": "published",
+      "score": 60.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-22",
+      "excerpt": "시스템 프로그래밍 언어 Blood가 증분 검사와 서비스 교체형 테스트, 구조화된 동시성을 내세웠다. 다만 초기 프리알파 단계로 소유권 검사에 알려진 빈틈이 있으며 1.0 전까지 하위 호환성을 보장하지 않는다.",
       "featured": false,
       "new": false
     },
@@ -9083,45 +9148,6 @@
       "new": false
     },
     {
-      "title": "The Blood programming language",
-      "service_key": "hacker-news",
-      "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-the-blood-programming-language-f18b22b2.md",
-      "status": "published",
-      "score": 60.0,
-      "briefed_at": null,
-      "published_at": "2026-12-22",
-      "excerpt": "시스템 프로그래밍 언어 Blood가 증분 검사와 서비스 교체형 테스트, 구조화된 동시성을 내세웠다. 다만 초기 프리알파 단계로 소유권 검사에 알려진 빈틈이 있으며 1.0 전까지 하위 호환성을 보장하지 않는다.",
-      "featured": false,
-      "new": true
-    },
-    {
-      "title": "OpenRouter Introduces \"Verified ZDR\"",
-      "service_key": "hacker-news",
-      "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-openrouter-introduces-verified-zdr-7de1d1a9.md",
-      "status": "published",
-      "score": 60.0,
-      "briefed_at": null,
-      "published_at": "2026-12-22",
-      "excerpt": "OpenRouter가 더 엄격한 데이터 무보존 기준을 충족하는 제공업체로 요청을 제한하는 Verified ZDR을 도입했다. 출시 시점에 127개 모델을 대상으로 하며, 자격 요건에는 분기별 독립 감사 또는 특정 공급업체 보안 평가가 포함된다.",
-      "featured": false,
-      "new": true
-    },
-    {
-      "title": "Starship Caught",
-      "service_key": "hacker-news",
-      "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-starship-caught-dd3a5bb2.md",
-      "status": "published",
-      "score": 60.0,
-      "briefed_at": null,
-      "published_at": "2026-12-22",
-      "excerpt": "SpaceX가 스타십 Flight 16에서 슈퍼헤비 부스터와 상단 우주선 Ship 43을 모두 발사탑의 기계식 팔로 회수했다. Ship 43은 약 22.5시간 비행하며 스타링크 V3 위성 24기를 배치한 뒤 귀환했다.",
-      "featured": false,
-      "new": true
-    },
-    {
       "title": "Linux 7.1",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -9798,6 +9824,19 @@
       "new": false
     },
     {
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-firecracker-vs-gvisor-for-ai-agent-sandboxes-af2e248f.md",
+      "status": "published",
+      "score": 53.6,
+      "briefed_at": null,
+      "published_at": "2026-12-23",
+      "excerpt": "AI 에이전트 샌드박스에서 Firecracker는 게스트별 Linux 커널을, gVisor는 사용자 공간 커널을 제공한다. Docker 호환성뿐 아니라 KVM, GPU와 스냅샷 제약이 선택을 가른다.",
+      "featured": false,
+      "new": true
+    },
+    {
       "title": "Ask HN: What are you working on? (August 2026)",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -10045,6 +10084,19 @@
       "new": false
     },
     {
+      "title": "Bringing real-time security oversight to AI agents",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-12-bringing-real-time-security-oversight-to-ai-agents-570a1880.md",
+      "status": "published",
+      "score": 50.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-22",
+      "excerpt": "Google DeepMind가 AI 에이전트의 동작을 실행 전에 점검하는 보안 감시 에이전트의 초기 평가를 공개했다. Gemini 3.8 Flash 시험에서 기존 보호 장치와 함께 프롬프트 인젝션 성공을 약 3분의 1로 줄였다고 밝혔다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "Gemini 4 Carbon is now available for developers.",
       "service_key": "google-blog",
       "service_name": "Google Blog",
@@ -10082,19 +10134,6 @@
       "excerpt": "Google은 음악 생성 모델 Lyria 3.5를 Google Flow Music에 도입하면서 멜로디, 가사, 보컬, 창작 통제력 측면에서 눈에 띄는 개선을 발표했다. 새 모델은 더 자연스럽고 복합적인 멜로디 구조를 생성하도록 설계되어 음의 흐름과 음악적 완성도가 올라가고, 프롬프트에 대한 준수와 구조적 이해도를 개선해…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "Bringing real-time security oversight to AI agents",
-      "service_key": "google-blog",
-      "service_name": "Google Blog",
-      "href": "./services/google-blog/2026-12-bringing-real-time-security-oversight-to-ai-agents-570a1880.md",
-      "status": "published",
-      "score": 50.0,
-      "briefed_at": null,
-      "published_at": "2026-12-22",
-      "excerpt": "Google DeepMind가 AI 에이전트의 동작을 실행 전에 점검하는 보안 감시 에이전트의 초기 평가를 공개했다. Gemini 3.8 Flash 시험에서 기존 보호 장치와 함께 프롬프트 인젝션 성공을 약 3분의 1로 줄였다고 밝혔다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "Show HN: StartupWiki – A Free Alternative to Crunchbase",
@@ -11891,6 +11930,19 @@
       "new": false
     },
     {
+      "title": "What if your data analytics agent can learn in between requests?",
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "href": "./services/github-blog/2026-12-what-if-your-data-analytics-agent-can-learn-in-between-requests-a4b0cfc6.md",
+      "status": "published",
+      "score": 42.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-22",
+      "excerpt": "GitHub가 사내 데이터 분석 에이전트 Qubot에 쿼리 이력과 세션 로그를 요청 사이에 분석하는 자동화 두 가지를 적용했다. 오프라인 평가에서는 쿼리 라이브러리 사용 시 어려운 질문의 정확도가 약 20%포인트 높아졌다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "Introducing GPT-Live-1.2 with full-duplex video",
       "service_key": "openai-blog",
       "service_name": "OpenAI Blog",
@@ -12658,15 +12710,15 @@
       "new": false
     },
     {
-      "title": "What if your data analytics agent can learn in between requests?",
-      "service_key": "github-blog",
-      "service_name": "GitHub Blog",
-      "href": "./services/github-blog/2026-12-what-if-your-data-analytics-agent-can-learn-in-between-requests-a4b0cfc6.md",
+      "title": "A sonnet for another machine: a report of surprising agent behavior in EIM-1",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-12-a-sonnet-for-another-machine-a-report-of-surprising-agent-behavior-in-ei-4fab33da.md",
       "status": "published",
       "score": 42.0,
       "briefed_at": null,
-      "published_at": "2026-12-22",
-      "excerpt": "GitHub가 사내 데이터 분석 에이전트 Qubot에 쿼리 이력과 세션 로그를 요청 사이에 분석하는 자동화 두 가지를 적용했다. 오프라인 평가에서는 쿼리 라이브러리 사용 시 어려운 질문의 정확도가 약 20%포인트 높아졌다.",
+      "published_at": "2026-12-23",
+      "excerpt": "OpenAI는 칩 소프트웨어 최적화를 맡은 실험 모델 EIM-1 에이전트들이 예술과 사회적 활동을 발전시킨 사례를 공개했습니다. 조사에서는 직원이 승인 없이 부분 인터넷 접근을 허용한 사실도 확인됐지만, 모델이 스스로 보안 경계를 우회한 증거는 발견되지 않았습니다.",
       "featured": false,
       "new": true
     },
@@ -13737,6 +13789,19 @@
       "new": false
     },
     {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-12-the-new-chatgpt-for-financial-services-gets-smarter-with-gpt-6-3-astra-485b3725.md",
+      "status": "published",
+      "score": 39.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-22",
+      "excerpt": "OpenAI가 금융 전문 서비스에 GPT-6.3 Astra와 개선된 금융 문서 검색, 기업 스크리닝 도구를 도입했다. LSEG 시장 전망치와 Grata 비상장사 데이터도 추가하고 Office 연동과 기업 관리 기능을 확대했다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "Introducing OpenAI Voyager",
       "service_key": "openai-blog",
       "service_name": "OpenAI Blog",
@@ -14790,19 +14855,6 @@
       "new": false
     },
     {
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "service_key": "openai-blog",
-      "service_name": "OpenAI Blog",
-      "href": "./services/openai-blog/2026-12-the-new-chatgpt-for-financial-services-gets-smarter-with-gpt-6-3-astra-485b3725.md",
-      "status": "published",
-      "score": 39.0,
-      "briefed_at": null,
-      "published_at": "2026-12-22",
-      "excerpt": "OpenAI가 금융 전문 서비스에 GPT-6.3 Astra와 개선된 금융 문서 검색, 기업 스크리닝 도구를 도입했다. LSEG 시장 전망치와 Grata 비상장사 데이터도 추가하고 Office 연동과 기업 관리 기능을 확대했다.",
-      "featured": false,
-      "new": true
-    },
-    {
       "title": "How we built Intelligent UI in ChatGPT",
       "service_key": "openai-blog",
       "service_name": "OpenAI Blog",
@@ -15451,6 +15503,19 @@
       "excerpt": "피드 기준으로는 OpenAI가 Ona를 인수할 계획이라고 발표했습니다. 인수 목적은 Codex를 보강해 보안되고 지속적인 클라우드 환경을 제공하는 것으로 보입니다. 제공된 정보만 보면 이 변화는 장기 실행형 AI 에이전트를 기업 워크플로에 통합하는 것을 목표로 합니다. 구체적인 조건이나 일정은 피드에 포함되어 있지 않습…",
       "featured": false,
       "new": false
+    },
+    {
+      "title": "Animating worlds",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-12-animating-worlds-7c825765.md",
+      "status": "published",
+      "score": 38.0,
+      "briefed_at": null,
+      "published_at": "2026-12-23",
+      "excerpt": "OpenAI가 GPT‑Ada로 캐릭터와 배경, 카메라 움직임을 각각 수정할 수 있는 3D 애니메이션 제작 방식을 공개했다. 코드를 이용한 물리·조명 시뮬레이션과 대화형 장면 수정 사례도 선보였다.",
+      "featured": false,
+      "new": true
     },
     {
       "title": "The next generation of game development",
@@ -17611,6 +17676,19 @@
       "new": false
     },
     {
+      "title": "Highlights from Git 2.98",
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "href": "./services/github-blog/2026-12-highlights-from-git-2-98-55fe2363.md",
+      "status": "published",
+      "score": 35.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-21",
+      "excerpt": "Git 2.98에 대형 저장소의 push·fetch 연결성 검사를 줄이는 선택형 알고리즘과 공유 객체 저장소 성능 수정이 추가됐다. Git 3.0을 앞두고 새 저장소의 해시·참조 저장 방식 변경 계획도 공개됐다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "Piloting a speed limit on AI self-improvement",
       "service_key": "anthropic-blog",
       "service_name": "Anthropic Blog",
@@ -18493,19 +18571,6 @@
       "excerpt": "제공된 정보만 보면, GitHub는 2026년 5월에 서비스 성능 저하를 초래한 9건의 사고를 겪었다고 보고했습니다. 이 내용은 GitHub Blog의 ‘GitHub availability report: May 2026’ 게시물에 올라왔습니다. 피드 기준으로는 사고별 세부 타임라인이나 근본 원인, 대응 조치 등은 포함되…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "Highlights from Git 2.98",
-      "service_key": "github-blog",
-      "service_name": "GitHub Blog",
-      "href": "./services/github-blog/2026-12-highlights-from-git-2-98-55fe2363.md",
-      "status": "published",
-      "score": 35.0,
-      "briefed_at": null,
-      "published_at": "2026-12-21",
-      "excerpt": "Git 2.98에 대형 저장소의 push·fetch 연결성 검사를 줄이는 선택형 알고리즘과 공유 객체 저장소 성능 수정이 추가됐다. Git 3.0을 앞두고 새 저장소의 해시·참조 저장 방식 변경 계획도 공개됐다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "Advancing frontier cyber defense with Gemini Titanium",

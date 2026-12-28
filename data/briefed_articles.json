@@ -16980,6 +16980,56 @@
       "status": "published",
       "briefed_at": "2026-12-28T18:12:04.844388Z",
       "candidate_score": 39.0
+    },
+    "73d33e51dcf027f2e2adefca4e2c31234c5bb5457bb8290066b7ac81703c4369": {
+      "normalized_url": "https://micjm.com/blog/opus-5.6-most-condescending",
+      "title_fingerprint": "opus 5 6 passes opus 5 5 as most condescending model",
+      "service_key": "hacker-news",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "article_doc_path": "docs/services/hacker-news/2026-12-opus-5-6-passes-opus-5-5-as-most-condescending-model-73d33e51.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T18:18:34.456897Z",
+      "candidate_score": 72.0
+    },
+    "7c874882b5df32f6147ea22e276ab5c69bf6aabd806f62b8c7e60bb7a8c0c7c7": {
+      "normalized_url": "https://www.adriankrebs.ch/hn-lab-sentiment",
+      "title_fingerprint": "show hn tracking hn sentiment on ai labs and their models",
+      "service_key": "hacker-news",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "article_doc_path": "docs/services/hacker-news/2026-12-show-hn-tracking-hn-sentiment-on-ai-labs-and-their-models-7c874882.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T18:18:34.456934Z",
+      "candidate_score": 65.0
+    },
+    "af2e248fe0dadfbff2cdc823cbce5f81e9cde1b84ab35dcf63fab62d22e1441d": {
+      "normalized_url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "title_fingerprint": "firecracker vs gvisor for ai agent sandboxes",
+      "service_key": "hacker-news",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "article_doc_path": "docs/services/hacker-news/2026-12-firecracker-vs-gvisor-for-ai-agent-sandboxes-af2e248f.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T18:18:34.456941Z",
+      "candidate_score": 53.6
+    },
+    "4fab33da78714cc20d4d123fce384cd72a33a76d263d67cd14414a13e7cb4e74": {
+      "normalized_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "title_fingerprint": "a sonnet for another machine a report of surprising agent behavior in eim 1",
+      "service_key": "openai-blog",
+      "title": "A sonnet for another machine: a report of surprising agent behavior in EIM-1",
+      "article_doc_path": "docs/services/openai-blog/2026-12-a-sonnet-for-another-machine-a-report-of-surprising-agent-behavior-in-ei-4fab33da.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T18:18:34.456946Z",
+      "candidate_score": 42.0
+    },
+    "7c825765ca7384c2b9af201f68bd5efbdd9876541cc1cb4a1dab276e2f15b384": {
+      "normalized_url": "https://openai.com/index/animating-worlds",
+      "title_fingerprint": "animating worlds",
+      "service_key": "openai-blog",
+      "title": "Animating worlds",
+      "article_doc_path": "docs/services/openai-blog/2026-12-animating-worlds-7c825765.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T18:18:34.456950Z",
+      "candidate_score": 38.0
     }
   }
 }
