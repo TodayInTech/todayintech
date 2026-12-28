@@ -1,0 +1,149 @@
+{
+  "generated_at": "2026-12-28T12:26:24.791422+00:00",
+  "generated_for": "2026-12-13",
+  "stage": "writer",
+  "status": "success",
+  "agent": "openai",
+  "git_sha": "3dd29f9e8daa57e60bccf35d46dc5fabf3895437",
+  "github_run_id": "52294212606",
+  "decision_count": 6,
+  "decision_counts": {
+    "skipped": 1,
+    "published": 5
+  },
+  "decisions": [
+    {
+      "candidate_id": "google-blog:5543a982f0de6d2a",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "title": "10 years of showing our work in health and AI",
+      "normalized_url": "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research",
+      "article_doc_path": "docs/services/google-blog/2026-12-10-years-of-showing-our-work-in-health-and-ai-5543a982.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "헬스케어 AI",
+      "importance_level": "낮음",
+      "confidence_score": 0.89,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "기존 연구를 돌아보는 기업 회고가 중심이며, 새 기술이나 검증 결과는 제시하지 않습니다. 실제 원격진료 환경의 전국 무작위 연구 협업도 구체적인 설계나 결과가 없어 별도 기사로 다루기에는 정보가 부족합니다.",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 35.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:92166f5e6b0d0983",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "normalized_url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "article_doc_path": "docs/services/hacker-news/2026-12-mediatek-ap-driver-wpa2-wpa3-auth-bypass-sae-key-recovery-pre-auth-dos-m-92166f5e.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "보안",
+      "importance_level": "높음",
+      "confidence_score": 0.83,
+      "summary_scope": "feed_metadata_only",
+      "publish_reason_ko": "MediaTek 액세스 포인트 드라이버의 인증 우회와 키 복구 가능성을 다룬 보안 소식으로, 제한된 정보라도 기술 독자에게 알릴 가치가 있습니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "피드 메타데이터: title",
+        "피드 메타데이터: source_url"
+      ],
+      "candidate_score": 65.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:90a5db8fd3faf5cd",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+      "normalized_url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+      "article_doc_path": "docs/services/hacker-news/2026-12-seagate-has-sold-out-all-of-next-years-hdd-supply-raising-prices-to-test-90a5db8f.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "하드웨어",
+      "importance_level": "high",
+      "confidence_score": 0.97,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "HDD 공급 부족과 가격 상승이 지속되는 가운데 생산능력, HAMR 로드맵, 제조 비용의 변화를 구체적으로 확인할 수 있어 기술 독자에게 유용합니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 60.4,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:78abf4bc5cc370ba",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "The extended Riemann hypothesis",
+      "normalized_url": "https://math.mit.edu/~drew/erh",
+      "article_doc_path": "docs/services/hacker-news/2026-12-the-extended-riemann-hypothesis-78abf4bc.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "수학·형식 검증",
+      "importance_level": "high",
+      "confidence_score": 0.96,
+      "summary_scope": "chunk_selection",
+      "publish_reason_ko": "리만 가설 관련 Lean 증명 파일이 독립적인 검사 절차를 통과했다는 주장은 형식 검증 분야에서 주목할 만하다. 다만 검사 통과와 가설 해결을 구분해 보도할 필요가 있다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002",
+        "chunk-0003",
+        "chunk-0006"
+      ],
+      "candidate_score": 60.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:7b27f3116d91b544",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "I found re-used images in Alzheimer's papers",
+      "normalized_url": "https://science.caseyhandmer.com/alzheimers",
+      "article_doc_path": "docs/services/hacker-news/2026-12-i-found-re-used-images-in-alzheimer-s-papers-7b27f311.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI·과학",
+      "importance_level": "medium",
+      "confidence_score": 0.91,
+      "summary_scope": "evidence_selection",
+      "publish_reason_ko": "GPU 기반 이미지 대조와 사람의 검토를 결합한 연구 무결성 점검 사례로, 탐지 방법과 자료 접근의 한계를 함께 설명할 근거가 있다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002",
+        "chunk-0003"
+      ],
+      "candidate_score": 60.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "openai-blog:c530ccf1893932c2",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "title": "Introducing GPT‑6.3 Astra",
+      "normalized_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "article_doc_path": "docs/services/openai-blog/2026-12-introducing-gpt-6-3-astra-c530ccf1.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI",
+      "importance_level": "high",
+      "confidence_score": 0.98,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "신규 주력 모델의 오디오·비디오 직접 처리, 장시간 작업 모드, API 가격과 안전성 평가 결과가 기술 독자에게 실질적인 정보를 제공합니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002"
+      ],
+      "candidate_score": 43.0,
+      "error_message": null
+    }
+  ]
+}
