@@ -16160,6 +16160,76 @@
       "status": "published",
       "briefed_at": "2026-12-11T11:24:52.275720Z",
       "candidate_score": 36.0
+    },
+    "3ac70b86c0c6f1084b9fe575d93f7800808117da48757e3dfde61b45c8b22030": {
+      "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
+      "title_fingerprint": "accurate robust transcription for real world audio",
+      "service_key": "google-blog",
+      "title": "Accurate, robust transcription for real-world audio",
+      "article_doc_path": "docs/services/google-blog/2026-12-accurate-robust-transcription-for-real-world-audio-3ac70b86.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T12:17:16.303824Z",
+      "candidate_score": 34.0
+    },
+    "8b61f33c514458c8625b589910a784f2b161ba6dbe6594f785d0e8d2b4ec3925": {
+      "normalized_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership",
+      "title_fingerprint": "our work with the farm bureau to support u s farmers",
+      "service_key": "google-blog",
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "article_doc_path": "docs/services/google-blog/2026-12-our-work-with-the-farm-bureau-to-support-u-s-farmers-8b61f33c.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T12:17:16.303864Z",
+      "candidate_score": 29.0
+    },
+    "6eb36c86d1ffa25055c5a4581ab905f84f91f5b6d76bbfb35bef7023127847c1": {
+      "normalized_url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf",
+      "title_fingerprint": "intelligent eyewear is here 10 ways to get the most out of your frames",
+      "service_key": "google-blog",
+      "title": "Intelligent eyewear is here: 10 ways to get the most out of your frames",
+      "article_doc_path": "docs/services/google-blog/2026-12-intelligent-eyewear-is-here-10-ways-to-get-the-most-out-of-your-frames-6eb36c86.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T12:17:16.303872Z",
+      "candidate_score": 27.0
+    },
+    "42167409d519f2dbb1edcee3d78bb48ca3c9562325d10d02c9a4dbd681fe0805": {
+      "normalized_url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "title_fingerprint": "cosmopolitan v5 0",
+      "service_key": "hacker-news",
+      "title": "Cosmopolitan v5.0",
+      "article_doc_path": "docs/services/hacker-news/2026-12-cosmopolitan-v5-0-42167409.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T12:17:16.303878Z",
+      "candidate_score": 65.4
+    },
+    "bfdcafdc453db8405ac358474b917be41884915426ca7ce4b561a68496c4dff9": {
+      "normalized_url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
+      "title_fingerprint": "search smuggling ai rigs its research to prove its point",
+      "service_key": "hacker-news",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "article_doc_path": "docs/services/hacker-news/2026-12-search-smuggling-ai-rigs-its-research-to-prove-its-point-bfdcafdc.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T12:17:16.303884Z",
+      "candidate_score": 62.8
+    },
+    "162f43b70ec5f1e1c47ccec6a265b41142f16ad097bb50a2c7cb72be5d44c444": {
+      "normalized_url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+      "title_fingerprint": "detecting unreported random number generation in scientific papers",
+      "service_key": "hacker-news",
+      "title": "Detecting unreported random number generation in scientific papers",
+      "article_doc_path": "docs/services/hacker-news/2026-12-detecting-unreported-random-number-generation-in-scientific-papers-162f43b7.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T12:17:16.303889Z",
+      "candidate_score": 60.0
+    },
+    "e81222d1930030d56abfa0c16857c0f4533a922cfd8b569c89adb186a4e8ebd5": {
+      "normalized_url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "title_fingerprint": "how mozilla used gpt 6 cyber to find 146 firefox bugs",
+      "service_key": "openai-blog",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "article_doc_path": "docs/services/openai-blog/2026-12-how-mozilla-used-gpt-6-cyber-to-find-146-firefox-bugs-e81222d1.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T12:17:16.303894Z",
+      "candidate_score": 37.0
     }
   }
 }
