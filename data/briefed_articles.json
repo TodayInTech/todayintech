@@ -16280,6 +16280,36 @@
       "status": "published",
       "briefed_at": "2026-12-28T12:26:24.554602Z",
       "candidate_score": 43.0
+    },
+    "5543a982f0de6d2a70ce8bc5c7878bcaa678a60b041398f40f0e73e494b835d0": {
+      "normalized_url": "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research",
+      "title_fingerprint": "10 years of showing our work in health and ai",
+      "service_key": "google-blog",
+      "title": "10 years of showing our work in health and AI",
+      "article_doc_path": "docs/services/google-blog/2026-12-10-years-of-showing-our-work-in-health-and-ai-5543a982.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T12:29:02.693702Z",
+      "candidate_score": 34.0
+    },
+    "79bfbf879b5fd5b94bf65042eacaba0d92d9f238d39fff90be4bb1f5a28f8cd5": {
+      "normalized_url": "https://gravitylinux.org/blog/m4-release",
+      "title_fingerprint": "linux for m4 macs with vulkan 1 4 m5 launch imminent gravity linux release",
+      "service_key": "hacker-news",
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "article_doc_path": "docs/services/hacker-news/2026-12-linux-for-m4-macs-with-vulkan-1-4-m5-launch-imminent-gravity-linux-relea-79bfbf87.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T12:29:02.693740Z",
+      "candidate_score": 70.0
+    },
+    "b6fd21b072f490e6b7e1365115789365524c4473155cca10e0f2c77f93563fb5": {
+      "normalized_url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
+      "title_fingerprint": "opus and sonnet keep breaking written rules in skills",
+      "service_key": "hacker-news",
+      "title": "Opus and Sonnet keep breaking written rules in skills",
+      "article_doc_path": "docs/services/hacker-news/2026-12-opus-and-sonnet-keep-breaking-written-rules-in-skills-b6fd21b0.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T12:29:02.693749Z",
+      "candidate_score": 65.0
     }
   }
 }

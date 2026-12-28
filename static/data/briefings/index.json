@@ -1,5 +1,5 @@
 {
-  "generated_for": "2026-12-13",
+  "generated_for": "2026-12-14",
   "services": {
     "anthropic-blog": "Anthropic Blog",
     "github-blog": "GitHub Blog",
@@ -475,6 +475,19 @@
       "excerpt": "Meta Superintelligence Labs가 발표한 Muse Spark 1.1은 에이전트형 작업을 겨냥한 멀티모달 추론 모델로, 이전 버전 대비 툴 사용·컴퓨터 제어·코딩·멀티모달 이해에서 주요 개선을 이뤘다고 소개된다. 본문은 Muse Spark 1.1이 에이전트로서 복수의 서브에이전트를 병렬 조율해 지연시간을…",
       "featured": false,
       "new": false
+    },
+    {
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-linux-for-m4-macs-with-vulkan-1-4-m5-launch-imminent-gravity-linux-relea-79bfbf87.md",
+      "status": "published",
+      "score": 70.0,
+      "briefed_at": null,
+      "published_at": "2026-12-13",
+      "excerpt": "Gravity Linux가 M4 계열 맥과 맥북 네오용 알파를 출시하고 Vulkan 1.4 기반 게임 지원을 추가했다. 일부 기기는 테스트되지 않았으며, M5 맥북 에어용 알파는 macOS 27.3 출시 이후로 예정돼 있다.",
+      "featured": false,
+      "new": true
     },
     {
       "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
@@ -1656,6 +1669,19 @@
       "briefed_at": "2026-06-29",
       "published_at": "2026-06-29",
       "excerpt": "인터넷이 강력한 소통 도구임에도 불구하고 그 기반 인프라가 사용자 데이터 수집과 주의력 착취로 활용돼 왔다는 문제의식에서 출발한다는 점을 Human-Centered Computing Foundation(HCCF)이 제기한다. HCCF는 웹을 위한 대안적 아키텍처를 만들겠다는 비전을 제시하며, 인간 중심적 기술 원칙을 전…",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-mediatek-ap-driver-wpa2-wpa3-auth-bypass-sae-key-recovery-pre-auth-dos-m-92166f5e.md",
+      "status": "published",
+      "score": 65.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-12",
+      "excerpt": "피드 제목에 따르면 MediaTek 액세스 포인트 드라이버에서 WPA2·WPA3 인증 우회, SAE 키 복구, 인증 전 서비스 거부 등 보안 문제가 제기됐습니다.",
       "featured": false,
       "new": false
     },
@@ -3285,15 +3311,15 @@
       "new": false
     },
     {
-      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "title": "Opus and Sonnet keep breaking written rules in skills",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-mediatek-ap-driver-wpa2-wpa3-auth-bypass-sae-key-recovery-pre-auth-dos-m-92166f5e.md",
+      "href": "./services/hacker-news/2026-12-opus-and-sonnet-keep-breaking-written-rules-in-skills-b6fd21b0.md",
       "status": "published",
       "score": 65.0,
       "briefed_at": null,
-      "published_at": "2026-12-12",
-      "excerpt": "피드 제목에 따르면 MediaTek 액세스 포인트 드라이버에서 WPA2·WPA3 인증 우회, SAE 키 복구, 인증 전 서비스 거부 등 보안 문제가 제기됐습니다.",
+      "published_at": "2026-12-13",
+      "excerpt": "코딩 에이전트에 Superpowers를 적용한 실험에서 세 모델 중 두 모델의 이슈 해결률이 낮아지고 비용은 모두 증가했다. 별도 운영 사례에서는 문서화된 규칙 위반이 반복돼 스크립트 기반 검증이 활용됐다.",
       "featured": false,
       "new": true
     },
@@ -5248,6 +5274,19 @@
       "new": false
     },
     {
+      "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-seagate-has-sold-out-all-of-next-years-hdd-supply-raising-prices-to-test-90a5db8f.md",
+      "status": "published",
+      "score": 60.4,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-13",
+      "excerpt": "시게이트가 향후 1년간 생산 가능한 HDD 물량을 모두 계약했으며, 추가 생산분의 가격을 높여도 수요가 이어지고 있다고 밝혔다. HAMR 전환은 용량 확대에 기여하지만 제조 설비와 공간도 더 필요하다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "OpenAI Agents API",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -5259,19 +5298,6 @@
       "excerpt": "OpenAI의 Agents API는 개발자가 OpenAI가 관리하는 Codex 하니스에 애플리케이션을 연결해 에이전트를 생성·운영할 수 있도록 설계된 관리형 인터페이스입니다. OpenAI는 세션 관리, 작업 오케스트레이션, 컨텍스트 압축(요약) 및 복구를 담당하고, 개발자는 도구와 실행 환경을 제공해 에이전트가 코드 실…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
-      "service_key": "hacker-news",
-      "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-seagate-has-sold-out-all-of-next-years-hdd-supply-raising-prices-to-test-90a5db8f.md",
-      "status": "published",
-      "score": 60.4,
-      "briefed_at": null,
-      "published_at": "2026-12-13",
-      "excerpt": "시게이트가 향후 1년간 생산 가능한 HDD 물량을 모두 계약했으며, 추가 생산분의 가격을 높여도 수요가 이어지고 있다고 밝혔다. HAMR 전환은 용량 확대에 기여하지만 제조 설비와 공간도 더 필요하다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "ADHD as a circadian rhythm disorder: evidence and implications for chronotherapy (2025)",
@@ -5361,6 +5387,32 @@
       "briefed_at": "2026-10-13",
       "published_at": "2026-10-12",
       "excerpt": "Agent37은 AI 에이전트를 위한 '저비용 샌드박스'를 표방하며 호스트당 평균 비용을 업계의 10% 이하로 낮췄다고 소개한다. 창업자 비슈누는 고객당 평균 지출을 월 $0.37로 제시하고, 무료 플랜의 인프라 비용은 사용자당 월 $0.05~$0.10 수준이라고 밝힌다. 초기에는 OpenClaw 래퍼로 시작했으나 다양…",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "I found re-used images in Alzheimer's papers",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-i-found-re-used-images-in-alzheimer-s-papers-7b27f311.md",
+      "status": "published",
+      "score": 60.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-12",
+      "excerpt": "한 연구자가 알츠하이머 연구 논문의 이미지를 GPU로 대조해 인용 상위 200개 연구진 중 17곳에서 이미지 재사용을 발견했다고 주장했다. 다만 공개된 그림 파일만 검사해 탐지율은 확인하지 못했다.",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "The extended Riemann hypothesis",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-the-extended-riemann-hypothesis-78abf4bc.md",
+      "status": "published",
+      "score": 60.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-12",
+      "excerpt": "MIT의 Andrew Sutherland가 OpenAI의 리만 가설 관련 Lean 증명 파일에 대한 검사 결과를 공개했다. 검사 대상 모듈은 통과했지만, 형식화된 명제가 실제 수학 문제와 일치하는지는 별도로 확인해야 한다.",
       "featured": false,
       "new": false
     },
@@ -8745,32 +8797,6 @@
       "new": false
     },
     {
-      "title": "The extended Riemann hypothesis",
-      "service_key": "hacker-news",
-      "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-the-extended-riemann-hypothesis-78abf4bc.md",
-      "status": "published",
-      "score": 60.0,
-      "briefed_at": null,
-      "published_at": "2026-12-12",
-      "excerpt": "MIT의 Andrew Sutherland가 OpenAI의 리만 가설 관련 Lean 증명 파일에 대한 검사 결과를 공개했다. 검사 대상 모듈은 통과했지만, 형식화된 명제가 실제 수학 문제와 일치하는지는 별도로 확인해야 한다.",
-      "featured": false,
-      "new": true
-    },
-    {
-      "title": "I found re-used images in Alzheimer's papers",
-      "service_key": "hacker-news",
-      "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-i-found-re-used-images-in-alzheimer-s-papers-7b27f311.md",
-      "status": "published",
-      "score": 60.0,
-      "briefed_at": null,
-      "published_at": "2026-12-12",
-      "excerpt": "한 연구자가 알츠하이머 연구 논문의 이미지를 GPU로 대조해 인용 상위 200개 연구진 중 17곳에서 이미지 재사용을 발견했다고 주장했다. 다만 공개된 그림 파일만 검사해 탐지율은 확인하지 못했다.",
-      "featured": false,
-      "new": true
-    },
-    {
       "title": "Linux 7.1",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -11111,6 +11137,19 @@
       "new": false
     },
     {
+      "title": "Introducing GPT‑6.3 Astra",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-12-introducing-gpt-6-3-astra-c530ccf1.md",
+      "status": "published",
+      "score": 43.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-11",
+      "excerpt": "OpenAI가 오디오와 영상의 움직임을 직접 이해하는 GPT-6.3 Astra를 공개했습니다. Codex와 Responses API에는 한 요청을 수시간 이상 처리하는 persistent mode가 추가되며, API 토큰 가격은 이전 모델과 같습니다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
       "service_key": "openai-blog",
       "service_name": "OpenAI Blog",
@@ -11421,19 +11460,6 @@
       "excerpt": "피드 기준으로는 OpenAI가 2026-06-14자 공지로 ‘OpenAI Partner Network’를 출범하고 1억5천만 달러를 투자한다고 전합니다. 이 네트워크는 전 세계 파트너들이 기업용 AI의 채택, 배포, 전환을 가속화하도록 지원하기 위한 목적이라고 요약됩니다. 제공된 정보만 보면 대규모 자금 투입을 통한 파…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "Introducing GPT‑6.3 Astra",
-      "service_key": "openai-blog",
-      "service_name": "OpenAI Blog",
-      "href": "./services/openai-blog/2026-12-introducing-gpt-6-3-astra-c530ccf1.md",
-      "status": "published",
-      "score": 43.0,
-      "briefed_at": null,
-      "published_at": "2026-12-11",
-      "excerpt": "OpenAI가 오디오와 영상의 움직임을 직접 이해하는 GPT-6.3 Astra를 공개했습니다. Codex와 Responses API에는 한 요청을 수시간 이상 처리하는 persistent mode가 추가되며, API 토큰 가격은 이전 모델과 같습니다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "Update on the May 2026 GitHub security incident",
@@ -18064,6 +18090,19 @@
       "excerpt": "앤트로픽이 'Claude Corps'라는 전국 펠로우십 프로그램을 발표했습니다. 피드 기준으로는 초기 경력자들을 대상으로 AI 혜택을 미국 전역의 커뮤니티로 확장하는 데 관심 있는 사람들을 지원하는 프로그램이라고 소개합니다. 세부 사항(선발 인원, 지원 자격, 기간, 자금 지원 등)은 피드 기준으로는 제공되지 않았습니다…",
       "featured": false,
       "new": false
+    },
+    {
+      "title": "10 years of showing our work in health and AI",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-12-10-years-of-showing-our-work-in-health-and-ai-5543a982.md",
+      "status": "published",
+      "score": 34.0,
+      "briefed_at": null,
+      "published_at": "2026-12-11",
+      "excerpt": "Google이 의료 AI 연구 10년을 돌아보며 단일 질환 탐지에서 범용·다중모달 모델로 확장된 흐름을 정리했다. 정적 벤치마크와 모의 진료, 실제 환자 진료의 검증 결과를 구분해야 한다고 강조했다.",
+      "featured": false,
+      "new": true
     },
     {
       "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
