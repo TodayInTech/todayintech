@@ -16810,6 +16810,96 @@
       "status": "published",
       "briefed_at": "2026-12-28T17:45:46.588852Z",
       "candidate_score": 65.0
+    },
+    "dddb47cfb9befdde06702ce4ca9dd16ad3a727ac51014fa7eb412c01686af059": {
+      "normalized_url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "title_fingerprint": "piloting a speed limit on ai self improvement",
+      "service_key": "anthropic-blog",
+      "title": "Piloting a speed limit on AI self-improvement",
+      "article_doc_path": "docs/services/anthropic-blog/2026-12-piloting-a-speed-limit-on-ai-self-improvement-dddb47cf.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T18:00:55.545337Z",
+      "candidate_score": 35.0
+    },
+    "324818f1b837d9e5ce3cb6a5ebb6b9d45698aa5f359c7cefc6a459466fbb4c33": {
+      "normalized_url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "title_fingerprint": "updating claude s constitution",
+      "service_key": "anthropic-blog",
+      "title": "Updating Claude’s constitution",
+      "article_doc_path": "docs/services/anthropic-blog/2026-12-updating-claude-s-constitution-324818f1.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T18:00:55.545380Z",
+      "candidate_score": 30.0
+    },
+    "72c47037205f9b44b2f5ea94c7cf421d82ade86c6632f0fe0d686f06bfa9523e": {
+      "normalized_url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
+      "title_fingerprint": "these are the copilot skills github employees use every day",
+      "service_key": "github-blog",
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "article_doc_path": "docs/services/github-blog/2026-12-these-are-the-copilot-skills-github-employees-use-every-day-72c47037.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T18:00:55.545396Z",
+      "candidate_score": 36.0
+    },
+    "fa3810a23f369f11a8f929b1424f9bd88dc64747b04232b065b25fa903d09664": {
+      "normalized_url": "https://commontraces.org/",
+      "title_fingerprint": "upload your agent logs to accelerate open source llm research",
+      "service_key": "hacker-news",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "article_doc_path": "docs/services/hacker-news/2026-12-upload-your-agent-logs-to-accelerate-open-source-llm-research-fa3810a2.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T18:00:55.545407Z",
+      "candidate_score": 60.6
+    },
+    "5685e97eef09b169923c7dd91b70557bc246f9ea3eb0b4e2e927f17abd6bc98e": {
+      "normalized_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "title_fingerprint": "opus 5 6 and sonnet 5 6",
+      "service_key": "hacker-news",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "article_doc_path": "docs/services/hacker-news/2026-12-opus-5-6-and-sonnet-5-6-5685e97e.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T18:00:55.545416Z",
+      "candidate_score": 60.0
+    },
+    "7bcfd617ed679f324479c874c8106c8fb58a3e78411c4a1ce2c7e5aeac096ccf": {
+      "normalized_url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "title_fingerprint": "introducing gpt 6 2 cyber and cyber critical models in daybreak",
+      "service_key": "openai-blog",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "article_doc_path": "docs/services/openai-blog/2026-12-introducing-gpt-6-2-cyber-and-cyber-critical-models-in-daybreak-7bcfd617.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T18:00:55.545424Z",
+      "candidate_score": 49.0
+    },
+    "446ffdd3202a17c57ae8693bda3e6d6d9657f7ed4f613fc3541b1dcf54cee1b3": {
+      "normalized_url": "https://openai.com/index/gpt-ada-physics",
+      "title_fingerprint": "gpt ada helps physicists make progress on decades old problems",
+      "service_key": "openai-blog",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "article_doc_path": "docs/services/openai-blog/2026-12-gpt-ada-helps-physicists-make-progress-on-decades-old-problems-446ffdd3.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T18:00:55.545432Z",
+      "candidate_score": 43.0
+    },
+    "9935b53850acd7226995d22619fd9ce2acbb4a5531c178cd8544a5366a4230f1": {
+      "normalized_url": "https://openai.com/index/voyager",
+      "title_fingerprint": "introducing openai voyager",
+      "service_key": "openai-blog",
+      "title": "Introducing OpenAI Voyager",
+      "article_doc_path": "docs/services/openai-blog/2026-12-introducing-openai-voyager-9935b538.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T18:00:55.545440Z",
+      "candidate_score": 39.0
+    },
+    "7686e777aa8296aa1571d7e93b061b4f5ec97fd32b95b687915d7522fbb78ff2": {
+      "normalized_url": "https://openai.com/index/next-generation-game-development",
+      "title_fingerprint": "the next generation of game development",
+      "service_key": "openai-blog",
+      "title": "The next generation of game development",
+      "article_doc_path": "docs/services/openai-blog/2026-12-the-next-generation-of-game-development-7686e777.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T18:00:55.545447Z",
+      "candidate_score": 37.0
     }
   }
 }

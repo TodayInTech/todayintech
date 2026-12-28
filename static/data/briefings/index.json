@@ -1,5 +1,5 @@
 {
-  "generated_for": "2026-12-21",
+  "generated_for": "2026-12-22",
   "services": {
     "anthropic-blog": "Anthropic Blog",
     "github-blog": "GitHub Blog",
@@ -1777,6 +1777,32 @@
       "new": false
     },
     {
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-typescript-s-new-content-mapper-api-is-a-big-deal-49611ffb.md",
+      "status": "published",
+      "score": 65.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-20",
+      "excerpt": "TypeScript 7.1의 Content Mapper API는 SQL·CSS 등 외부 파일을 가상 TypeScript 모듈로 변환해 타입 검사와 편집기 기능에 연결합니다. 런타임 처리는 여전히 별도의 번들러 플러그인이나 로더가 필요합니다.",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-i-got-a-live-feed-of-everyone-s-gemini-chat-titles-cfe41e9e.md",
+      "status": "published",
+      "score": 65.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-20",
+      "excerpt": "Gemini의 작업 알림에서 다른 계정의 대화 제목과 식별자가 로그인 없이 노출되는 취약점이 발견됐습니다. Google이 수정을 표시한 뒤 연구자의 재검증에서는 더 이상 대화 이벤트가 전달되지 않았습니다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "Gemini Helium",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -3504,32 +3530,6 @@
       "excerpt": "피드 기준으로는 원문 전문이 제공되지 않습니다. 제목 'There is a shadow hanging over this Fable thing'은 Fable 관련 사안에 문제 제기나 우려가 있다는 인상을 줍니다. 이 글은 Hacker News에서 높은 관심을 받았습니다(포인트 216, 댓글 190). 자세한 주장과 근거는…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "I got a live feed of everyone's Gemini chat titles",
-      "service_key": "hacker-news",
-      "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-i-got-a-live-feed-of-everyone-s-gemini-chat-titles-cfe41e9e.md",
-      "status": "published",
-      "score": 65.0,
-      "briefed_at": null,
-      "published_at": "2026-12-20",
-      "excerpt": "Gemini의 작업 알림에서 다른 계정의 대화 제목과 식별자가 로그인 없이 노출되는 취약점이 발견됐습니다. Google이 수정을 표시한 뒤 연구자의 재검증에서는 더 이상 대화 이벤트가 전달되지 않았습니다.",
-      "featured": false,
-      "new": true
-    },
-    {
-      "title": "TypeScript's new Content Mapper API is a big deal",
-      "service_key": "hacker-news",
-      "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-typescript-s-new-content-mapper-api-is-a-big-deal-49611ffb.md",
-      "status": "published",
-      "score": 65.0,
-      "briefed_at": null,
-      "published_at": "2026-12-20",
-      "excerpt": "TypeScript 7.1의 Content Mapper API는 SQL·CSS 등 외부 파일을 가상 TypeScript 모듈로 변환해 타입 검사와 편집기 기능에 연결합니다. 런타임 처리는 여전히 별도의 번들러 플러그인이나 로더가 필요합니다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
@@ -5467,6 +5467,19 @@
       "excerpt": "최근 미국의 비금전적(非貨幣) 금 수출이 가치 기준으로 전통적 수출품목(석유, 의약품, 항공기 등)을 제치고 2025년 10월 이후 거의 매달 최고치를 기록하고 있다는 관찰로 시작한다. 단순히 금 시세 상승만이 원인은 아니며, 2026년 2월에는 수출 톤수가 사상 최대에 이를 가능성까지 제기된다. 수출 목적지는 주로 스…",
       "featured": false,
       "new": false
+    },
+    {
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-upload-your-agent-logs-to-accelerate-open-source-llm-research-fa3810a2.md",
+      "status": "published",
+      "score": 60.6,
+      "briefed_at": null,
+      "published_at": "2026-12-21",
+      "excerpt": "commontraces가 코딩 에이전트의 실제 세션을 기부받아 CC0로 공개하는 프로젝트를 선보였다. 업로드 CLI는 키와 개인정보를 기기에서 가리고, 사용자가 세션을 검토한 뒤 게시하도록 한다.",
+      "featured": false,
+      "new": true
     },
     {
       "title": "Serbia's Vucic concedes election defeat in historic win for student movement",
@@ -9044,6 +9057,19 @@
       "new": false
     },
     {
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-opus-5-6-and-sonnet-5-6-5685e97e.md",
+      "status": "published",
+      "score": 60.0,
+      "briefed_at": null,
+      "published_at": "2026-12-21",
+      "excerpt": "Anthropic이 코딩과 시각·공간 작업을 강화한 Claude Opus 5.6과 Sonnet 5.6을 출시했다. Sonnet 5.6은 무료 요금제 기본 모델이 되며, 두 모델에는 고위험 요청을 이전 모델로 전환하는 안전장치가 적용된다.",
+      "featured": false,
+      "new": true
+    },
+    {
       "title": "Linux 7.1",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -10186,6 +10212,19 @@
       "excerpt": "OpenAI가 'Deployment Simulation'이라는 접근법을 소개했습니다. 피드 기준으로는 실제 대화 데이터를 이용해 배포 전에 모델의 행동을 예측해 안전성과 평가 정확도를 높이려는 목적이라고 합니다. 제공된 정보만 보면 구체적인 구현 방식이나 실험 결과는 요약에 포함되어 있지 않습니다. 관심있는 독자는 원문…",
       "featured": false,
       "new": false
+    },
+    {
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-12-introducing-gpt-6-2-cyber-and-cyber-critical-models-in-daybreak-7bcfd617.md",
+      "status": "published",
+      "score": 49.0,
+      "briefed_at": null,
+      "published_at": "2026-12-21",
+      "excerpt": "OpenAI가 취약점 탐색과 바이너리 패치에 특화된 GPT‑6.2 Cyber를 발표하고 일부 Daybreak Red 고객에게 제공한다. 회사는 소스 코드 없이도 펌웨어 취약점을 찾아 수정하고 검증한 사례와 보안 평가 결과를 공개했다.",
+      "featured": false,
+      "new": true
     },
     {
       "title": "How Cisco defends at machine speed with OpenAI",
@@ -11772,6 +11811,19 @@
       "excerpt": "피드 기준으로는 OpenAI가 2026-06-14자 공지로 ‘OpenAI Partner Network’를 출범하고 1억5천만 달러를 투자한다고 전합니다. 이 네트워크는 전 세계 파트너들이 기업용 AI의 채택, 배포, 전환을 가속화하도록 지원하기 위한 목적이라고 요약됩니다. 제공된 정보만 보면 대규모 자금 투입을 통한 파…",
       "featured": false,
       "new": false
+    },
+    {
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-12-gpt-ada-helps-physicists-make-progress-on-decades-old-problems-446ffdd3.md",
+      "status": "published",
+      "score": 43.0,
+      "briefed_at": null,
+      "published_at": "2026-12-21",
+      "excerpt": "물리학자들이 GPT-Ada를 활용해 M이론의 가속 팽창 모형을 단순화하고, 표준모형의 실시간 시뮬레이션을 위한 원리 증명을 제시했다. 두 연구는 모두 사전 공개 논문 단계다.",
+      "featured": false,
+      "new": true
     },
     {
       "title": "Introducing GPT-Live-1.2 with full-duplex video",
@@ -14647,6 +14699,19 @@
       "new": false
     },
     {
+      "title": "Introducing OpenAI Voyager",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-12-introducing-openai-voyager-9935b538.md",
+      "status": "published",
+      "score": 39.0,
+      "briefed_at": null,
+      "published_at": "2026-12-21",
+      "excerpt": "OpenAI가 기업·연구기관에 차세대 AI 기능을 제공하는 Voyager와 첫 모델 GPT-Ada를 발표했다. 칩 설계와 GPU 커널 최적화 등에서 자체 평가 결과를 공개했으며, 초기 접근은 선별된 파트너에게 제공된다.",
+      "featured": false,
+      "new": true
+    },
+    {
       "title": "How we built Intelligent UI in ChatGPT",
       "service_key": "openai-blog",
       "service_name": "OpenAI Blog",
@@ -16272,6 +16337,19 @@
       "new": false
     },
     {
+      "title": "The next generation of game development",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-12-the-next-generation-of-game-development-7686e777.md",
+      "status": "published",
+      "score": 37.0,
+      "briefed_at": null,
+      "published_at": "2026-12-21",
+      "excerpt": "OpenAI가 GPT-Ada를 활용해 2주 동안 애니메이션 원작 게임과 오리지널 게임을 제작했다고 밝혔다. 영상·콘셉트 아트에서 편집 가능한 3D 캐릭터를 만들고, 파괴 물리용 에셋 제작에도 모델을 활용했다.",
+      "featured": false,
+      "new": true
+    },
+    {
       "title": "Preserving human understanding in the age of superintelligence",
       "service_key": "openai-blog",
       "service_name": "OpenAI Blog",
@@ -17429,6 +17507,19 @@
       "new": false
     },
     {
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "href": "./services/github-blog/2026-12-these-are-the-copilot-skills-github-employees-use-every-day-72c47037.md",
+      "status": "published",
+      "score": 36.0,
+      "briefed_at": null,
+      "published_at": "2026-12-21",
+      "excerpt": "GitHub 직원들이 문서 검토, 법률 요약 대조, SLO 검토 등에 활용하는 Copilot 스킬을 소개했다. SKILL.md 작성과 공유 방법, 스킬 지침과 실제 도구 권한의 차이도 설명했다.",
+      "featured": false,
+      "new": true
+    },
+    {
       "title": "Expanding our safeguards on AI research",
       "service_key": "anthropic-blog",
       "service_name": "Anthropic Blog",
@@ -18298,6 +18389,19 @@
       "excerpt": "제공된 정보만 보면, GitHub는 2026년 5월에 서비스 성능 저하를 초래한 9건의 사고를 겪었다고 보고했습니다. 이 내용은 GitHub Blog의 ‘GitHub availability report: May 2026’ 게시물에 올라왔습니다. 피드 기준으로는 사고별 세부 타임라인이나 근본 원인, 대응 조치 등은 포함되…",
       "featured": false,
       "new": false
+    },
+    {
+      "title": "Piloting a speed limit on AI self-improvement",
+      "service_key": "anthropic-blog",
+      "service_name": "Anthropic Blog",
+      "href": "./services/anthropic-blog/2026-12-piloting-a-speed-limit-on-ai-self-improvement-dddb47cf.md",
+      "status": "published",
+      "score": 35.0,
+      "briefed_at": null,
+      "published_at": "2026-12-22",
+      "excerpt": "Anthropic이 신규 프런티어 모델을 안전 작업에는 사용하되 AI 역량 향상 연구에는 14일간 투입하지 않는 실험을 마쳤다. 제한 대상 연구에 쓰인 컴퓨팅 비중은 0.3%였지만, 안전과 역량 연구의 경계와 결과물 추적에는 어려움이 남았다.",
+      "featured": false,
+      "new": true
     },
     {
       "title": "Advancing frontier cyber defense with Gemini Titanium",
@@ -20196,6 +20300,19 @@
       "excerpt": "피드 기준으로는 Anthropic이 타타 컨설턴시 서비스(TCS)와 파트너십을 발표했습니다. TCS는 전 세계 56개국의 약 50,000명 직원에게 Claude를 제공한다고 전해집니다. 제공된 정보만 보면 TCS는 금융, 의료, 공공 부문 등 규제가 많은 산업을 대상으로 Claude 기반 제품을 개발하고 Claude 파…",
       "featured": false,
       "new": false
+    },
+    {
+      "title": "Updating Claude’s constitution",
+      "service_key": "anthropic-blog",
+      "service_name": "Anthropic Blog",
+      "href": "./services/anthropic-blog/2026-12-updating-claude-s-constitution-324818f1.md",
+      "status": "published",
+      "score": 30.0,
+      "briefed_at": null,
+      "published_at": "2026-12-21",
+      "excerpt": "Anthropic이 Claude의 행동과 학습 방향을 정하는 헌법 v2를 공개했다. 다중 에이전트 협업 지침을 추가하고 가치의 우선순위 중심 구조를 역할과 성격의 관계를 설명하는 방식으로 바꿨다.",
+      "featured": false,
+      "new": true
     },
     {
       "title": "Our work with the Farm Bureau to support U.S. farmers",
