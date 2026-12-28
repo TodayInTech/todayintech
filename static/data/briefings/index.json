@@ -1,5 +1,5 @@
 {
-  "generated_for": "2026-12-18",
+  "generated_for": "2026-12-19",
   "services": {
     "anthropic-blog": "Anthropic Blog",
     "github-blog": "GitHub Blog",
@@ -295,6 +295,19 @@
       "new": false
     },
     {
+      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-cve-2026-128988-php-shell-escaping-bypass-legacy-charsets-command-inject-8cb6b6a4.md",
+      "status": "published",
+      "score": 70.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-17",
+      "excerpt": "PHP에서 레거시 문자셋과 셸의 인코딩 해석이 맞물리면 이스케이프된 입력으로 임의 명령이 실행될 수 있는 취약점 CVE-2026-128988이 공개됐습니다. mail()과 셸 명령을 사용하는 애플리케이션은 로케일과 입력 경로를 점검해야 합니다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "We call upon Congress to protect open source and open-weight A.I.",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -503,19 +516,6 @@
       "new": false
     },
     {
-      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
-      "service_key": "hacker-news",
-      "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-cve-2026-128988-php-shell-escaping-bypass-legacy-charsets-command-inject-8cb6b6a4.md",
-      "status": "published",
-      "score": 70.0,
-      "briefed_at": null,
-      "published_at": "2026-12-17",
-      "excerpt": "PHP에서 레거시 문자셋과 셸의 인코딩 해석이 맞물리면 이스케이프된 입력으로 임의 명령이 실행될 수 있는 취약점 CVE-2026-128988이 공개됐습니다. mail()과 셸 명령을 사용하는 애플리케이션은 로케일과 입력 경로를 점검해야 합니다.",
-      "featured": false,
-      "new": true
-    },
-    {
       "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -631,6 +631,19 @@
       "excerpt": "피드 기준으로는 ‘Every new car sold in the European Union must include a driver monitoring camera’라는 제목의 기사가 제시되어 EU에서 판매되는 신차에 운전자 모니터링 카메라를 의무화하는 규제 변화에 관해 보도된 것으로 보입니다. 제공된 메타데이터에는 원문…",
       "featured": false,
       "new": false
+    },
+    {
+      "title": "Muse Glimmer 1.5",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-muse-glimmer-1-5-3989a836.md",
+      "status": "published",
+      "score": 69.0,
+      "briefed_at": null,
+      "published_at": "2026-12-18",
+      "excerpt": "Meta가 로컬 에이전트와 코딩 작업을 겨냥한 30B 멀티모달 모델 Muse Glimmer 1.5를 소개했다. 자체 벤치마크에서 이전 버전보다 높은 점수를 제시했지만, 비교에 사용된 추론 설정은 서로 다르다.",
+      "featured": false,
+      "new": true
     },
     {
       "title": "Jack Dorsey launches Buzz to combine team chat, AI agents and Git hosting",
@@ -1734,6 +1747,32 @@
       "briefed_at": "2026-06-29",
       "published_at": "2026-06-29",
       "excerpt": "인터넷이 강력한 소통 도구임에도 불구하고 그 기반 인프라가 사용자 데이터 수집과 주의력 착취로 활용돼 왔다는 문제의식에서 출발한다는 점을 Human-Centered Computing Foundation(HCCF)이 제기한다. HCCF는 웹을 위한 대안적 아키텍처를 만들겠다는 비전을 제시하며, 인간 중심적 기술 원칙을 전…",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "Bill C-22's passage is a generational mistake",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-bill-c-22-s-passage-is-a-generational-mistake-de8f6d27.md",
+      "status": "published",
+      "score": 65.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-17",
+      "excerpt": "캐나다 하원이 디지털 서비스 제공자에 대한 비밀 명령과 메타데이터 보존 권한을 담은 C-22 법안을 통과시켰습니다. OpenMedia에 따르면 암호화 약화 명령을 명시적으로 금지하는 상원 수정안은 받아들여지지 않았으며, 법안은 상원으로 돌아갔습니다.",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-1password-autofill-leaked-name-email-and-partial-card-numbers-293e9cf8.md",
+      "status": "published",
+      "score": 65.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-17",
+      "excerpt": "1Password 자동완성 메뉴의 크기를 이용해 저장된 이름과 이메일, 카드번호 일부를 알아낼 수 있다는 연구 결과가 나왔다. 이름과 카드번호 노출은 수정됐지만 이메일은 기본 설정에서 여전히 노출된다.",
       "featured": false,
       "new": false
     },
@@ -3428,28 +3467,15 @@
       "new": false
     },
     {
-      "title": "1Password autofill leaked name, email and partial card numbers",
+      "title": "Gemini Helium",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-1password-autofill-leaked-name-email-and-partial-card-numbers-293e9cf8.md",
+      "href": "./services/hacker-news/2026-12-gemini-helium-bbc9f70e.md",
       "status": "published",
       "score": 65.0,
       "briefed_at": null,
-      "published_at": "2026-12-17",
-      "excerpt": "1Password 자동완성 메뉴의 크기를 이용해 저장된 이름과 이메일, 카드번호 일부를 알아낼 수 있다는 연구 결과가 나왔다. 이름과 카드번호 노출은 수정됐지만 이메일은 기본 설정에서 여전히 노출된다.",
-      "featured": false,
-      "new": true
-    },
-    {
-      "title": "Bill C-22's passage is a generational mistake",
-      "service_key": "hacker-news",
-      "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-bill-c-22-s-passage-is-a-generational-mistake-de8f6d27.md",
-      "status": "published",
-      "score": 65.0,
-      "briefed_at": null,
-      "published_at": "2026-12-17",
-      "excerpt": "캐나다 하원이 디지털 서비스 제공자에 대한 비밀 명령과 메타데이터 보존 권한을 담은 C-22 법안을 통과시켰습니다. OpenMedia에 따르면 암호화 약화 명령을 명시적으로 금지하는 상원 수정안은 받아들여지지 않았으며, 법안은 상원으로 돌아갔습니다.",
+      "published_at": "2026-12-18",
+      "excerpt": "Google이 대량 작업과 병렬 서브에이전트를 겨냥한 Gemini Helium을 공개했다. Hydrogen 대비 응답 지연과 비용을 낮췄다고 밝힌 이 모델은 API에서 최소 추론 단계를 지원하며 입력·출력 토큰 100만 개당 각각 1.50달러와 7.50달러로 제공된다.",
       "featured": false,
       "new": true
     },
@@ -5441,6 +5467,19 @@
       "excerpt": "OpenAI의 Agents API는 개발자가 OpenAI가 관리하는 Codex 하니스에 애플리케이션을 연결해 에이전트를 생성·운영할 수 있도록 설계된 관리형 인터페이스입니다. OpenAI는 세션 관리, 작업 오케스트레이션, 컨텍스트 압축(요약) 및 복구를 담당하고, 개발자는 도구와 실행 환경을 제공해 에이전트가 코드 실…",
       "featured": false,
       "new": false
+    },
+    {
+      "title": "New versions of CockroachDB are going to be closed source",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-new-versions-of-cockroachdb-are-going-to-be-closed-source-0be6a64d.md",
+      "status": "published",
+      "score": 60.4,
+      "briefed_at": null,
+      "published_at": "2026-12-18",
+      "excerpt": "Cockroach Labs가 CockroachDB와 스토리지 엔진 Pebble의 신규 버전 소스코드 공개를 중단한다. 기존 저장소는 유지하지만 업데이트하지 않으며, CockroachDB 라이선스 조건은 바뀌지 않는다.",
+      "featured": false,
+      "new": true
     },
     {
       "title": "ADHD as a circadian rhythm disorder: evidence and implications for chronotherapy (2025)",
@@ -11306,6 +11345,19 @@
       "new": false
     },
     {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-12-staying-in-the-loop-measuring-human-oversight-of-agent-mediated-ai-resea-88f5bfc0.md",
+      "status": "published",
+      "score": 44.0,
+      "briefed_at": null,
+      "published_at": "2026-12-18",
+      "excerpt": "OpenAI 내부 조사에서 연구자들이 가장 중요하다고 평가한 Codex의 설계 결정에 관한 정답률은 51%였다. 에이전트의 결정은 빠르게 늘었지만 상당수는 최종 답변에 공개되지 않았다.",
+      "featured": false,
+      "new": true
+    },
+    {
       "title": "How Deutsche Telekom turns conversation into connection",
       "service_key": "openai-blog",
       "service_name": "OpenAI Blog",
@@ -11653,6 +11705,19 @@
       "briefed_at": "2026-06-15",
       "published_at": "2026-06-14",
       "excerpt": "피드 기준으로는 OpenAI가 2026-06-14자 공지로 ‘OpenAI Partner Network’를 출범하고 1억5천만 달러를 투자한다고 전합니다. 이 네트워크는 전 세계 파트너들이 기업용 AI의 채택, 배포, 전환을 가속화하도록 지원하기 위한 목적이라고 요약됩니다. 제공된 정보만 보면 대규모 자금 투입을 통한 파…",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "href": "./services/github-blog/2026-12-how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-9cbec51b.md",
+      "status": "published",
+      "score": 42.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-17",
+      "excerpt": "GitHub가 Copilot Fusion의 작업별 모델 선택 방식과 과금 구조를 설명하고, 코드 리뷰의 Adaptive 노력 수준과 클라우드 에이전트 관리 기능을 소개했습니다.",
       "featured": false,
       "new": false
     },
@@ -12385,15 +12450,28 @@
       "new": false
     },
     {
-      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "title": "Adding custom CodeQL queries to Code Scanning",
       "service_key": "github-blog",
       "service_name": "GitHub Blog",
-      "href": "./services/github-blog/2026-12-how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-9cbec51b.md",
+      "href": "./services/github-blog/2026-12-adding-custom-codeql-queries-to-code-scanning-0e530317.md",
       "status": "published",
       "score": 42.0,
       "briefed_at": null,
-      "published_at": "2026-12-17",
-      "excerpt": "GitHub가 Copilot Fusion의 작업별 모델 선택 방식과 과금 구조를 설명하고, 코드 리뷰의 Adaptive 노력 수준과 클라우드 에이전트 관리 기능을 소개했습니다.",
+      "published_at": "2026-12-18",
+      "excerpt": "GitHub가 Code Scanning의 CodeQL 고급 설정에 사용자 정의 쿼리를 추가하는 방법을 소개했습니다. 쿼리 스위트 선택부터 수동 빌드의 결과 필터링, 쿼리 팩 공유까지 다룹니다.",
+      "featured": false,
+      "new": true
+    },
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-12-introducing-gpt-live-1-2-with-full-duplex-video-59a3bc99.md",
+      "status": "published",
+      "score": 42.0,
+      "briefed_at": null,
+      "published_at": "2026-12-18",
+      "excerpt": "OpenAI가 듣고 말하면서 카메라 영상이나 공유 화면을 동시에 처리하는 GPT-Live-1.2를 ChatGPT와 API에 출시했다. 유료 플랜의 모바일 영상·화면 공유에 적용되며, API에는 응답 속도를 조절하는 매개변수가 추가됐다.",
       "featured": false,
       "new": true
     },
@@ -12931,6 +13009,19 @@
       "new": false
     },
     {
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-12-google-s-2026-year-in-review-research-breakthroughs-for-the-agentic-era-4f3661a5.md",
+      "status": "published",
+      "score": 41.0,
+      "briefed_at": null,
+      "published_at": "2026-12-18",
+      "excerpt": "Google이 2026년 AI 연구를 결산하며 Gemini 모델군과 학습·추론용 TPU의 역할 분화, 과학·의료 분야 적용 사례를 소개했습니다. 생성물 식별과 사이버 방어를 위한 안전 도구도 함께 제시했습니다.",
+      "featured": false,
+      "new": true
+    },
+    {
       "title": "Advancing the Model Hardware Standard with Arm",
       "service_key": "anthropic-blog",
       "service_name": "Anthropic Blog",
@@ -13447,6 +13538,19 @@
       "briefed_at": "2026-06-13",
       "published_at": "2026-06-13",
       "excerpt": "피드 기준으로는 Anthropic이 Claude Fable 5와 Claude Mythos 5를 발표했습니다. Claude Fable 5는 ‘Mythos‑class’ 모델로 일반 사용에 맞게 안전하게 설계되었다고 요약되어 있습니다. 제공된 정보만 보면 출시 사실과 안전성 강조가 핵심입니다. 기술적 세부사항이나 배포 방식…",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "Global post-election report",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-12-global-post-election-report-87588e29.md",
+      "status": "published",
+      "score": 39.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-17",
+      "excerpt": "OpenAI가 2026년 선거 대응 보고서에서 검증된 투표 정보 제공과 생성 미디어 표시, 선거 개입 시도 탐지 결과를 공개했다. 전 세계적으로 관련 악용 시도에 따른 계정 정지는 약 1만 건이었다.",
       "featured": false,
       "new": false
     },
@@ -14478,17 +14582,17 @@
       "new": false
     },
     {
-      "title": "Global post-election report",
-      "service_key": "openai-blog",
-      "service_name": "OpenAI Blog",
-      "href": "./services/openai-blog/2026-12-global-post-election-report-87588e29.md",
+      "title": "Here’s how we're helping communities and public health teams with Outbreak Resilience.",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-12-here-s-how-we-re-helping-communities-and-public-health-teams-with-outbre-11371d51.md",
       "status": "published",
-      "score": 39.0,
-      "briefed_at": null,
-      "published_at": "2026-12-17",
-      "excerpt": "OpenAI가 2026년 선거 대응 보고서에서 검증된 투표 정보 제공과 생성 미디어 표시, 선거 개입 시도 탐지 결과를 공개했다. 전 세계적으로 관련 악용 시도에 따른 계정 정지는 약 1만 건이었다.",
+      "score": 38.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-16",
+      "excerpt": "Google이 지리공간 예측 정보를 활용해 감염병 위협에 대한 조기 대응을 지원하는 Outbreak Resilience를 발표했다. 초기 접근 파트너들은 말라위와 브라질, 콩고민주공화국에서 지역 보건 기록과 결합해 활용하고 있다.",
       "featured": false,
-      "new": true
+      "new": false
     },
     {
       "title": "Honoring human rights defenders",
@@ -15115,15 +15219,15 @@
       "new": false
     },
     {
-      "title": "Here’s how we're helping communities and public health teams with Outbreak Resilience.",
-      "service_key": "google-blog",
-      "service_name": "Google Blog",
-      "href": "./services/google-blog/2026-12-here-s-how-we-re-helping-communities-and-public-health-teams-with-outbre-11371d51.md",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-12-how-we-built-intelligent-ui-in-chatgpt-88243b25.md",
       "status": "published",
       "score": 38.0,
       "briefed_at": null,
-      "published_at": "2026-12-16",
-      "excerpt": "Google이 지리공간 예측 정보를 활용해 감염병 위협에 대한 조기 대응을 지원하는 Outbreak Resilience를 발표했다. 초기 접근 파트너들은 말라위와 브라질, 콩고민주공화국에서 지역 보건 기록과 결합해 활용하고 있다.",
+      "published_at": "2026-12-18",
+      "excerpt": "OpenAI가 ChatGPT 응답에 맞춤형 대화형 인터페이스를 구성하는 Intelligent UI의 설계를 공개했습니다. 새 응답 형식과 서버 컴파일러, 클라이언트 런타임, 네이티브 렌더러를 결합해 스트리밍과 사용자 상호작용을 지원합니다.",
       "featured": false,
       "new": true
     },
@@ -16088,6 +16192,19 @@
       "excerpt": "제공된 메타데이터에 따르면 GitHub는 Copilot CLI의 위임(delegation) 결정을 더 선택적으로 만들기 위한 개선을 발표했습니다. 피드 기준으로는 오케스트레이션 향상, 핸드오프 감소, 더 빠른 진행을 목표로 했고 새 설정(토글)은 추가하지 않았다고 요약됩니다. 해당 내용은 GitHub Copilot 사용…",
       "featured": false,
       "new": false
+    },
+    {
+      "title": "From better models to faster inference with Etched",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-12-from-better-models-to-faster-inference-with-etched-30bc467c.md",
+      "status": "published",
+      "score": 37.0,
+      "briefed_at": null,
+      "published_at": "2026-12-18",
+      "excerpt": "OpenAI와 Etched가 문서화된 칩 아키텍처를 바탕으로 AI 모델에 추론 커널을 개발·최적화하도록 했다. Kimi-K3 커널은 28시간 만에 추정 성능 상한의 97%에 도달했으며, 기존 최적화 구현의 프리필과 디코드 성능도 개선했다.",
+      "featured": false,
+      "new": true
     },
     {
       "title": "Preserving human understanding in the age of superintelligence",
@@ -17247,6 +17364,19 @@
       "new": false
     },
     {
+      "title": "Inside our project to curb stop-and-go traffic",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-12-inside-our-project-to-curb-stop-and-go-traffic-d17bd20c.md",
+      "status": "published",
+      "score": 35.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-17",
+      "excerpt": "Google이 익명화·집계한 Google Maps 운행 추세와 AI로 신호 시간을 조정하는 Green Light의 운영 방식을 공개했다. 회사는 전 세계 100개 이상 도시에서 운영 중이며 최적화 교차로의 차량 정차가 최대 30% 줄었다고 밝혔다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "3 things we learned from 60 million AI interactions",
       "service_key": "google-blog",
       "service_name": "Google Blog",
@@ -18090,19 +18220,6 @@
       "excerpt": "제공된 정보만 보면, GitHub는 2026년 5월에 서비스 성능 저하를 초래한 9건의 사고를 겪었다고 보고했습니다. 이 내용은 GitHub Blog의 ‘GitHub availability report: May 2026’ 게시물에 올라왔습니다. 피드 기준으로는 사고별 세부 타임라인이나 근본 원인, 대응 조치 등은 포함되…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "Inside our project to curb stop-and-go traffic",
-      "service_key": "google-blog",
-      "service_name": "Google Blog",
-      "href": "./services/google-blog/2026-12-inside-our-project-to-curb-stop-and-go-traffic-d17bd20c.md",
-      "status": "published",
-      "score": 35.0,
-      "briefed_at": null,
-      "published_at": "2026-12-17",
-      "excerpt": "Google이 익명화·집계한 Google Maps 운행 추세와 AI로 신호 시간을 조정하는 Green Light의 운영 방식을 공개했다. 회사는 전 세계 100개 이상 도시에서 운영 중이며 최적화 교차로의 차량 정차가 최대 30% 줄었다고 밝혔다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "Advancing frontier cyber defense with Gemini Titanium",

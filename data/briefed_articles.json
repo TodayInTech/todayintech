@@ -16660,6 +16660,96 @@
       "status": "published",
       "briefed_at": "2026-12-28T16:32:26.828467Z",
       "candidate_score": 39.0
+    },
+    "0e5303179f5d39976e0206901a5abd29903238f565f66fcceaffbed0ba432548": {
+      "normalized_url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
+      "title_fingerprint": "adding custom codeql queries to code scanning",
+      "service_key": "github-blog",
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "article_doc_path": "docs/services/github-blog/2026-12-adding-custom-codeql-queries-to-code-scanning-0e530317.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T17:22:02.744738Z",
+      "candidate_score": 42.0
+    },
+    "4f3661a5955767928c8c801bcc573ca9ebac4a3959326534f2cb0a4cb9808a3b": {
+      "normalized_url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+      "title_fingerprint": "google s 2026 year in review research breakthroughs for the agentic era",
+      "service_key": "google-blog",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "article_doc_path": "docs/services/google-blog/2026-12-google-s-2026-year-in-review-research-breakthroughs-for-the-agentic-era-4f3661a5.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T17:22:02.744779Z",
+      "candidate_score": 41.0
+    },
+    "3989a83618124f0d54a2ba2003e015dd048b30c3233a1d40a72ab2714eaab546": {
+      "normalized_url": "https://dev.meta.ai/models/muse-glimmer",
+      "title_fingerprint": "muse glimmer 1 5",
+      "service_key": "hacker-news",
+      "title": "Muse Glimmer 1.5",
+      "article_doc_path": "docs/services/hacker-news/2026-12-muse-glimmer-1-5-3989a836.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T17:22:02.744787Z",
+      "candidate_score": 69.0
+    },
+    "bbc9f70e777a5d3f8d06111446e26bf1546bf7ef56c81e07383bff1960beda53": {
+      "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+      "title_fingerprint": "gemini helium",
+      "service_key": "hacker-news",
+      "title": "Gemini Helium",
+      "article_doc_path": "docs/services/hacker-news/2026-12-gemini-helium-bbc9f70e.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T17:22:02.744792Z",
+      "candidate_score": 65.0
+    },
+    "0be6a64da4d73cbdc0d5f57f7acbaaa00e6d66f723ca59617c58b664a3781aa6": {
+      "normalized_url": "https://www.cockroachlabs.com/blog/source-code-protection",
+      "title_fingerprint": "new versions of cockroachdb are going to be closed source",
+      "service_key": "hacker-news",
+      "title": "New versions of CockroachDB are going to be closed source",
+      "article_doc_path": "docs/services/hacker-news/2026-12-new-versions-of-cockroachdb-are-going-to-be-closed-source-0be6a64d.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T17:22:02.744796Z",
+      "candidate_score": 60.4
+    },
+    "88f5bfc0a828ea1a25fbd3dade3d11c31c145a64263a73f382c8a996f73bbf1b": {
+      "normalized_url": "https://openai.com/index/human-oversight-of-ai-research",
+      "title_fingerprint": "staying in the loop measuring human oversight of agent mediated ai research",
+      "service_key": "openai-blog",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "article_doc_path": "docs/services/openai-blog/2026-12-staying-in-the-loop-measuring-human-oversight-of-agent-mediated-ai-resea-88f5bfc0.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T17:22:02.744799Z",
+      "candidate_score": 44.0
+    },
+    "59a3bc9939b05d6be576fd5ba5ef2c0e1ebd43a8bf11d7e72caa69cf3a495dc2": {
+      "normalized_url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "title_fingerprint": "introducing gpt live 1 2 with full duplex video",
+      "service_key": "openai-blog",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "article_doc_path": "docs/services/openai-blog/2026-12-introducing-gpt-live-1-2-with-full-duplex-video-59a3bc99.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T17:22:02.744803Z",
+      "candidate_score": 42.0
+    },
+    "88243b2551bd3a7bd598ae39367eb34c85d84f73edfe6f007b0c220e0c760908": {
+      "normalized_url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "title_fingerprint": "how we built intelligent ui in chatgpt",
+      "service_key": "openai-blog",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "article_doc_path": "docs/services/openai-blog/2026-12-how-we-built-intelligent-ui-in-chatgpt-88243b25.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T17:22:02.744806Z",
+      "candidate_score": 38.0
+    },
+    "30bc467cf00aa22895aa281c0ff961cff00c559abb4cd26957464d22fe0b9183": {
+      "normalized_url": "https://openai.com/index/faster-inference-with-etched",
+      "title_fingerprint": "from better models to faster inference with etched",
+      "service_key": "openai-blog",
+      "title": "From better models to faster inference with Etched",
+      "article_doc_path": "docs/services/openai-blog/2026-12-from-better-models-to-faster-inference-with-etched-30bc467c.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T17:22:02.744810Z",
+      "candidate_score": 37.0
     }
   }
 }
