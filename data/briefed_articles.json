@@ -16410,6 +16410,116 @@
       "status": "published",
       "briefed_at": "2026-12-28T12:35:30.937281Z",
       "candidate_score": 36.0
+    },
+    "18c4d44b746c5f8c78752765e2e6d63fafeb1df0921ef37c22e5f05a4c900921": {
+      "normalized_url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "title_fingerprint": "policy principles for embedding independent evaluators in frontier ai companies",
+      "service_key": "anthropic-blog",
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "article_doc_path": "docs/services/anthropic-blog/2026-12-policy-principles-for-embedding-independent-evaluators-in-frontier-ai-co-18c4d44b.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T12:40:17.042343Z",
+      "candidate_score": 30.0
+    },
+    "8613b98d30c20058ed6a42d168c33a0fcff9968ef4f6730cbe8aed5d9a1a6ec5": {
+      "normalized_url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "title_fingerprint": "disrupting a deceptive recruitment operation",
+      "service_key": "anthropic-blog",
+      "title": "Disrupting a deceptive recruitment operation",
+      "article_doc_path": "docs/services/anthropic-blog/2026-12-disrupting-a-deceptive-recruitment-operation-8613b98d.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T12:40:17.042388Z",
+      "candidate_score": 30.0
+    },
+    "e77b64fd43265927c0212ee1329784bc7bb8389c45ab2f96577ad52f0e66e92e": {
+      "normalized_url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
+      "title_fingerprint": "how github copilot fusion can save energy on coding agent tasks",
+      "service_key": "github-blog",
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "article_doc_path": "docs/services/github-blog/2026-12-how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks-e77b64fd.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T12:40:17.042403Z",
+      "candidate_score": 42.0
+    },
+    "a1bd67d3452098ef5127f855d06e716e96f7e2faa94491c7f6515272180fc169": {
+      "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+      "title_fingerprint": "a more helpful creative agent in google flow",
+      "service_key": "google-blog",
+      "title": "A more helpful creative agent in Google Flow",
+      "article_doc_path": "docs/services/google-blog/2026-12-a-more-helpful-creative-agent-in-google-flow-a1bd67d3.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T12:40:17.042412Z",
+      "candidate_score": 45.0
+    },
+    "7a6dc645d37c2de9317c777c618f3f66b65917b368268778c1a5f7c91488d177": {
+      "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4",
+      "title_fingerprint": "introducing lyria 4 in google flow music",
+      "service_key": "google-blog",
+      "title": "Introducing Lyria 4 in Google Flow Music",
+      "article_doc_path": "docs/services/google-blog/2026-12-introducing-lyria-4-in-google-flow-music-7a6dc645.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T12:40:17.042420Z",
+      "candidate_score": 33.0
+    },
+    "902824ab64e6f77ce08d3b90c867cacae6e04e068d5ef7c27fde87d621d3c85f": {
+      "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa",
+      "title_fingerprint": "announcing the first research projects selected for repliqa",
+      "service_key": "google-blog",
+      "title": "Announcing the first research projects selected for REPLIQA",
+      "article_doc_path": "docs/services/google-blog/2026-12-announcing-the-first-research-projects-selected-for-repliqa-902824ab.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T12:40:17.042428Z",
+      "candidate_score": 32.0
+    },
+    "a97f5886210b87424268ae4c502dfc63d4cb697a7c7deb63fa48f92b4346affd": {
+      "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
+      "title_fingerprint": "how gemini 4 is helping scientists accelerate their research",
+      "service_key": "google-blog",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "article_doc_path": "docs/services/google-blog/2026-12-how-gemini-4-is-helping-scientists-accelerate-their-research-a97f5886.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T12:40:17.042435Z",
+      "candidate_score": 31.0
+    },
+    "fec49a11119163b33d13769dded6d56dc068d237641ee16dc95e97c3cba4bc26": {
+      "normalized_url": "https://openintelligence.foundation/protect-open-models",
+      "title_fingerprint": "we call upon congress to protect open source and open weight a i",
+      "service_key": "hacker-news",
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "article_doc_path": "docs/services/hacker-news/2026-12-we-call-upon-congress-to-protect-open-source-and-open-weight-a-i-fec49a11.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T12:40:17.042443Z",
+      "candidate_score": 70.0
+    },
+    "54c34293906ccea5624bdeb9e2063b238e9aa58135a034bfb249ddeea904a706": {
+      "normalized_url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
+      "title_fingerprint": "ai attack tools are making margin calls on tech debt",
+      "service_key": "hacker-news",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "article_doc_path": "docs/services/hacker-news/2026-12-ai-attack-tools-are-making-margin-calls-on-tech-debt-54c34293.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T12:40:17.042456Z",
+      "candidate_score": 68.0
+    },
+    "e86aae62215a24bc76a7862cd15a735f9bd214f565c5b86e64468bb6043a84b7": {
+      "normalized_url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "title_fingerprint": "dynamic weird machine programming",
+      "service_key": "openai-blog",
+      "title": "Dynamic Weird Machine Programming",
+      "article_doc_path": "docs/services/openai-blog/2026-12-dynamic-weird-machine-programming-e86aae62.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T12:40:17.042464Z",
+      "candidate_score": 43.0
+    },
+    "4e15380ee7ce05b52ce0f9e57bdece7ab77b75b2f7ffc583299d1c50c253e6b0": {
+      "normalized_url": "https://openai.com/index/the-judgement-bubble",
+      "title_fingerprint": "the judgement bubble",
+      "service_key": "openai-blog",
+      "title": "The judgement bubble",
+      "article_doc_path": "docs/services/openai-blog/2026-12-the-judgement-bubble-4e15380e.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T12:40:17.042490Z",
+      "candidate_score": 39.0
     }
   }
 }
