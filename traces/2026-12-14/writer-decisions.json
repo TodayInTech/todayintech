@@ -1,0 +1,125 @@
+{
+  "generated_at": "2026-12-28T12:29:03.243490+00:00",
+  "generated_for": "2026-12-14",
+  "stage": "writer",
+  "status": "success",
+  "agent": "openai",
+  "git_sha": "74dba99b571fdc1202bbbfe8f7e8975117a89092",
+  "github_run_id": "52294735858",
+  "decision_count": 5,
+  "decision_counts": {
+    "published": 3,
+    "skipped": 2
+  },
+  "decisions": [
+    {
+      "candidate_id": "google-blog:5543a982f0de6d2a",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "title": "10 years of showing our work in health and AI",
+      "normalized_url": "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research",
+      "article_doc_path": "docs/services/google-blog/2026-12-10-years-of-showing-our-work-in-health-and-ai-5543a982.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI·헬스케어",
+      "importance_level": "보통",
+      "confidence_score": 0.87,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "Google의 의료 AI 연구 10년을 돌아보며 단일 목적 모델에서 범용 모델로의 변화와 임상 검증의 과제를 구체적인 연구 사례로 설명합니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 34.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:26262658936a56a9",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Young viewers are losing interest in AI-made content",
+      "normalized_url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content",
+      "article_doc_path": "docs/services/hacker-news/2026-12-young-viewers-are-losing-interest-in-ai-made-content-26262658.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "AI",
+      "importance_level": "낮음",
+      "confidence_score": 0.96,
+      "summary_scope": "feed_metadata_only",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "제목 외에 조사 대상, 방법, 수치가 제공되지 않아 관심 하락의 근거와 의미를 설명하기 어렵습니다. Hacker News의 높은 반응만으로는 기술 독자를 위한 브리핑을 구성하기에 부족합니다.",
+      "evidence_basis_ko": [
+        "title",
+        "feed_summary",
+        "metadata.hn_points",
+        "metadata.hn_comments"
+      ],
+      "candidate_score": 72.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:79bfbf879b5fd5b9",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "normalized_url": "https://gravitylinux.org/blog/m4-release",
+      "article_doc_path": "docs/services/hacker-news/2026-12-linux-for-m4-macs-with-vulkan-1-4-m5-launch-imminent-gravity-linux-relea-79bfbf87.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "운영체제",
+      "importance_level": "높음",
+      "confidence_score": 0.95,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "M4 맥용 리눅스 알파 출시와 Vulkan 기반 게임 지원은 기술 독자에게 유용하며, 실제 테스트 기기와 기능 제한도 구체적으로 제시됐다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002"
+      ],
+      "candidate_score": 70.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:e41c93718b9f593c",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+      "normalized_url": "https://vurt.org/articles/leaving-canonical",
+      "article_doc_path": "docs/services/hacker-news/2026-12-i-m-leaving-canonical-and-planning-to-support-open-source-software-in-na-e41c9371.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "오픈소스",
+      "importance_level": "낮음",
+      "confidence_score": 0.91,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "캐노니컬 문서화 책임자의 퇴사와 개인적인 오픈소스 지원 계획이 중심이다. 구체적인 프로젝트나 실행 방식이 공개되지 않아 기술 독자에게 전달할 새로운 정보가 제한적이다.",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 68.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:b6fd21b072f490e6",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Opus and Sonnet keep breaking written rules in skills",
+      "normalized_url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
+      "article_doc_path": "docs/services/hacker-news/2026-12-opus-and-sonnet-keep-breaking-written-rules-in-skills-b6fd21b0.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI 개발 도구",
+      "importance_level": "medium",
+      "confidence_score": 0.95,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "코딩 에이전트의 지시 준수와 결과 검증을 비교한 구체적 실험·운영 사례로, 개발 도구를 설계하는 독자에게 유용하다. 다만 단일 벤치마크와 작성자의 관찰이므로 일반화에는 주의가 필요하다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 65.0,
+      "error_message": null
+    }
+  ]
+}
