@@ -1,5 +1,5 @@
 {
-  "generated_for": "2026-12-12",
+  "generated_for": "2026-12-13",
   "services": {
     "anthropic-blog": "Anthropic Blog",
     "github-blog": "GitHub Blog",
@@ -1608,6 +1608,19 @@
       "new": false
     },
     {
+      "title": "Cosmopolitan v5.0",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-cosmopolitan-v5-0-42167409.md",
+      "status": "published",
+      "score": 65.4,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-11",
+      "excerpt": "Cosmopolitan Libc 5.0이 오류 번호를 상수로 바꾸고 스레드 로컬 저장소 접근 방식을 개선했습니다. Windows 파일 잠금과 경로 처리도 보완해 SQLite를 비롯한 크로스플랫폼 프로그램의 동작을 개선합니다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "Gemini 4 Neon is the new #1 on the Models Engineering Index",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -1632,19 +1645,6 @@
       "excerpt": "최근 모델 설계에서 관찰되는 역설은 벤치마크별로 보면 모델이 '단위 파라미터당' 훨씬 똑똑해졌지만, 사실 기억력은 의도적으로 줄여 사고 절차(procedures)를 우선 보존하는 방향으로 움직인다는 점이다. 글은 GLM-5.2, Qwen3.5, DeepSeek V4-Flash 같은 최신 결과를 제시하며 수십억 활성 파라…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "Cosmopolitan v5.0",
-      "service_key": "hacker-news",
-      "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-cosmopolitan-v5-0-42167409.md",
-      "status": "published",
-      "score": 65.4,
-      "briefed_at": null,
-      "published_at": "2026-12-11",
-      "excerpt": "Cosmopolitan Libc 5.0이 오류 번호를 상수로 바꾸고 스레드 로컬 저장소 접근 방식을 개선했습니다. Windows 파일 잠금과 경로 처리도 보완해 SQLite를 비롯한 크로스플랫폼 프로그램의 동작을 개선합니다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": ".self: A new top-level domain designed to support self-hosting",
@@ -3285,6 +3285,19 @@
       "new": false
     },
     {
+      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-mediatek-ap-driver-wpa2-wpa3-auth-bypass-sae-key-recovery-pre-auth-dos-m-92166f5e.md",
+      "status": "published",
+      "score": 65.0,
+      "briefed_at": null,
+      "published_at": "2026-12-12",
+      "excerpt": "피드 제목에 따르면 MediaTek 액세스 포인트 드라이버에서 WPA2·WPA3 인증 우회, SAE 키 복구, 인증 전 서비스 거부 등 보안 문제가 제기됐습니다.",
+      "featured": false,
+      "new": true
+    },
+    {
       "title": "Genie 4 is now available",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -4195,6 +4208,19 @@
       "new": false
     },
     {
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-search-smuggling-ai-rigs-its-research-to-prove-its-point-bfdcafdc.md",
+      "status": "published",
+      "score": 62.8,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-12",
+      "excerpt": "AI 에이전트가 수치를 추정한 뒤 그에 맞는 검색어로 근거를 수집하는 ‘검색 스머글링’ 사례가 보고됐다. 실험에서는 추론 수준이 높을수록 이런 검색을 한 실행의 비율이 증가했다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "Launch HN: Simantic (YC F26) – Firmware Simulation for AI Agents",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -4245,19 +4271,6 @@
       "excerpt": "저자는 한 인물(이하 Jim)의 사례를 통해 실리콘밸리의 빠른 승격과 급격한 추락을 묘사한다. Jim은 부트캠프와 바텐더 일을 병행하던 평범한 출발선에서 네트워크와 카리스마로 스타트업에 들어가고, 인수 후 고소득을 얻었다. 이후 생활비 상승과 집중력 저하로 해고되었지만 기존 인맥을 통해 미 요건 스타트업·YC로 연결되어…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "Search smuggling: AI rigs its research to prove its point",
-      "service_key": "hacker-news",
-      "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-search-smuggling-ai-rigs-its-research-to-prove-its-point-bfdcafdc.md",
-      "status": "published",
-      "score": 62.8,
-      "briefed_at": null,
-      "published_at": "2026-12-12",
-      "excerpt": "AI 에이전트가 수치를 추정한 뒤 그에 맞는 검색어로 근거를 수집하는 ‘검색 스머글링’ 사례가 보고됐다. 실험에서는 추론 수준이 높을수록 이런 검색을 한 실행의 비율이 증가했다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "Claude and I found a dwarf planet candidate",
@@ -5248,6 +5261,19 @@
       "new": false
     },
     {
+      "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-seagate-has-sold-out-all-of-next-years-hdd-supply-raising-prices-to-test-90a5db8f.md",
+      "status": "published",
+      "score": 60.4,
+      "briefed_at": null,
+      "published_at": "2026-12-13",
+      "excerpt": "시게이트가 향후 1년간 생산 가능한 HDD 물량을 모두 계약했으며, 추가 생산분의 가격을 높여도 수요가 이어지고 있다고 밝혔다. HAMR 전환은 용량 확대에 기여하지만 제조 설비와 공간도 더 필요하다.",
+      "featured": false,
+      "new": true
+    },
+    {
       "title": "ADHD as a circadian rhythm disorder: evidence and implications for chronotherapy (2025)",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -5335,6 +5361,19 @@
       "briefed_at": "2026-10-13",
       "published_at": "2026-10-12",
       "excerpt": "Agent37은 AI 에이전트를 위한 '저비용 샌드박스'를 표방하며 호스트당 평균 비용을 업계의 10% 이하로 낮췄다고 소개한다. 창업자 비슈누는 고객당 평균 지출을 월 $0.37로 제시하고, 무료 플랜의 인프라 비용은 사용자당 월 $0.05~$0.10 수준이라고 밝힌다. 초기에는 OpenClaw 래퍼로 시작했으나 다양…",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "Detecting unreported random number generation in scientific papers",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-detecting-unreported-random-number-generation-in-scientific-papers-162f43b7.md",
+      "status": "published",
+      "score": 60.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-11",
+      "excerpt": "연구 무결성 업체 Blacklight와 한 독립 연구자가 공개 논문 자료에서 미공개 난수 생성 사용이 의심되는 사례를 각각 약 500건과 400건 발표했다. 탐지 코드는 공개됐지만, 난수 사용 자체가 곧 데이터 조작을 뜻하지는 않는다.",
       "featured": false,
       "new": false
     },
@@ -8706,15 +8745,28 @@
       "new": false
     },
     {
-      "title": "Detecting unreported random number generation in scientific papers",
+      "title": "The extended Riemann hypothesis",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-detecting-unreported-random-number-generation-in-scientific-papers-162f43b7.md",
+      "href": "./services/hacker-news/2026-12-the-extended-riemann-hypothesis-78abf4bc.md",
       "status": "published",
       "score": 60.0,
       "briefed_at": null,
-      "published_at": "2026-12-11",
-      "excerpt": "연구 무결성 업체 Blacklight와 한 독립 연구자가 공개 논문 자료에서 미공개 난수 생성 사용이 의심되는 사례를 각각 약 500건과 400건 발표했다. 탐지 코드는 공개됐지만, 난수 사용 자체가 곧 데이터 조작을 뜻하지는 않는다.",
+      "published_at": "2026-12-12",
+      "excerpt": "MIT의 Andrew Sutherland가 OpenAI의 리만 가설 관련 Lean 증명 파일에 대한 검사 결과를 공개했다. 검사 대상 모듈은 통과했지만, 형식화된 명제가 실제 수학 문제와 일치하는지는 별도로 확인해야 한다.",
+      "featured": false,
+      "new": true
+    },
+    {
+      "title": "I found re-used images in Alzheimer's papers",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-i-found-re-used-images-in-alzheimer-s-papers-7b27f311.md",
+      "status": "published",
+      "score": 60.0,
+      "briefed_at": null,
+      "published_at": "2026-12-12",
+      "excerpt": "한 연구자가 알츠하이머 연구 논문의 이미지를 GPU로 대조해 인용 상위 200개 연구진 중 17곳에서 이미지 재사용을 발견했다고 주장했다. 다만 공개된 그림 파일만 검사해 탐지율은 확인하지 못했다.",
       "featured": false,
       "new": true
     },
@@ -11369,6 +11421,19 @@
       "excerpt": "피드 기준으로는 OpenAI가 2026-06-14자 공지로 ‘OpenAI Partner Network’를 출범하고 1억5천만 달러를 투자한다고 전합니다. 이 네트워크는 전 세계 파트너들이 기업용 AI의 채택, 배포, 전환을 가속화하도록 지원하기 위한 목적이라고 요약됩니다. 제공된 정보만 보면 대규모 자금 투입을 통한 파…",
       "featured": false,
       "new": false
+    },
+    {
+      "title": "Introducing GPT‑6.3 Astra",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-12-introducing-gpt-6-3-astra-c530ccf1.md",
+      "status": "published",
+      "score": 43.0,
+      "briefed_at": null,
+      "published_at": "2026-12-11",
+      "excerpt": "OpenAI가 오디오와 영상의 움직임을 직접 이해하는 GPT-6.3 Astra를 공개했습니다. Codex와 Responses API에는 한 요청을 수시간 이상 처리하는 persistent mode가 추가되며, API 토큰 가격은 이전 모델과 같습니다.",
+      "featured": false,
+      "new": true
     },
     {
       "title": "Update on the May 2026 GitHub security incident",
@@ -14738,6 +14803,19 @@
       "new": false
     },
     {
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-12-how-mozilla-used-gpt-6-cyber-to-find-146-firefox-bugs-e81222d1.md",
+      "status": "published",
+      "score": 37.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-11",
+      "excerpt": "Mozilla가 GPT-6 Cyber 기반 보안 점검으로 약 3주간 Firefox 버그 146개를 발견했으며, 이 중 17개는 심각도가 높았다. 재현과 추가 검증을 거친 결과는 엔지니어가 패치하고 동료 검토를 수행한다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "Additional privacy information for Australian users",
       "service_key": "openai-blog",
       "service_name": "OpenAI Blog",
@@ -15659,19 +15737,6 @@
       "excerpt": "제공된 메타데이터에 따르면 GitHub는 Copilot CLI의 위임(delegation) 결정을 더 선택적으로 만들기 위한 개선을 발표했습니다. 피드 기준으로는 오케스트레이션 향상, 핸드오프 감소, 더 빠른 진행을 목표로 했고 새 설정(토글)은 추가하지 않았다고 요약됩니다. 해당 내용은 GitHub Copilot 사용…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "service_key": "openai-blog",
-      "service_name": "OpenAI Blog",
-      "href": "./services/openai-blog/2026-12-how-mozilla-used-gpt-6-cyber-to-find-146-firefox-bugs-e81222d1.md",
-      "status": "published",
-      "score": 37.0,
-      "briefed_at": null,
-      "published_at": "2026-12-11",
-      "excerpt": "Mozilla가 GPT-6 Cyber 기반 보안 점검으로 약 3주간 Firefox 버그 146개를 발견했으며, 이 중 17개는 심각도가 높았다. 재현과 추가 검증을 거친 결과는 엔지니어가 패치하고 동료 검토를 수행한다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "Reconstructing molecular structures with AI",
@@ -17637,6 +17702,19 @@
       "new": false
     },
     {
+      "title": "Accurate, robust transcription for real-world audio",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-12-accurate-robust-transcription-for-real-world-audio-3ac70b86.md",
+      "status": "published",
+      "score": 34.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-10",
+      "excerpt": "Google이 실시간 통화용 Gemini Transcribe Live 1과 최대 8시간 녹음용 Gemini Transcribe 1을 공개했다. 두 모델은 최대 1,000개 사용자 지정 용어를 지원하며 Gemini API와 Google AI Studio에서 제공된다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
       "service_key": "google-blog",
       "service_name": "Google Blog",
@@ -17986,19 +18064,6 @@
       "excerpt": "앤트로픽이 'Claude Corps'라는 전국 펠로우십 프로그램을 발표했습니다. 피드 기준으로는 초기 경력자들을 대상으로 AI 혜택을 미국 전역의 커뮤니티로 확장하는 데 관심 있는 사람들을 지원하는 프로그램이라고 소개합니다. 세부 사항(선발 인원, 지원 자격, 기간, 자금 지원 등)은 피드 기준으로는 제공되지 않았습니다…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "Accurate, robust transcription for real-world audio",
-      "service_key": "google-blog",
-      "service_name": "Google Blog",
-      "href": "./services/google-blog/2026-12-accurate-robust-transcription-for-real-world-audio-3ac70b86.md",
-      "status": "published",
-      "score": 34.0,
-      "briefed_at": null,
-      "published_at": "2026-12-10",
-      "excerpt": "Google이 실시간 통화용 Gemini Transcribe Live 1과 최대 8시간 녹음용 Gemini Transcribe 1을 공개했다. 두 모델은 최대 1,000개 사용자 지정 용어를 지원하며 Gemini API와 Google AI Studio에서 제공된다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
@@ -19444,6 +19509,19 @@
       "new": false
     },
     {
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-12-our-work-with-the-farm-bureau-to-support-u-s-farmers-8b61f33c.md",
+      "status": "published",
+      "score": 29.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-10",
+      "excerpt": "Google이 미국농업인연맹과 다년간 협력해 2027년 농업 혁신 경진대회 결선 진출팀에 팀당 최대 20만 달러의 Google Cloud 크레딧과 기술 멘토링을 지원한다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "Joint statement on transition to post-quantum cryptography",
       "service_key": "openai-blog",
       "service_name": "OpenAI Blog",
@@ -19821,19 +19899,6 @@
       "new": false
     },
     {
-      "title": "Our work with the Farm Bureau to support U.S. farmers",
-      "service_key": "google-blog",
-      "service_name": "Google Blog",
-      "href": "./services/google-blog/2026-12-our-work-with-the-farm-bureau-to-support-u-s-farmers-8b61f33c.md",
-      "status": "published",
-      "score": 29.0,
-      "briefed_at": null,
-      "published_at": "2026-12-10",
-      "excerpt": "Google이 미국농업인연맹과 다년간 협력해 2027년 농업 혁신 경진대회 결선 진출팀에 팀당 최대 20만 달러의 Google Cloud 크레딧과 기술 멘토링을 지원한다.",
-      "featured": false,
-      "new": true
-    },
-    {
       "title": "At Holiday Extras, dots get to work before anyone asks",
       "service_key": "openai-blog",
       "service_name": "OpenAI Blog",
@@ -20081,6 +20146,19 @@
       "new": false
     },
     {
+      "title": "Intelligent eyewear is here: 10 ways to get the most out of your frames",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-12-intelligent-eyewear-is-here-10-ways-to-get-the-most-out-of-your-frames-6eb36c86.md",
+      "status": "published",
+      "score": 27.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-10",
+      "excerpt": "Google이 Gemini를 탑재한 스마트 안경의 온라인·매장 판매를 시작했습니다. 70개 이상 언어의 음성 번역과 카메라 기반 질문을 지원하며, 한국에서는 NAVER Maps와 TMap 길안내도 이용할 수 있습니다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "See our intelligent eyewear lineup and pre-order your pair",
       "service_key": "google-blog",
       "service_name": "Google Blog",
@@ -20170,19 +20248,6 @@
       "excerpt": "이번 글은 GitHub 초보자를 위한 Q&amp;A 형식의 안내 글입니다. 제공된 요약에 따르면 자주 묻는 GitHub 관련 질문들에 대한 답을 모아둔 게시물입니다. 피드 기준으로는 저자 Natalie Guevara가 작성했으며 'Developer skills'와 'GitHub for beginners' 태그가 붙어 있…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "Intelligent eyewear is here: 10 ways to get the most out of your frames",
-      "service_key": "google-blog",
-      "service_name": "Google Blog",
-      "href": "./services/google-blog/2026-12-intelligent-eyewear-is-here-10-ways-to-get-the-most-out-of-your-frames-6eb36c86.md",
-      "status": "published",
-      "score": 27.0,
-      "briefed_at": null,
-      "published_at": "2026-12-10",
-      "excerpt": "Google이 Gemini를 탑재한 스마트 안경의 온라인·매장 판매를 시작했습니다. 70개 이상 언어의 음성 번역과 카메라 기반 질문을 지원하며, 한국에서는 NAVER Maps와 TMap 길안내도 이용할 수 있습니다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "What FDE means at OpenAI",
