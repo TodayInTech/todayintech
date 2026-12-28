@@ -5,7 +5,7 @@ sidebar_label: Today in Tech
 
 # Today in Tech
 
-<DateCard value="2026-12-24" label="업데이트" />
+<DateCard value="2026-12-25" label="업데이트" />
 
 ## 추천 글
 

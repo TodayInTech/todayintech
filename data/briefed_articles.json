@@ -17030,6 +17030,36 @@
       "status": "published",
       "briefed_at": "2026-12-28T18:18:34.456950Z",
       "candidate_score": 38.0
+    },
+    "ba7dd503c22ae71f51c8a6dc36149401faa7db772a36790b0532d44e88f3ec8c": {
+      "normalized_url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "title_fingerprint": "backdoor in upstream anacron since dec 2025",
+      "service_key": "hacker-news",
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "article_doc_path": "docs/services/hacker-news/2026-12-backdoor-in-upstream-anacron-since-dec-2025-ba7dd503.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T18:36:38.436218Z",
+      "candidate_score": 69.6
+    },
+    "fd9eeb21f7a3e12f1fad1555eb66eeac5b8bd9b22e88f3e78ba01027ac3f2cd9": {
+      "normalized_url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "title_fingerprint": "jensen huang says nvidia will now be a frontier ai model company",
+      "service_key": "hacker-news",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "article_doc_path": "docs/services/hacker-news/2026-12-jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-fd9eeb21.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T18:36:38.436261Z",
+      "candidate_score": 65.0
+    },
+    "a38c0f5271e5974581d5fd877c4e17045e3869830d0cf202d317b70e6599d6c9": {
+      "normalized_url": "https://news.ycombinator.com/item?id=51039205",
+      "title_fingerprint": "tell hn merry christmas",
+      "service_key": "hacker-news",
+      "title": "Tell HN: Merry Christmas",
+      "article_doc_path": "docs/services/hacker-news/2026-12-tell-hn-merry-christmas-a38c0f52.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T18:36:38.436275Z",
+      "candidate_score": 60.0
     }
   }
 }
