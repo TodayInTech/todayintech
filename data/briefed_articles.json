@@ -16310,6 +16310,106 @@
       "status": "published",
       "briefed_at": "2026-12-28T12:29:02.693749Z",
       "candidate_score": 65.0
+    },
+    "8ab900543df3dcc01ff47d56905f575fb1672db6e76081b75ea2648c9f72086e": {
+      "normalized_url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
+      "title_fingerprint": "how scientists really use ai according to new data",
+      "service_key": "google-blog",
+      "title": "How scientists really use AI, according to new data",
+      "article_doc_path": "docs/services/google-blog/2026-12-how-scientists-really-use-ai-according-to-new-data-8ab90054.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T12:35:30.937210Z",
+      "candidate_score": 36.0
+    },
+    "b0ddd4a0b8bbb833b466fcaddaf7eb77dc732ec78ada0dda984567c8409f6a27": {
+      "normalized_url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
+      "title_fingerprint": "3 things we learned from 60 million ai interactions",
+      "service_key": "google-blog",
+      "title": "3 things we learned from 60 million AI interactions",
+      "article_doc_path": "docs/services/google-blog/2026-12-3-things-we-learned-from-60-million-ai-interactions-b0ddd4a0.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T12:35:30.937245Z",
+      "candidate_score": 35.0
+    },
+    "36f69b9bba569b8009a09041d569d3b45dd778e8f4834ab1f443049e765b8940": {
+      "normalized_url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+      "title_fingerprint": "gpt 6 3 astra is a beast at video creation and 3d modeling",
+      "service_key": "hacker-news",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "article_doc_path": "docs/services/hacker-news/2026-12-gpt-6-3-astra-is-a-beast-at-video-creation-and-3d-modeling-36f69b9b.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T12:35:30.937253Z",
+      "candidate_score": 67.0
+    },
+    "f06994123d4382f1317974d80410d199b5fb5ac3ca7825bb8e04a20246abb7d0": {
+      "normalized_url": "https://jonathannen.com/principles-of-loop-engineering",
+      "title_fingerprint": "principles of loop engineering",
+      "service_key": "hacker-news",
+      "title": "Principles of Loop Engineering",
+      "article_doc_path": "docs/services/hacker-news/2026-12-principles-of-loop-engineering-f0699412.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T12:35:30.937258Z",
+      "candidate_score": 65.0
+    },
+    "501879353eb15e537bdfcf1c1f87477db48ec4ac56c2c8cc715d6ff83a2a122a": {
+      "normalized_url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment",
+      "title_fingerprint": "i got hacked and now treat local security with more care",
+      "service_key": "hacker-news",
+      "title": "I got hacked and now treat local security with more care",
+      "article_doc_path": "docs/services/hacker-news/2026-12-i-got-hacked-and-now-treat-local-security-with-more-care-50187935.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T12:35:30.937263Z",
+      "candidate_score": 65.0
+    },
+    "300e45c3aa4c8ab1fa28521d0bd20f81a6a30ec55d6cfded8e0ecc5ac64cc275": {
+      "normalized_url": "https://gemini.google/overview/agent",
+      "title_fingerprint": "gemini agent",
+      "service_key": "hacker-news",
+      "title": "Gemini Agent",
+      "article_doc_path": "docs/services/hacker-news/2026-12-gemini-agent-300e45c3.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T12:35:30.937267Z",
+      "candidate_score": 65.0
+    },
+    "297804c941d40c1c012f72d70b2a5da4ea9afbf66e2acce5afbdc0f93fcf8ee8": {
+      "normalized_url": "https://openai.com/index/enterprise-ai-in-2027",
+      "title_fingerprint": "ai use is accelerating so is the gap between companies",
+      "service_key": "openai-blog",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "article_doc_path": "docs/services/openai-blog/2026-12-ai-use-is-accelerating-so-is-the-gap-between-companies-297804c9.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T12:35:30.937271Z",
+      "candidate_score": 44.0
+    },
+    "cf43bdf1328935a67eb62f09b147a6ee4728b5f278a5c60ee30c6406fa3d5850": {
+      "normalized_url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "title_fingerprint": "ollive ai keeps agents in check with the decisions api and codex",
+      "service_key": "openai-blog",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "article_doc_path": "docs/services/openai-blog/2026-12-ollive-ai-keeps-agents-in-check-with-the-decisions-api-and-codex-cf43bdf1.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T12:35:30.937274Z",
+      "candidate_score": 41.0
+    },
+    "07658956d3a447949aaa42a85203b590dac7c5815a5bfaf086ad7426a5294f7d": {
+      "normalized_url": "https://openai.com/index/is-insurance-the-answer",
+      "title_fingerprint": "is insurance the answer",
+      "service_key": "openai-blog",
+      "title": "Is insurance the answer?",
+      "article_doc_path": "docs/services/openai-blog/2026-12-is-insurance-the-answer-07658956.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T12:35:30.937278Z",
+      "candidate_score": 40.0
+    },
+    "062ab09e0119b326dbd6b47a0a2cfe800aa96f0d55912f45376c9dc2a8543813": {
+      "normalized_url": "https://openai.com/index/preserving-human-understanding",
+      "title_fingerprint": "preserving human understanding in the age of superintelligence",
+      "service_key": "openai-blog",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "article_doc_path": "docs/services/openai-blog/2026-12-preserving-human-understanding-in-the-age-of-superintelligence-062ab09e.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T12:35:30.937281Z",
+      "candidate_score": 36.0
     }
   }
 }

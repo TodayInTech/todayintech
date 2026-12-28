@@ -1,5 +1,5 @@
 {
-  "generated_for": "2026-12-14",
+  "generated_for": "2026-12-15",
   "services": {
     "anthropic-blog": "Anthropic Blog",
     "github-blog": "GitHub Blog",
@@ -295,6 +295,19 @@
       "new": false
     },
     {
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-linux-for-m4-macs-with-vulkan-1-4-m5-launch-imminent-gravity-linux-relea-79bfbf87.md",
+      "status": "published",
+      "score": 70.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-13",
+      "excerpt": "Gravity Linux가 M4 계열 맥과 맥북 네오용 알파를 출시하고 Vulkan 1.4 기반 게임 지원을 추가했다. 일부 기기는 테스트되지 않았으며, M5 맥북 에어용 알파는 macOS 27.3 출시 이후로 예정돼 있다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "Ask HN: I'm burned out",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -475,19 +488,6 @@
       "excerpt": "Meta Superintelligence Labs가 발표한 Muse Spark 1.1은 에이전트형 작업을 겨냥한 멀티모달 추론 모델로, 이전 버전 대비 툴 사용·컴퓨터 제어·코딩·멀티모달 이해에서 주요 개선을 이뤘다고 소개된다. 본문은 Muse Spark 1.1이 에이전트로서 복수의 서브에이전트를 병렬 조율해 지연시간을…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-      "service_key": "hacker-news",
-      "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-linux-for-m4-macs-with-vulkan-1-4-m5-launch-imminent-gravity-linux-relea-79bfbf87.md",
-      "status": "published",
-      "score": 70.0,
-      "briefed_at": null,
-      "published_at": "2026-12-13",
-      "excerpt": "Gravity Linux가 M4 계열 맥과 맥북 네오용 알파를 출시하고 Vulkan 1.4 기반 게임 지원을 추가했다. 일부 기기는 테스트되지 않았으며, M5 맥북 에어용 알파는 macOS 27.3 출시 이후로 예정돼 있다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
@@ -1127,6 +1127,19 @@
       "new": false
     },
     {
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-gpt-6-3-astra-is-a-beast-at-video-creation-and-3d-modeling-36f69b9b.md",
+      "status": "published",
+      "score": 67.0,
+      "briefed_at": null,
+      "published_at": "2026-12-15",
+      "excerpt": "Simon Willison이 GPT-6.3 Astra Ultra로 정지 이미지와 생성 코드를 조합해 30초 애니메이션을 만들었다. Blender를 이용한 3D 실험에서는 정지 화면과 달리 움직임에 한계도 드러났다.",
+      "featured": false,
+      "new": true
+    },
+    {
       "title": "The classifiers Anthropic puts in front of Fable are too zealous",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -1669,6 +1682,19 @@
       "briefed_at": "2026-06-29",
       "published_at": "2026-06-29",
       "excerpt": "인터넷이 강력한 소통 도구임에도 불구하고 그 기반 인프라가 사용자 데이터 수집과 주의력 착취로 활용돼 왔다는 문제의식에서 출발한다는 점을 Human-Centered Computing Foundation(HCCF)이 제기한다. HCCF는 웹을 위한 대안적 아키텍처를 만들겠다는 비전을 제시하며, 인간 중심적 기술 원칙을 전…",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "Opus and Sonnet keep breaking written rules in skills",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-opus-and-sonnet-keep-breaking-written-rules-in-skills-b6fd21b0.md",
+      "status": "published",
+      "score": 65.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-13",
+      "excerpt": "코딩 에이전트에 Superpowers를 적용한 실험에서 세 모델 중 두 모델의 이슈 해결률이 낮아지고 비용은 모두 증가했다. 별도 운영 사례에서는 문서화된 규칙 위반이 반복돼 스크립트 기반 검증이 활용됐다.",
       "featured": false,
       "new": false
     },
@@ -3311,15 +3337,41 @@
       "new": false
     },
     {
-      "title": "Opus and Sonnet keep breaking written rules in skills",
+      "title": "Principles of Loop Engineering",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-opus-and-sonnet-keep-breaking-written-rules-in-skills-b6fd21b0.md",
+      "href": "./services/hacker-news/2026-12-principles-of-loop-engineering-f0699412.md",
       "status": "published",
       "score": 65.0,
       "briefed_at": null,
-      "published_at": "2026-12-13",
-      "excerpt": "코딩 에이전트에 Superpowers를 적용한 실험에서 세 모델 중 두 모델의 이슈 해결률이 낮아지고 비용은 모두 증가했다. 별도 운영 사례에서는 문서화된 규칙 위반이 반복돼 스크립트 기반 검증이 활용됐다.",
+      "published_at": "2026-12-15",
+      "excerpt": "AI 에이전트가 변경·평가·수정을 반복하도록 만드는 루프 엔지니어링 원칙이 소개됐다. PR 대기열 제한과 독립적인 검토, 빠른 피드백 및 수동 중단 장치로 자율 작업의 위험을 관리하는 방식이다.",
+      "featured": false,
+      "new": true
+    },
+    {
+      "title": "I got hacked and now treat local security with more care",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-i-got-hacked-and-now-treat-local-security-with-more-care-50187935.md",
+      "status": "published",
+      "score": 65.0,
+      "briefed_at": null,
+      "published_at": "2026-12-14",
+      "excerpt": "한 개발자가 OpenAI API 키 악용으로 40달러를 청구받은 뒤 로컬 비밀정보 관리와 코딩 에이전트 권한을 재정비했다. 에이전트의 .env 파일 접근이 유출 경로일 가능성을 제기했지만 입증되지는 않았다.",
+      "featured": false,
+      "new": true
+    },
+    {
+      "title": "Gemini Agent",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-gemini-agent-300e45c3.md",
+      "status": "published",
+      "score": 65.0,
+      "briefed_at": null,
+      "published_at": "2026-12-14",
+      "excerpt": "Google이 하나의 대화에서 여러 백그라운드 작업을 처리하는 Gemini 에이전트를 한국 등 4개국에 무료로 출시하고 있습니다. 메일 발송과 일정 수정, 예약·결제 전에는 사용자 확인을 받습니다.",
       "featured": false,
       "new": true
     },
@@ -11137,6 +11189,19 @@
       "new": false
     },
     {
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-12-ai-use-is-accelerating-so-is-the-gap-between-companies-297804c9.md",
+      "status": "published",
+      "score": 44.0,
+      "briefed_at": null,
+      "published_at": "2026-12-15",
+      "excerpt": "OpenAI에 따르면 기업의 AI 사용량이 증가한 가운데 상위 10% 기업과 중위 기업의 활성 사용자당 출력 토큰 격차는 2026년 5월 4.9배에서 11월 8.1배로 벌어졌습니다. 에이전트 제품은 기업 출력 토큰의 76%를 차지했습니다.",
+      "featured": false,
+      "new": true
+    },
+    {
       "title": "Introducing GPT‑6.3 Astra",
       "service_key": "openai-blog",
       "service_name": "OpenAI Blog",
@@ -12697,6 +12762,19 @@
       "new": false
     },
     {
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-12-ollive-ai-keeps-agents-in-check-with-the-decisions-api-and-codex-cf43bdf1.md",
+      "status": "published",
+      "score": 41.0,
+      "briefed_at": null,
+      "published_at": "2026-12-14",
+      "excerpt": "Ollive AI가 Decisions API로 AI 에이전트의 대화를 계약·규제 요건과 대조하고, Codex로 지적된 문제의 수정을 시험하는 사례를 공개했다. 의료 시연에서는 본인 확인 전 회원 ID를 공개한 순서 문제가 적발됐다.",
+      "featured": false,
+      "new": true
+    },
+    {
       "title": "Try your Google AI Ultra plan in eligible coding agents",
       "service_key": "google-blog",
       "service_name": "Google Blog",
@@ -13189,6 +13267,19 @@
       "excerpt": "피드 기준으로는 Anthropic이 Claude Fable 5와 Claude Mythos 5를 발표했습니다. Claude Fable 5는 ‘Mythos‑class’ 모델로 일반 사용에 맞게 안전하게 설계되었다고 요약되어 있습니다. 제공된 정보만 보면 출시 사실과 안전성 강조가 핵심입니다. 기술적 세부사항이나 배포 방식…",
       "featured": false,
       "new": false
+    },
+    {
+      "title": "Is insurance the answer?",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-12-is-insurance-the-answer-07658956.md",
+      "status": "published",
+      "score": 40.0,
+      "briefed_at": null,
+      "published_at": "2026-12-14",
+      "excerpt": "Dean Ball이 연구소 내부에서 사용하는 프런티어 AI 에이전트의 통제 상실 위험을 보험으로 관리하자고 제안했다. 보험사가 독립 평가를 활용해 위험과 보험료를 판단하는 구상으로, OpenAI의 공식 입장은 아니다.",
+      "featured": false,
+      "new": true
     },
     {
       "title": "Investing in San Francisco",
@@ -16896,6 +16987,32 @@
       "new": false
     },
     {
+      "title": "How scientists really use AI, according to new data",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-12-how-scientists-really-use-ai-according-to-new-data-8ab90054.md",
+      "status": "published",
+      "score": 36.0,
+      "briefed_at": null,
+      "published_at": "2026-12-15",
+      "excerpt": "Google과 Google DeepMind, MIT FutureTech의 연구에 따르면 AI를 사용하는 과학자들은 주당 평균 8시간을 절약한다고 답했다. 범용 에이전트와 전문 도구를 함께 쓰는 사례가 나타나는 한편, 실험과 결과 검증은 주요 병목으로 남았다.",
+      "featured": false,
+      "new": true
+    },
+    {
+      "title": "Preserving human understanding in the age of superintelligence",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-12-preserving-human-understanding-in-the-age-of-superintelligence-062ab09e.md",
+      "status": "published",
+      "score": 36.0,
+      "briefed_at": null,
+      "published_at": "2026-12-14",
+      "excerpt": "OpenAI가 인간의 평가와 채택 결정 없이 AI가 차세대 모델을 개발하는 완전한 재귀적 자기개선을 추진하지 않겠다고 밝혔습니다. AI 연구에 대한 인간의 이해와 감독을 유지하기 위한 연구·평가 방향도 제시했습니다.",
+      "featured": false,
+      "new": true
+    },
+    {
       "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
       "service_key": "openai-blog",
       "service_name": "OpenAI Blog",
@@ -17728,6 +17845,32 @@
       "new": false
     },
     {
+      "title": "3 things we learned from 60 million AI interactions",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-12-3-things-we-learned-from-60-million-ai-interactions-b0ddd4a0.md",
+      "status": "published",
+      "score": 35.0,
+      "briefed_at": null,
+      "published_at": "2026-12-15",
+      "excerpt": "Google이 Gemini와 검색 AI Mode 등의 상호작용 6천만 건을 분석한 결과, AI 사용은 다양한 직업으로 확산됐지만 국가별 보급률 격차는 여전히 컸다. 전 세계 18~34세의 이용률은 45~64세의 두 배였다.",
+      "featured": false,
+      "new": true
+    },
+    {
+      "title": "10 years of showing our work in health and AI",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-12-10-years-of-showing-our-work-in-health-and-ai-5543a982.md",
+      "status": "published",
+      "score": 34.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-11",
+      "excerpt": "Google이 의료 AI 연구 10년을 돌아보며 단일 질환 탐지에서 범용·다중모달 모델로 확장된 흐름을 정리했다. 정적 벤치마크와 모의 진료, 실제 환자 진료의 검증 결과를 구분해야 한다고 강조했다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "Accurate, robust transcription for real-world audio",
       "service_key": "google-blog",
       "service_name": "Google Blog",
@@ -18090,19 +18233,6 @@
       "excerpt": "앤트로픽이 'Claude Corps'라는 전국 펠로우십 프로그램을 발표했습니다. 피드 기준으로는 초기 경력자들을 대상으로 AI 혜택을 미국 전역의 커뮤니티로 확장하는 데 관심 있는 사람들을 지원하는 프로그램이라고 소개합니다. 세부 사항(선발 인원, 지원 자격, 기간, 자금 지원 등)은 피드 기준으로는 제공되지 않았습니다…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "10 years of showing our work in health and AI",
-      "service_key": "google-blog",
-      "service_name": "Google Blog",
-      "href": "./services/google-blog/2026-12-10-years-of-showing-our-work-in-health-and-ai-5543a982.md",
-      "status": "published",
-      "score": 34.0,
-      "briefed_at": null,
-      "published_at": "2026-12-11",
-      "excerpt": "Google이 의료 AI 연구 10년을 돌아보며 단일 질환 탐지에서 범용·다중모달 모델로 확장된 흐름을 정리했다. 정적 벤치마크와 모의 진료, 실제 환자 진료의 검증 결과를 구분해야 한다고 강조했다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
