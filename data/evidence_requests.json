@@ -7211,5 +7211,117 @@
     "recovered_at": null,
     "extraction_method": null,
     "token_count": 0
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video": {
+    "candidate": {
+      "candidate_id": "google-blog:c9b9055a5b4c9d15",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "article": {
+        "source": "Google Blog",
+        "title": "Here’s how we help cities time traffic lights to cut emissions.",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video/",
+        "published_at": "2026-12-17T17:00:00Z",
+        "collected_at": "2026-12-18T01:11:04.858979Z",
+        "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/ASK_TRAFFIC_Thumb.max-600x600.format-webp.webp\" />In a new episode of our “Ask a Scientist” video series, Google Research software engineer Shai Ferster explains how our Green Light initiative helps cities time their tr…",
+        "authors": [],
+        "tags": [
+          "Google Research",
+          "Ask a Scientist"
+        ],
+        "metadata": {
+          "rss_rank": 1
+        }
+      },
+      "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video",
+      "url_hash": "c9b9055a5b4c9d154877fe302a14e235bea1d4e9dcb4e65ec781ac323f447cf8",
+      "title_fingerprint": "here s how we help cities time traffic lights to cut emissions",
+      "feed_summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/ASK_TRAFFIC_Thumb.max-600x600.format-webp.webp\" />In a new episode of our “Ask a Scientist” video series, Google Research software engineer Shai Ferster explains how our Green Light initiative helps cities time their tr…",
+      "suggested_doc_key": "2026-12-here-s-how-we-help-cities-time-traffic-lights-to-cut-emissions-c9b9055a",
+      "suggested_article_path": "docs/services/google-blog/2026-12-here-s-how-we-help-cities-time-traffic-lights-to-cut-emissions-c9b9055a.md",
+      "candidate_score": 41.0,
+      "ranking_signals": {
+        "source_priority": 7,
+        "age_days": 0,
+        "freshness_score": 20.0,
+        "high_signal_count": 1,
+        "low_signal_count": 0,
+        "hn_points_score": null,
+        "hn_comments_score": null,
+        "rss_rank_score": 9.0
+      },
+      "ranking_reasons_ko": [
+        "서비스 기본 가중치 7점을 적용했습니다.",
+        "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+        "중요 키워드 1개를 감지해 가산했습니다.",
+        "RSS 순위 1위를 우선순위 신호로 반영했습니다."
+      ],
+      "excluded_reason": null
+    },
+    "status": "pending",
+    "attempts": 0,
+    "next_attempt_at": "2026-12-19T01:11:10.025000Z",
+    "last_failure": "thin_content",
+    "recovered_at": null,
+    "extraction_method": null,
+    "token_count": 0
+  },
+  "https://nvd.nist.gov/vuln/detail/cve-2026-127227": {
+    "candidate": {
+      "candidate_id": "hacker-news:2ea3de41600aa857",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "article": {
+        "source": "Hacker News",
+        "title": "Keycloak authentication bypass/account takeover vulnerability",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+        "published_at": "2026-12-17T20:44:55Z",
+        "collected_at": "2026-12-18T01:11:04.394764Z",
+        "summary": "<p><a href=\"https://cert.europa.eu/publications/security-advisories/2026-029\" rel=\"nofollow\">https://cert.europa.eu/publications/security-advisories/2026...</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50942394\">https://news.ycombinator.com/item?id=50942394</a></p>\n<p>Points: 258</p>\n<p># Comments: 62</p>",
+        "authors": [
+          "mahmoudimus"
+        ],
+        "tags": [],
+        "metadata": {
+          "rss_rank": 7,
+          "hn_points": 258,
+          "hn_comments": 62,
+          "hn_comments_url": "https://news.ycombinator.com/item?id=50942394"
+        }
+      },
+      "normalized_url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "url_hash": "2ea3de41600aa85702b35f28e15627f28bbaa5956bea4f93caac386e908e4729",
+      "title_fingerprint": "keycloak authentication bypass account takeover vulnerability",
+      "feed_summary": "<p><a href=\"https://cert.europa.eu/publications/security-advisories/2026-029\" rel=\"nofollow\">https://cert.europa.eu/publications/security-advisories/2026...</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50942394\">https://news.ycombinator.com/item?id=50942394</a></p>\n<p>Points: 258</p>\n<p># Comments: 62</p>",
+      "suggested_doc_key": "2026-12-keycloak-authentication-bypass-account-takeover-vulnerability-2ea3de41",
+      "suggested_article_path": "docs/services/hacker-news/2026-12-keycloak-authentication-bypass-account-takeover-vulnerability-2ea3de41.md",
+      "candidate_score": 70.4,
+      "ranking_signals": {
+        "source_priority": 5,
+        "age_days": 0,
+        "freshness_score": 20.0,
+        "high_signal_count": 2,
+        "low_signal_count": 0,
+        "hn_points_score": 20.0,
+        "hn_comments_score": 12.4,
+        "rss_rank_score": 3.0
+      },
+      "ranking_reasons_ko": [
+        "서비스 기본 가중치 5점을 적용했습니다.",
+        "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+        "중요 키워드 2개를 감지해 가산했습니다.",
+        "Hacker News 점수 258점을 반응 신호로 반영했습니다.",
+        "Hacker News 댓글 62개를 토론 신호로 반영했습니다.",
+        "RSS 순위 7위를 우선순위 신호로 반영했습니다."
+      ],
+      "excluded_reason": null
+    },
+    "status": "pending",
+    "attempts": 0,
+    "next_attempt_at": "2026-12-19T01:11:10.025000Z",
+    "last_failure": "extraction_failed",
+    "recovered_at": null,
+    "extraction_method": null,
+    "token_count": 0
   }
 }

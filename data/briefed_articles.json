@@ -16590,6 +16590,76 @@
       "status": "published",
       "briefed_at": "2026-12-28T13:27:57.240677Z",
       "candidate_score": 43.0
+    },
+    "9cbec51ba202a55e26356e5dbc50e6db7504feb4f76bfbb4104aabe61d320022": {
+      "normalized_url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+      "title_fingerprint": "how github copilot fusion picks a model and other questions from github copilot day",
+      "service_key": "github-blog",
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "article_doc_path": "docs/services/github-blog/2026-12-how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-9cbec51b.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T16:32:26.828399Z",
+      "candidate_score": 42.0
+    },
+    "11371d5175f359ec60c71f7bfe57465d248497d8967567678288befee9951657": {
+      "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience",
+      "title_fingerprint": "here s how we re helping communities and public health teams with outbreak resilience",
+      "service_key": "google-blog",
+      "title": "Here’s how we're helping communities and public health teams with Outbreak Resilience.",
+      "article_doc_path": "docs/services/google-blog/2026-12-here-s-how-we-re-helping-communities-and-public-health-teams-with-outbre-11371d51.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T16:32:26.828434Z",
+      "candidate_score": 38.0
+    },
+    "d17bd20c43cb31883adb0e65e40de6487f8fbac4b63675c16dedcc3dcf95ad44": {
+      "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction",
+      "title_fingerprint": "inside our project to curb stop and go traffic",
+      "service_key": "google-blog",
+      "title": "Inside our project to curb stop-and-go traffic",
+      "article_doc_path": "docs/services/google-blog/2026-12-inside-our-project-to-curb-stop-and-go-traffic-d17bd20c.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T16:32:26.828444Z",
+      "candidate_score": 35.0
+    },
+    "8cb6b6a4d1d1c7e3368350ab604c8ca4a4121ca0d877a17ccdd8ada8a9045b9b": {
+      "normalized_url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+      "title_fingerprint": "cve 2026 128988 php shell escaping bypass legacy charsets command injection",
+      "service_key": "hacker-news",
+      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+      "article_doc_path": "docs/services/hacker-news/2026-12-cve-2026-128988-php-shell-escaping-bypass-legacy-charsets-command-inject-8cb6b6a4.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T16:32:26.828451Z",
+      "candidate_score": 70.0
+    },
+    "293e9cf8213772efeeceba0c7ac1c5b28b7452cad6628eef63f351981240a559": {
+      "normalized_url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "title_fingerprint": "1password autofill leaked name email and partial card numbers",
+      "service_key": "hacker-news",
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "article_doc_path": "docs/services/hacker-news/2026-12-1password-autofill-leaked-name-email-and-partial-card-numbers-293e9cf8.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T16:32:26.828456Z",
+      "candidate_score": 65.0
+    },
+    "de8f6d27aee50bd0caecfc7903402e0b58396609d13baf061cbc46fa063613cc": {
+      "normalized_url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "title_fingerprint": "bill c 22 s passage is a generational mistake",
+      "service_key": "hacker-news",
+      "title": "Bill C-22's passage is a generational mistake",
+      "article_doc_path": "docs/services/hacker-news/2026-12-bill-c-22-s-passage-is-a-generational-mistake-de8f6d27.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T16:32:26.828462Z",
+      "candidate_score": 65.0
+    },
+    "87588e29dd0215bb95082882e8f8943e5b40f01da21185517c89413cbfd11bd9": {
+      "normalized_url": "https://openai.com/index/global-post-election-report",
+      "title_fingerprint": "global post election report",
+      "service_key": "openai-blog",
+      "title": "Global post-election report",
+      "article_doc_path": "docs/services/openai-blog/2026-12-global-post-election-report-87588e29.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T16:32:26.828467Z",
+      "candidate_score": 39.0
     }
   }
 }

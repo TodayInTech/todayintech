@@ -1,5 +1,5 @@
 {
-  "generated_for": "2026-12-17",
+  "generated_for": "2026-12-18",
   "services": {
     "anthropic-blog": "Anthropic Blog",
     "github-blog": "GitHub Blog",
@@ -501,6 +501,19 @@
       "excerpt": "Meta Superintelligence Labs가 발표한 Muse Spark 1.1은 에이전트형 작업을 겨냥한 멀티모달 추론 모델로, 이전 버전 대비 툴 사용·컴퓨터 제어·코딩·멀티모달 이해에서 주요 개선을 이뤘다고 소개된다. 본문은 Muse Spark 1.1이 에이전트로서 복수의 서브에이전트를 병렬 조율해 지연시간을…",
       "featured": false,
       "new": false
+    },
+    {
+      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-cve-2026-128988-php-shell-escaping-bypass-legacy-charsets-command-inject-8cb6b6a4.md",
+      "status": "published",
+      "score": 70.0,
+      "briefed_at": null,
+      "published_at": "2026-12-17",
+      "excerpt": "PHP에서 레거시 문자셋과 셸의 인코딩 해석이 맞물리면 이스케이프된 입력으로 임의 명령이 실행될 수 있는 취약점 CVE-2026-128988이 공개됐습니다. mail()과 셸 명령을 사용하는 애플리케이션은 로케일과 입력 경로를 점검해야 합니다.",
+      "featured": false,
+      "new": true
     },
     {
       "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
@@ -1270,6 +1283,19 @@
       "new": false
     },
     {
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-gemini-live-1-and-gemini-live-duplex-1-aca19848.md",
+      "status": "published",
+      "score": 66.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-16",
+      "excerpt": "Google이 실시간 대화 모델 Gemini Live 1과 음성·영상을 동시에 처리하는 Gemini Live Duplex 1을 공개했다. 두 모델은 Live Interactions API로 제공되며, 캐시된 입력 토큰에 95% 할인이 적용된다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "After the Lead Detonation in Iowa",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -1593,19 +1619,6 @@
       "excerpt": "피드 기준으로는 덴마크의 프라이버시 활동가 Lars Andersen이 경찰에 의해 급습되었다는 트윗이 유통되었고, 해당 소식이 Hacker News에서 활발히 공유되어 많은 토론을 촉발하고 있습니다. 제공된 정보는 트윗 원문 링크와 HN 토론 스레드 포인터, 2026-06-22 게시 시점, 그리고 HN 포인트(240)와…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "service_key": "hacker-news",
-      "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-gemini-live-1-and-gemini-live-duplex-1-aca19848.md",
-      "status": "published",
-      "score": 66.0,
-      "briefed_at": null,
-      "published_at": "2026-12-16",
-      "excerpt": "Google이 실시간 대화 모델 Gemini Live 1과 음성·영상을 동시에 처리하는 Gemini Live Duplex 1을 공개했다. 두 모델은 Live Interactions API로 제공되며, 캐시된 입력 토큰에 95% 할인이 적용된다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "Tencent Releases and Open-Sources Tencent Hy4 Preview",
@@ -3415,6 +3428,45 @@
       "new": false
     },
     {
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-1password-autofill-leaked-name-email-and-partial-card-numbers-293e9cf8.md",
+      "status": "published",
+      "score": 65.0,
+      "briefed_at": null,
+      "published_at": "2026-12-17",
+      "excerpt": "1Password 자동완성 메뉴의 크기를 이용해 저장된 이름과 이메일, 카드번호 일부를 알아낼 수 있다는 연구 결과가 나왔다. 이름과 카드번호 노출은 수정됐지만 이메일은 기본 설정에서 여전히 노출된다.",
+      "featured": false,
+      "new": true
+    },
+    {
+      "title": "Bill C-22's passage is a generational mistake",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-bill-c-22-s-passage-is-a-generational-mistake-de8f6d27.md",
+      "status": "published",
+      "score": 65.0,
+      "briefed_at": null,
+      "published_at": "2026-12-17",
+      "excerpt": "캐나다 하원이 디지털 서비스 제공자에 대한 비밀 명령과 메타데이터 보존 권한을 담은 C-22 법안을 통과시켰습니다. OpenMedia에 따르면 암호화 약화 명령을 명시적으로 금지하는 상원 수정안은 받아들여지지 않았으며, 법안은 상원으로 돌아갔습니다.",
+      "featured": false,
+      "new": true
+    },
+    {
+      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-redis-confirms-breach-8-4-mb-of-backups-from-26-customer-databases-taken-1b120732.md",
+      "status": "published",
+      "score": 64.8,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-16",
+      "excerpt": "Redis가 개발 시스템 침해로 고객 데이터베이스 26개의 백업 8.4MB가 유출됐다고 밝혔습니다. packages.redis.io 사용자는 다음 설치나 업데이트 전에 교체된 서명 키를 설정해야 합니다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "Genie 4 is now available",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -3491,19 +3543,6 @@
       "excerpt": "작성자는 13년째 NameCheap 고객으로, 자신 명의(이름·주소·전화)로 등록해 관리하던 동아리 .com 도메인에서 발생한 계정 탈취 사례를 설명한다. 리더 교체 과정에서 새 리더가 도메인의 호스팅사가 NameCheap임을 확인하고 비밀번호 초기화를 시도했고, 작성자는 비밀번호 재설정 이메일을 받고 즉시 “내가 요청…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
-      "service_key": "hacker-news",
-      "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-redis-confirms-breach-8-4-mb-of-backups-from-26-customer-databases-taken-1b120732.md",
-      "status": "published",
-      "score": 64.8,
-      "briefed_at": null,
-      "published_at": "2026-12-16",
-      "excerpt": "Redis가 개발 시스템 침해로 고객 데이터베이스 26개의 백업 8.4MB가 유출됐다고 밝혔습니다. packages.redis.io 사용자는 다음 설치나 업데이트 전에 교체된 서명 키를 설정해야 합니다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "Apple Watch Series 12",
@@ -11267,6 +11306,19 @@
       "new": false
     },
     {
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-12-how-deutsche-telekom-turns-conversation-into-connection-b9e09e74.md",
+      "status": "published",
+      "score": 43.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-16",
+      "excerpt": "도이체텔레콤이 OpenAI 모델을 통신망에 통합해 별도 앱이나 스마트폰 없이 이용할 수 있는 실시간 통화 번역 서비스를 출시했다. 개발팀은 Codex로 시험용 프로토타입을 빠르게 만들고 번역 범위를 벗어나는 모델 동작도 점검했다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "Dynamic Weird Machine Programming",
       "service_key": "openai-blog",
       "service_name": "OpenAI Blog",
@@ -11603,19 +11655,6 @@
       "excerpt": "피드 기준으로는 OpenAI가 2026-06-14자 공지로 ‘OpenAI Partner Network’를 출범하고 1억5천만 달러를 투자한다고 전합니다. 이 네트워크는 전 세계 파트너들이 기업용 AI의 채택, 배포, 전환을 가속화하도록 지원하기 위한 목적이라고 요약됩니다. 제공된 정보만 보면 대규모 자금 투입을 통한 파…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "service_key": "openai-blog",
-      "service_name": "OpenAI Blog",
-      "href": "./services/openai-blog/2026-12-how-deutsche-telekom-turns-conversation-into-connection-b9e09e74.md",
-      "status": "published",
-      "score": 43.0,
-      "briefed_at": null,
-      "published_at": "2026-12-16",
-      "excerpt": "도이체텔레콤이 OpenAI 모델을 통신망에 통합해 별도 앱이나 스마트폰 없이 이용할 수 있는 실시간 통화 번역 서비스를 출시했다. 개발팀은 Codex로 시험용 프로토타입을 빠르게 만들고 번역 범위를 벗어나는 모델 동작도 점검했다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
@@ -12346,6 +12385,19 @@
       "new": false
     },
     {
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "href": "./services/github-blog/2026-12-how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-9cbec51b.md",
+      "status": "published",
+      "score": 42.0,
+      "briefed_at": null,
+      "published_at": "2026-12-17",
+      "excerpt": "GitHub가 Copilot Fusion의 작업별 모델 선택 방식과 과금 구조를 설명하고, 코드 리뷰의 Adaptive 노력 수준과 클라우드 에이전트 관리 기능을 소개했습니다.",
+      "featured": false,
+      "new": true
+    },
+    {
       "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
       "service_key": "openai-blog",
       "service_name": "OpenAI Blog",
@@ -12879,6 +12931,19 @@
       "new": false
     },
     {
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "service_key": "anthropic-blog",
+      "service_name": "Anthropic Blog",
+      "href": "./services/anthropic-blog/2026-12-advancing-the-model-hardware-standard-with-arm-cf141fdc.md",
+      "status": "published",
+      "score": 40.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-16",
+      "excerpt": "Anthropic이 Arm, HHMI Janelia와 함께 AI 에이전트의 물리 장비 제어 규격인 MHS를 센서와 로봇 등으로 확대하고 있다. 네트워크상 다수 장비 제어와 저전력 기기 지원을 추진하며 표준의 오픈소스화도 준비 중이다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "Is insurance the answer?",
       "service_key": "openai-blog",
       "service_name": "OpenAI Blog",
@@ -13384,19 +13449,6 @@
       "excerpt": "피드 기준으로는 Anthropic이 Claude Fable 5와 Claude Mythos 5를 발표했습니다. Claude Fable 5는 ‘Mythos‑class’ 모델로 일반 사용에 맞게 안전하게 설계되었다고 요약되어 있습니다. 제공된 정보만 보면 출시 사실과 안전성 강조가 핵심입니다. 기술적 세부사항이나 배포 방식…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "Advancing the Model Hardware Standard with Arm",
-      "service_key": "anthropic-blog",
-      "service_name": "Anthropic Blog",
-      "href": "./services/anthropic-blog/2026-12-advancing-the-model-hardware-standard-with-arm-cf141fdc.md",
-      "status": "published",
-      "score": 40.0,
-      "briefed_at": null,
-      "published_at": "2026-12-16",
-      "excerpt": "Anthropic이 Arm, HHMI Janelia와 함께 AI 에이전트의 물리 장비 제어 규격인 MHS를 센서와 로봇 등으로 확대하고 있다. 네트워크상 다수 장비 제어와 저전력 기기 지원을 추진하며 표준의 오픈소스화도 준비 중이다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "The judgement bubble",
@@ -14426,6 +14478,19 @@
       "new": false
     },
     {
+      "title": "Global post-election report",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-12-global-post-election-report-87588e29.md",
+      "status": "published",
+      "score": 39.0,
+      "briefed_at": null,
+      "published_at": "2026-12-17",
+      "excerpt": "OpenAI가 2026년 선거 대응 보고서에서 검증된 투표 정보 제공과 생성 미디어 표시, 선거 개입 시도 탐지 결과를 공개했다. 전 세계적으로 관련 악용 시도에 따른 계정 정지는 약 1만 건이었다.",
+      "featured": false,
+      "new": true
+    },
+    {
       "title": "Honoring human rights defenders",
       "service_key": "openai-blog",
       "service_name": "OpenAI Blog",
@@ -15046,6 +15111,45 @@
       "briefed_at": "2026-06-13",
       "published_at": "2026-06-11",
       "excerpt": "피드 기준으로는 OpenAI가 Ona를 인수할 계획이라고 발표했습니다. 인수 목적은 Codex를 보강해 보안되고 지속적인 클라우드 환경을 제공하는 것으로 보입니다. 제공된 정보만 보면 이 변화는 장기 실행형 AI 에이전트를 기업 워크플로에 통합하는 것을 목표로 합니다. 구체적인 조건이나 일정은 피드에 포함되어 있지 않습…",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "Here’s how we're helping communities and public health teams with Outbreak Resilience.",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-12-here-s-how-we-re-helping-communities-and-public-health-teams-with-outbre-11371d51.md",
+      "status": "published",
+      "score": 38.0,
+      "briefed_at": null,
+      "published_at": "2026-12-16",
+      "excerpt": "Google이 지리공간 예측 정보를 활용해 감염병 위협에 대한 조기 대응을 지원하는 Outbreak Resilience를 발표했다. 초기 접근 파트너들은 말라위와 브라질, 콩고민주공화국에서 지역 보건 기록과 결합해 활용하고 있다.",
+      "featured": false,
+      "new": true
+    },
+    {
+      "title": "Gemini Decision 2: A frontier decision model",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-12-gemini-decision-2-a-frontier-decision-model-c876e3b0.md",
+      "status": "published",
+      "score": 37.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-15",
+      "excerpt": "Google이 텍스트·영상·음성 등을 입력받아 여러 판단을 한 번에 반환하는 Gemini Decision 2를 출시했다. 전작보다 빠르고 긴 맥락과 멀티모달 평가 정확도가 개선됐으며, API 입력 요금은 100만 토큰당 0.10달러다.",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "href": "./services/github-blog/2026-12-how-to-use-evals-to-make-github-copilot-more-effective-59bc889e.md",
+      "status": "published",
+      "score": 37.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-16",
+      "excerpt": "GitHub가 Copilot Evals로 스킬의 테스트 사례와 채점 기준을 만들고, 실패를 수정하며 모델별 품질과 비용을 비교하는 방법을 안내했습니다. 반복 실행과 채점 기준 검토를 통해 일회성 통과에 의존하지 않는 평가를 강조합니다.",
       "featured": false,
       "new": false
     },
@@ -15984,32 +16088,6 @@
       "excerpt": "제공된 메타데이터에 따르면 GitHub는 Copilot CLI의 위임(delegation) 결정을 더 선택적으로 만들기 위한 개선을 발표했습니다. 피드 기준으로는 오케스트레이션 향상, 핸드오프 감소, 더 빠른 진행을 목표로 했고 새 설정(토글)은 추가하지 않았다고 요약됩니다. 해당 내용은 GitHub Copilot 사용…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "How to use evals to make GitHub Copilot more effective",
-      "service_key": "github-blog",
-      "service_name": "GitHub Blog",
-      "href": "./services/github-blog/2026-12-how-to-use-evals-to-make-github-copilot-more-effective-59bc889e.md",
-      "status": "published",
-      "score": 37.0,
-      "briefed_at": null,
-      "published_at": "2026-12-16",
-      "excerpt": "GitHub가 Copilot Evals로 스킬의 테스트 사례와 채점 기준을 만들고, 실패를 수정하며 모델별 품질과 비용을 비교하는 방법을 안내했습니다. 반복 실행과 채점 기준 검토를 통해 일회성 통과에 의존하지 않는 평가를 강조합니다.",
-      "featured": false,
-      "new": true
-    },
-    {
-      "title": "Gemini Decision 2: A frontier decision model",
-      "service_key": "google-blog",
-      "service_name": "Google Blog",
-      "href": "./services/google-blog/2026-12-gemini-decision-2-a-frontier-decision-model-c876e3b0.md",
-      "status": "published",
-      "score": 37.0,
-      "briefed_at": null,
-      "published_at": "2026-12-15",
-      "excerpt": "Google이 텍스트·영상·음성 등을 입력받아 여러 판단을 한 번에 반환하는 Gemini Decision 2를 출시했다. 전작보다 빠르고 긴 맥락과 멀티모달 평가 정확도가 개선됐으며, API 입력 요금은 100만 토큰당 0.10달러다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "Preserving human understanding in the age of superintelligence",
@@ -18014,6 +18092,32 @@
       "new": false
     },
     {
+      "title": "Inside our project to curb stop-and-go traffic",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-12-inside-our-project-to-curb-stop-and-go-traffic-d17bd20c.md",
+      "status": "published",
+      "score": 35.0,
+      "briefed_at": null,
+      "published_at": "2026-12-17",
+      "excerpt": "Google이 익명화·집계한 Google Maps 운행 추세와 AI로 신호 시간을 조정하는 Green Light의 운영 방식을 공개했다. 회사는 전 세계 100개 이상 도시에서 운영 중이며 최적화 교차로의 차량 정차가 최대 30% 줄었다고 밝혔다.",
+      "featured": false,
+      "new": true
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-12-advancing-frontier-cyber-defense-with-gemini-titanium-624afa75.md",
+      "status": "published",
+      "score": 34.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-16",
+      "excerpt": "Google이 취약점 탐지와 패치, 침투 테스트 등을 위한 보안 특화 모델 Gemini Titanium을 공개했다. 승인된 파트너에게 새 Fairwind Beacon 등급을 통해 제공하며, API 가격과 단계적 출시 계획도 밝혔다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "10 years of showing our work in health and AI",
       "service_key": "google-blog",
       "service_name": "Google Blog",
@@ -18389,19 +18493,6 @@
       "excerpt": "앤트로픽이 'Claude Corps'라는 전국 펠로우십 프로그램을 발표했습니다. 피드 기준으로는 초기 경력자들을 대상으로 AI 혜택을 미국 전역의 커뮤니티로 확장하는 데 관심 있는 사람들을 지원하는 프로그램이라고 소개합니다. 세부 사항(선발 인원, 지원 자격, 기간, 자금 지원 등)은 피드 기준으로는 제공되지 않았습니다…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "service_key": "google-blog",
-      "service_name": "Google Blog",
-      "href": "./services/google-blog/2026-12-advancing-frontier-cyber-defense-with-gemini-titanium-624afa75.md",
-      "status": "published",
-      "score": 34.0,
-      "briefed_at": null,
-      "published_at": "2026-12-16",
-      "excerpt": "Google이 취약점 탐지와 패치, 침투 테스트 등을 위한 보안 특화 모델 Gemini Titanium을 공개했다. 승인된 파트너에게 새 Fairwind Beacon 등급을 통해 제공하며, API 가격과 단계적 출시 계획도 밝혔다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "Introducing Lyria 4 in Google Flow Music",
