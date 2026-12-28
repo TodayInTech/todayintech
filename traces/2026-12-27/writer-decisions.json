@@ -1,0 +1,132 @@
+{
+  "generated_at": "2026-12-28T19:17:08.926012+00:00",
+  "generated_for": "2026-12-27",
+  "stage": "writer",
+  "status": "success",
+  "agent": "openai",
+  "git_sha": "cbeca746f43dab8f1739b4b946e19a3f70d25bfa",
+  "github_run_id": "52366430300",
+  "decision_count": 5,
+  "decision_counts": {
+    "skipped": 4,
+    "published": 1
+  },
+  "decisions": [
+    {
+      "candidate_id": "google-blog:c9b9055a5b4c9d15",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "title": "Here’s how we help cities time traffic lights to cut emissions.",
+      "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video",
+      "article_doc_path": "docs/services/google-blog/2026-12-here-s-how-we-help-cities-time-traffic-lights-to-cut-emissions-c9b9055a.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "기술",
+      "importance_level": "low",
+      "confidence_score": 0.97,
+      "summary_scope": "feed_metadata_only",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "도시의 신호등 시간을 조정해 배출량을 줄이는 Green Light 사업을 소개하는 영상이라는 사실 외에 새로운 기술 변화나 구체적인 성과가 확인되지 않아 기술 독자를 위한 브리핑으로는 정보가 부족합니다.",
+      "evidence_basis_ko": [
+        "title",
+        "feed_summary"
+      ],
+      "candidate_score": 28.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:e81b43a442df600c",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Tell HN: Everyone is building something and no one is using anything",
+      "normalized_url": "https://news.ycombinator.com/item?id=51061881",
+      "article_doc_path": "docs/services/hacker-news/2026-12-tell-hn-everyone-is-building-something-and-no-one-is-using-anything-e81b43a4.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "개발자 커뮤니티",
+      "importance_level": "낮음",
+      "confidence_score": 0.96,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "소프트웨어 프로젝트의 공급과 사용 사이에 불균형이 있다는 개인 의견이지만, 이를 뒷받침할 데이터나 구체적인 사례가 없어 기술 독자를 위한 기사로 발전시키기 어렵습니다. 높은 토론 반응도 주장의 사실성을 입증하지는 않습니다.",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "metadata.hn_points",
+        "metadata.hn_comments"
+      ],
+      "candidate_score": 70.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:45cdc552181d9f31",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "normalized_url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "article_doc_path": "docs/services/hacker-news/2026-12-frontier-ai-arrives-in-laptop-sized-open-models-approximately-11-months-45cdc552.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI",
+      "importance_level": "high",
+      "confidence_score": 0.97,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "노트북에서 실행 가능한 오픈 가중치 모델의 성능 격차를 장기 추세와 벤치마크별 차이, 실제 실행 시험으로 분석해 기술 독자에게 유용합니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002",
+        "chunk-0003"
+      ],
+      "candidate_score": 65.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:32c16878cb92e076",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "If using Opus 5.6, check your projects and skills with a different provider",
+      "normalized_url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your",
+      "article_doc_path": "docs/services/hacker-news/2026-12-if-using-opus-5-6-check-your-projects-and-skills-with-a-different-provid-32c16878.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "AI",
+      "importance_level": "낮음",
+      "confidence_score": 0.97,
+      "summary_scope": "feed_metadata_only",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "제목은 Opus 5.6 사용자의 프로젝트와 스킬을 다른 제공업체로 점검하라고 권하지만, 점검이 필요한 이유나 확인된 문제를 제시하지 않습니다. 피드 반응만으로는 기술 독자에게 유용한 브리핑을 작성하기 어렵습니다.",
+      "evidence_basis_ko": [
+        "title",
+        "feed_summary",
+        "metadata.hn_points",
+        "metadata.hn_comments"
+      ],
+      "candidate_score": 60.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:abf7fd7c871abb0c",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "The bitter lesson of biology: Compute doesn’t always win",
+      "normalized_url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+      "article_doc_path": "docs/services/hacker-news/2026-12-the-bitter-lesson-of-biology-compute-doesn-t-always-win-abf7fd7c.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "AI·생물학",
+      "importance_level": "낮음",
+      "confidence_score": 0.98,
+      "summary_scope": "feed_metadata_only",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "제목 외에 글의 주장이나 사례를 확인할 수 있는 내용이 없어 기술 독자에게 유용한 브리핑을 작성하기 어렵습니다. Hacker News의 반응만으로는 게시 가치를 판단하기에 부족합니다.",
+      "evidence_basis_ko": [
+        "title",
+        "feed_summary",
+        "metadata.hn_points",
+        "metadata.hn_comments"
+      ],
+      "candidate_score": 60.0,
+      "error_message": null
+    }
+  ]
+}
