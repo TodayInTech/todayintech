@@ -83,6 +83,8 @@
   - [x] Writer 단독 실행 CLI와 Makefile 명령 구성
   - [x] OpenAI 기반 News Editor Agent 구현
   - [x] Writer Agent 선택 설정 추가
+  - [x] Writer 기본 모델을 `gpt-6.1-terra`로 변경하고 Daily Briefing에 GitHub Actions 변수 `OPENAI_MODEL` 연결
+  - [x] 실패한 예약 실행의 날짜별 근거로 Writer 재실행 및 기존 발행 글 제외
   - [x] 서비스별 공식 브랜드 아이콘과 서비스 색인 표시 구성
   - [x] Today in Tech 전용 SVG 브랜드 아이콘과 테마별 UI 적용
   - [x] README와 조직 아이콘용 브랜드 자산 적용

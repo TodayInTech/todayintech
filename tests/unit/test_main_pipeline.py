@@ -9,11 +9,12 @@ from src.enrichment.models import (
     EnrichmentStatus,
 )
 from src.models import Article, ServiceCollectionResult
+from src.settings import DEFAULT_OPENAI_MODEL
 
 
 class FakeSettings:
     openai_api_key = None
-    openai_model = "gpt-5-mini"
+    openai_model = DEFAULT_OPENAI_MODEL
     writer_agent = "draft"
     max_candidates_per_service = 10
     max_candidates_total = 50

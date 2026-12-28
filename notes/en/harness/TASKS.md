@@ -83,6 +83,8 @@ The project has completed the `Project Init`, `Collector`, and `Preprocessor` st
   - [x] Add standalone Writer CLI and Makefile command
   - [x] Implement OpenAI-based News Editor Agent
   - [x] Add Writer Agent selection setting
+  - [x] Set the Writer default to `gpt-6.1-terra` and connect the GitHub Actions variable `OPENAI_MODEL` to Daily Briefing
+  - [x] Resume Writer from a failed scheduled run's dated evidence and exclude published articles
   - [x] Add official service brand icons and service-index rendering
   - [x] Add a Today in Tech SVG brand icon and theme-aware UI integration
   - [x] Apply the brand asset to the README and organization icon usage

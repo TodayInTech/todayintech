@@ -17,7 +17,9 @@
 | 변수 | 기본값 | 필수 여부 | SETTINGS 필드 | 설명 |
 | --- | --- | --- | --- | --- |
 | `OPENAI_API_KEY` | 없음 | LLM 기능 사용 시 필수 | `openai_api_key` | 중요도 평가, 요약, 인사이트 생성에 사용할 OpenAI API 키 |
-| `OPENAI_MODEL` | `gpt-5-mini` | 선택 | `openai_model` | LLM Agent가 사용할 모델명 |
+| `OPENAI_MODEL` | `gpt-6.1-terra` | 선택 | `openai_model` | LLM Agent가 사용할 모델명 |
+
+Daily Briefing의 `Generate briefing` 단계는 GitHub Actions 저장소 변수 `OPENAI_MODEL`을 읽는다. 변수가 없거나 값이 비어 있으면 위 기본 모델을 사용한다. API 키는 기존 `OPENAI_API_KEY` 시크릿에서 읽는다.
 
 ## Pipeline 설정
 

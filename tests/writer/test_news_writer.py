@@ -1,6 +1,8 @@
 import json
 from datetime import UTC, datetime
 
+import pytest
+
 from src.enrichment.models import (
     EnrichedArticleCandidate,
     EnrichmentInputStrategy,
@@ -16,6 +18,7 @@ from src.processing.models import (
 )
 from src.processing.state.briefed_article_store import BriefedArticleStore
 from src.writer import DraftNewsEditorAgent, NewsWriter
+from src.writer.__main__ import prepare_resume
 from src.writer.agent.schemas import EditorialStatus, GenerationMethod
 
 
@@ -78,6 +81,32 @@ def make_enrichment_result() -> EnrichmentResult:
         ],
         archived_articles=preprocessing.archived_articles,
     )
+
+
+def test_resume_uses_current_archive_and_skips_published_candidates(tmp_path) -> None:
+    store = BriefedArticleStore(tmp_path / "briefed_articles.json")
+    result = make_enrichment_result()
+    candidate = result.candidates[0].candidate
+    prepare_resume(result, result.generated_for, store)
+    assert len(result.candidates) == 1
+    store.mark_published(
+        normalized_url=candidate.normalized_url,
+        title_fingerprint=candidate.title_fingerprint,
+        service_key=candidate.service_key,
+        title=candidate.article.title,
+        article_doc_path=candidate.suggested_article_path,
+    )
+    prepare_resume(result, result.generated_for, store)
+    assert result.candidates == []
+    assert [a.article_doc_path for a in result.archived_articles] == [
+        candidate.suggested_article_path
+    ]
+
+
+def test_resume_rejects_wrong_date(tmp_path) -> None:
+    store = BriefedArticleStore(tmp_path / "briefed_articles.json")
+    with pytest.raises(ValueError, match="Evidence date"):
+        prepare_resume(make_enrichment_result(), "2026-06-12", store)
 
 
 def test_news_writer_writes_articles_indexes_and_draft_state(tmp_path) -> None:

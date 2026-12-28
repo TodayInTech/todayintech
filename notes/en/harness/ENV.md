@@ -17,7 +17,9 @@ When an environment variable is added, removed, or renamed, update `.env.example
 | Variable | Default | Required | SETTINGS Field | Description |
 | --- | --- | --- | --- | --- |
 | `OPENAI_API_KEY` | none | Required when LLM features are enabled | `openai_api_key` | OpenAI API key for importance scoring, summarization, and insight generation |
-| `OPENAI_MODEL` | `gpt-5-mini` | Optional | `openai_model` | Model used by the LLM agent |
+| `OPENAI_MODEL` | `gpt-6.1-terra` | Optional | `openai_model` | Model used by the LLM agent |
+
+The Daily Briefing workflow reads the GitHub Actions repository variable `OPENAI_MODEL` in the `Generate briefing` step. If the variable is missing or blank, the Writer uses the default model above. The API key stays in the `OPENAI_API_KEY` secret.
 
 ## Pipeline Settings
 

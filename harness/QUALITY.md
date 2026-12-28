@@ -144,9 +144,16 @@ Writer 내부에서는 Agent 편집, Markdown 작성, `briefed_articles` 상태 
 
 공개 article은 목록용 `summary_ko` 1~2문장과 상세 `article_markdown_ko`를 분리한다. 상세 본문은 기사별로 소제목·문단·목록·표·근거 기반 코드/인용문을 선택하며 고정 섹션을 강제하지 않는다. 일반 뉴스 800~1500자, 풍부한 기술 발표 1500~2500자 이상을 권장하지만 근거가 부족하면 짧게 작성한다. 원문 링크는 Generator가 추가하고 선정 이유·확신도·근거 목록은 trace에만 남긴다.
 
+## 실패한 Writer 재실행
+
+Daily Briefing 수동 실행에서 `target_date`와 `replay_run_id`를 함께 지정하면 main의 실패한 예약 실행에서 `quality-reports`의 해당 날짜 근거를 가져온다. 날짜만 지정하면 현재 피드를 수집한다. 아카이브에 이미 반영된 날짜는 배포만 재시도한다.
+
+`src.writer --resume`은 근거 날짜를 확인하고 현재 발행 상태로 중복을 제외한 뒤 누적 색인을 다시 만든다. 여러 날짜는 오래된 순서로 앞 실행의 아카이브 반영을 확인한 후 실행한다. 테스트는 날짜 불일치와 이전 실행에서 발행한 글의 제외를 검증한다.
+
 ## 운영 기준
 
 - fixture 기반 `make test`는 안정적인 개발 검증 용도이다.
+- 설정 테스트는 `OPENAI_MODEL`이 없거나 비어 있을 때 기본 모델을 선택하고, 명시한 환경 변수가 `.env`보다 우선하는지 확인한다.
 - `make trace-collect`는 실제 외부 source를 호출하므로 운영 트레이싱 용도이다.
 - `make trace-preprocess`는 collector raw snapshot을 기준으로 전처리 후보와 제외 사유를 기록한다.
 - `make trace-enrich`는 제한된 후보의 원문 요청, 추출, 구조와 입력 전략을 기록한다.

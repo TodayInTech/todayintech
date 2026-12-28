@@ -4,6 +4,7 @@ from datetime import UTC, datetime
 from pathlib import Path
 
 ENV_FILE_PATH = Path(".env")
+DEFAULT_OPENAI_MODEL = "gpt-6.1-terra"
 
 
 def load_dotenv(path: Path = ENV_FILE_PATH) -> None:
@@ -97,7 +98,7 @@ class AppSettings:
         load_dotenv()
         return cls(
             openai_api_key=_optional_env("OPENAI_API_KEY"),
-            openai_model=os.getenv("OPENAI_MODEL", "gpt-5-mini"),
+            openai_model=os.getenv("OPENAI_MODEL", "").strip() or DEFAULT_OPENAI_MODEL,
             writer_agent=os.getenv("TODAYINTECH_WRITER_AGENT", "draft").strip().lower() or "draft",
             timezone=os.getenv("TODAYINTECH_TIMEZONE", "Asia/Seoul"),
             output_dir=Path(os.getenv("TODAYINTECH_OUTPUT_DIR", "docs")),

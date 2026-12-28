@@ -131,26 +131,32 @@ class NewsPreprocessor:
         service_names = {
             result.service_key: result.service_name for result in context.collection_results
         }
-        return [
-            ArchivedArticle(
-                service_key=record.service_key,
-                service_name=service_names.get(record.service_key, record.service_key),
-                title=record.title,
-                article_doc_path=record.article_doc_path or "",
-                status=record.status,
-                briefed_at=record.briefed_at,
-                candidate_score=record.candidate_score,
-            )
-            for record in sorted(
-                self.briefed_article_store.active_records(),
-                key=lambda item: (
-                    item.candidate_score,
-                    item.briefed_at.isoformat() if item.briefed_at else "",
-                ),
-                reverse=True,
-            )
-            if record.article_doc_path
-        ]
+        return build_archive(self.briefed_article_store, service_names)
+
+
+def build_archive(
+    store: BriefedArticleStore, service_names: dict[str, str]
+) -> list[ArchivedArticle]:
+    return [
+        ArchivedArticle(
+            service_key=record.service_key,
+            service_name=service_names.get(record.service_key, record.service_key),
+            title=record.title,
+            article_doc_path=record.article_doc_path or "",
+            status=record.status,
+            briefed_at=record.briefed_at,
+            candidate_score=record.candidate_score,
+        )
+        for record in sorted(
+            store.active_records(),
+            key=lambda item: (
+                item.candidate_score,
+                item.briefed_at.isoformat() if item.briefed_at else "",
+            ),
+            reverse=True,
+        )
+        if record.article_doc_path
+    ]
 
 
 def _group_by_service_key(

@@ -7,11 +7,16 @@ on:
         description: "Optional briefing target date in YYYY-MM-DD format"
         required: false
         type: string
+      replay_run_id:
+        description: "Resume Writer from a failed scheduled Daily Briefing run (requires target_date)"
+        required: false
+        type: string
   schedule:
     # 22:00 UTC = 07:00 KST
     - cron: "0 22 * * *"
 
 permissions:
+  actions: read
   contents: write
   pages: write
   id-token: write
@@ -44,15 +49,40 @@ jobs:
         run: npm install
 
       - name: Run quality checks and operational trace
+        if: ${{ !inputs.replay_run_id }}
         run: make ci-quality PYTHON=python
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           TODAYINTECH_TARGET_DATE: ${{ inputs.target_date }}
 
-      - name: Generate briefing
-        run: make generate-openai PYTHON=python
+      - name: Restore failed briefing evidence
+        if: inputs.replay_run_id
         env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_ID: ${{ inputs.replay_run_id }}
+          TARGET_DATE: ${{ inputs.target_date }}
+        run: |
+          set -euo pipefail
+          [[ "$RUN_ID" =~ ^[0-9]+$ && "$TARGET_DATE" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]
+          source_run=$(gh run view "$RUN_ID" --json workflowName,headBranch,event,conclusion \
+            --jq '[.workflowName,.headBranch,.event,.conclusion] | join("/")')
+          [[ "$source_run" == "$GITHUB_WORKFLOW/main/schedule/failure" ]]
+          gh run download "$RUN_ID" -n quality-reports -D "$RUNNER_TEMP/source"
+          mkdir -p ".artifacts/enriched/$TARGET_DATE"
+          cp "$RUNNER_TEMP/source/enriched/$TARGET_DATE/enrichment.json" ".artifacts/enriched/$TARGET_DATE/"
+          make test PYTHON=python REPORT_DIR=.artifacts/reports
+
+      - name: Generate briefing
+        run: |
+          if [[ -n "$REPLAY_RUN_ID" ]]; then
+            python -m src.writer --resume --agent openai --trace-dir "$TODAYINTECH_TRACE_OUTPUT_DIR"
+          else
+            make generate-openai PYTHON=python
+          fi
+        env:
+          REPLAY_RUN_ID: ${{ inputs.replay_run_id }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
           TODAYINTECH_TARGET_DATE: ${{ inputs.target_date }}
           TODAYINTECH_RAW_OUTPUT_DIR: .artifacts/raw
           TODAYINTECH_PROCESSED_OUTPUT_DIR: .artifacts/processed

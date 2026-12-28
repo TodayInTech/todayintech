@@ -17,6 +17,7 @@ from src.processing.models import (
     PreprocessingResult,
     ServicePreprocessingResult,
 )
+from src.settings import DEFAULT_OPENAI_MODEL
 from src.writer.agent.openai_agent import OpenAINewsEditorAgent
 from src.writer.agent.schemas import (
     AgentDecisionStatus,
@@ -181,7 +182,7 @@ def test_openai_agent_creates_published_briefing_from_structured_output() -> Non
         ),
     )
     client = FakeOpenAIClient(decision)
-    agent = OpenAINewsEditorAgent(api_key=None, model="gpt-5-mini", client=client)
+    agent = OpenAINewsEditorAgent(api_key=None, model=DEFAULT_OPENAI_MODEL, client=client)
 
     result = agent.edit(make_enrichment_result())
     briefing = result.services[0].briefings[0]
@@ -217,7 +218,7 @@ def test_openai_agent_skips_candidate_when_decision_says_not_to_publish() -> Non
             reject_reason_ko="제공된 피드 정보만으로는 기술적 의미가 부족합니다.",
         )
     )
-    agent = OpenAINewsEditorAgent(api_key=None, model="gpt-5-mini", client=client)
+    agent = OpenAINewsEditorAgent(api_key=None, model=DEFAULT_OPENAI_MODEL, client=client)
 
     result = agent.edit(make_enrichment_result())
 
@@ -238,7 +239,7 @@ def test_openai_agent_retries_when_structured_output_parse_fails() -> None:
         summary_ko="피드 기준으로 개발자 업데이트의 주요 내용을 정리합니다.",
     )
     client = RetryOpenAIClient(decision)
-    agent = OpenAINewsEditorAgent(api_key=None, model="gpt-5-mini", client=client)
+    agent = OpenAINewsEditorAgent(api_key=None, model=DEFAULT_OPENAI_MODEL, client=client)
 
     result = agent.edit(make_enrichment_result())
 
@@ -259,7 +260,7 @@ def test_openai_agent_skips_candidate_when_structured_output_parse_keeps_failing
             self.responses = AlwaysFailingResponses()
 
     client = AlwaysFailingOpenAIClient()
-    agent = OpenAINewsEditorAgent(api_key=None, model="gpt-5-mini", client=client)
+    agent = OpenAINewsEditorAgent(api_key=None, model=DEFAULT_OPENAI_MODEL, client=client)
 
     result = agent.edit(make_enrichment_result())
 
@@ -272,7 +273,7 @@ def test_openai_agent_skips_candidate_when_structured_output_parse_keeps_failing
 def test_openai_agent_skips_unselected_long_content_without_api_call() -> None:
     decision = OpenAIArticleDecision(should_publish=True)
     client = FakeOpenAIClient(decision)
-    agent = OpenAINewsEditorAgent(api_key=None, model="gpt-5-mini", client=client)
+    agent = OpenAINewsEditorAgent(api_key=None, model=DEFAULT_OPENAI_MODEL, client=client)
 
     result = agent.edit(make_enrichment_result(strategy=EnrichmentInputStrategy.CHUNK_SELECTION))
 
@@ -299,7 +300,7 @@ def test_openai_agent_publishes_selected_long_content() -> None:
         ),
     )
     client = FakeOpenAIClient(decision)
-    agent = OpenAINewsEditorAgent(api_key=None, model="gpt-5-mini", client=client)
+    agent = OpenAINewsEditorAgent(api_key=None, model=DEFAULT_OPENAI_MODEL, client=client)
 
     result = agent.edit(
         make_enrichment_result(
@@ -317,7 +318,7 @@ def test_openai_agent_publishes_selected_long_content() -> None:
 def test_openai_agent_uses_shorter_guideline_for_feed_metadata_only() -> None:
     decision = OpenAIArticleDecision(should_publish=False)
     client = FakeOpenAIClient(decision)
-    agent = OpenAINewsEditorAgent(api_key=None, model="gpt-5-mini", client=client)
+    agent = OpenAINewsEditorAgent(api_key=None, model=DEFAULT_OPENAI_MODEL, client=client)
 
     result = agent.edit(make_fallback_result())
 
@@ -328,12 +329,12 @@ def test_openai_agent_uses_shorter_guideline_for_feed_metadata_only() -> None:
 
 def test_openai_agent_requires_api_key_without_injected_client() -> None:
     with pytest.raises(ValueError, match="OPENAI_API_KEY"):
-        OpenAINewsEditorAgent(api_key=None, model="gpt-5-mini")
+        OpenAINewsEditorAgent(api_key=None, model=DEFAULT_OPENAI_MODEL)
 
 
 def test_published_output_without_body_is_retried_and_not_published() -> None:
     client = RetryOpenAIClient(OpenAIArticleDecision(should_publish=True, summary_ko="짧은 요약"))
-    agent = OpenAINewsEditorAgent(api_key=None, model="gpt-5-mini", client=client)
+    agent = OpenAINewsEditorAgent(api_key=None, model=DEFAULT_OPENAI_MODEL, client=client)
     result = agent.edit(make_enrichment_result())
     assert client.responses.calls == 2
     assert result.services[0].briefings == []

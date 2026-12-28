@@ -144,9 +144,16 @@ Inside Writer, Agent editing, Markdown writing, and `briefed_articles` state upd
 
 Public articles separate a one-to-two-sentence list summary (`summary_ko`) from a dynamic detailed body (`article_markdown_ko`). Headings, paragraphs, lists, tables and source-backed code/quotes are optional and article-specific. Ordinary news targets 800–1500 Korean characters and rich technical announcements 1500–2500+, with shorter output for sparse evidence. The generator adds the source link; rationale, confidence and evidence lists stay in traces.
 
+## Resuming a failed Writer run
+
+Set both `target_date` and `replay_run_id` when dispatching Daily Briefing to load the matching evidence from a failed scheduled main run's `quality-reports` artifact. A date alone collects live feeds. For dates already committed to the archive, retry only the deployment.
+
+`src.writer --resume` checks the evidence date, excludes articles already in the current archive, and rebuilds cumulative indexes. Run dates in ascending order and confirm each archive update before starting the next. Tests cover mismatched dates and exclusion of previously published articles.
+
 ## Operating Rules
 
 - Fixture-based `make test` is for stable development verification.
+- Settings tests check that a missing or empty `OPENAI_MODEL` selects the default model and that an explicit environment value takes precedence over `.env`.
 - `make trace-collect` calls real external sources and is for operational tracing.
 - `make trace-preprocess` records preprocessing candidates and exclusion reasons from the collector raw snapshot.
 - `make trace-enrich` records source fetching, extraction, structure, and input strategy for limited candidates.
