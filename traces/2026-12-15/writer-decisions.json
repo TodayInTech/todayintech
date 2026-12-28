@@ -1,0 +1,233 @@
+{
+  "generated_at": "2026-12-28T12:35:31.568766+00:00",
+  "generated_for": "2026-12-15",
+  "stage": "writer",
+  "status": "success",
+  "agent": "openai",
+  "git_sha": "89afd7c028ae2cfbe3248d81042e13f643be2a51",
+  "github_run_id": "52295500955",
+  "decision_count": 10,
+  "decision_counts": {
+    "published": 10
+  },
+  "decisions": [
+    {
+      "candidate_id": "google-blog:8ab900543df3dcc0",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "title": "How scientists really use AI, according to new data",
+      "normalized_url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
+      "article_doc_path": "docs/services/google-blog/2026-12-how-scientists-really-use-ai-according-to-new-data-8ab90054.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI",
+      "importance_level": "medium",
+      "confidence_score": 0.98,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "100만 건 이상의 AI 상호작용과 과학자 설문을 함께 살펴본 연구로, 연구 현장의 활용 방식과 검증 병목을 구체적인 수치로 보여준다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 36.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "google-blog:b0ddd4a0b8bbb833",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "title": "3 things we learned from 60 million AI interactions",
+      "normalized_url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
+      "article_doc_path": "docs/services/google-blog/2026-12-3-things-we-learned-from-60-million-ai-interactions-b0ddd4a0.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI",
+      "importance_level": "high",
+      "confidence_score": 0.95,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "6천만 건의 상호작용을 바탕으로 AI 사용의 지역·연령·직업별 차이를 구체적인 수치와 함께 제시해 기술 독자의 활용 동향 이해에 도움이 된다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 35.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:36f69b9bba569b80",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "normalized_url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+      "article_doc_path": "docs/services/hacker-news/2026-12-gpt-6-3-astra-is-a-beast-at-video-creation-and-3d-modeling-36f69b9b.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI",
+      "importance_level": "high",
+      "confidence_score": 0.94,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "영상·3D 제작 결과뿐 아니라 이미지 생성, 코드 작성, 외부 도구 활용 방식과 결과물의 한계를 구체적인 실험으로 보여준다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002"
+      ],
+      "candidate_score": 67.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:f06994123d4382f1",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Principles of Loop Engineering",
+      "normalized_url": "https://jonathannen.com/principles-of-loop-engineering",
+      "article_doc_path": "docs/services/hacker-news/2026-12-principles-of-loop-engineering-f0699412.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI 개발",
+      "importance_level": "medium",
+      "confidence_score": 0.98,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "AI 코딩 에이전트의 자율 작업을 검토 용량, 피드백 지연, 자동 병합 조건과 연결해 설명하며 구체적인 운영 사례와 수치를 제시합니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002",
+        "chunk-0003"
+      ],
+      "candidate_score": 65.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:501879353eb15e53",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "I got hacked and now treat local security with more care",
+      "normalized_url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment",
+      "article_doc_path": "docs/services/hacker-news/2026-12-i-got-hacked-and-now-treat-local-security-with-more-care-50187935.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "보안",
+      "importance_level": "medium",
+      "confidence_score": 0.96,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "코딩 에이전트의 로컬 비밀정보 접근과 공급망 위험을 실제 계정 악용 사례 및 구체적인 방어 설정에 연결해 기술 독자에게 유용합니다. 유출 경로가 확인되지 않았다는 한계도 원문에 명시돼 있습니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002"
+      ],
+      "candidate_score": 65.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:300e45c3aa4c8ab1",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Gemini Agent",
+      "normalized_url": "https://gemini.google/overview/agent",
+      "article_doc_path": "docs/services/hacker-news/2026-12-gemini-agent-300e45c3.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI",
+      "importance_level": "medium",
+      "confidence_score": 0.97,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "Google이 한국을 포함한 4개국에서 무료로 제공하기 시작한 에이전트의 작업 방식과 이용 조건이 구체적으로 제시돼 있습니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 65.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "openai-blog:297804c941d40c1c",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "normalized_url": "https://openai.com/index/enterprise-ai-in-2027",
+      "article_doc_path": "docs/services/openai-blog/2026-12-ai-use-is-accelerating-so-is-the-gap-between-companies-297804c9.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI",
+      "importance_level": "medium",
+      "confidence_score": 0.93,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "기업의 AI 활용 격차와 에이전트 제품 사용 추이를 수치로 제시하고, 개발·법무 업무의 구체적인 적용 사례와 운영상 통제 방안을 담고 있습니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002"
+      ],
+      "candidate_score": 44.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "openai-blog:cf43bdf1328935a6",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "normalized_url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "article_doc_path": "docs/services/openai-blog/2026-12-ollive-ai-keeps-agents-in-check-with-the-decisions-api-and-codex-cf43bdf1.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI",
+      "importance_level": "보통",
+      "confidence_score": 0.93,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "AI 에이전트의 대화를 계약·규제 요건과 대조하고 수정 사항을 시험하는 구체적인 활용 사례를 제공한다. 다만 성능 수치는 고객사 자체 평가와의 제한적인 비교로 다룰 필요가 있다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 41.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "openai-blog:07658956d3a44794",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "title": "Is insurance the answer?",
+      "normalized_url": "https://openai.com/index/is-insurance-the-answer",
+      "article_doc_path": "docs/services/openai-blog/2026-12-is-insurance-the-answer-07658956.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI 정책",
+      "importance_level": "medium",
+      "confidence_score": 0.98,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "프런티어 AI의 내부 연구에 보험과 독립 평가를 결합하자는 구체적인 거버넌스 제안으로, 평가 범위와 작동 조건, 한계까지 기술 독자에게 유용한 내용을 담고 있습니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002",
+        "chunk-0003"
+      ],
+      "candidate_score": 40.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "openai-blog:062ab09e0119b326",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "normalized_url": "https://openai.com/index/preserving-human-understanding",
+      "article_doc_path": "docs/services/openai-blog/2026-12-preserving-human-understanding-in-the-age-of-superintelligence-062ab09e.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI 정책·안전",
+      "importance_level": "high",
+      "confidence_score": 0.98,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "OpenAI가 완전한 재귀적 자기개선을 추진하지 않겠다고 밝히고 AI 연구에 대한 인간 감독 방식과 아직 해결되지 않은 측정 과제를 구체적으로 제시해 기술 독자에게 가치가 있습니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002"
+      ],
+      "candidate_score": 36.0,
+      "error_message": null
+    }
+  ]
+}
