@@ -16900,6 +16900,86 @@
       "status": "published",
       "briefed_at": "2026-12-28T18:00:55.545447Z",
       "candidate_score": 37.0
+    },
+    "a4b0cfc676150df2c71d5ff23861e0d78d173cdff1247201b1fc415d5aadc5a4": {
+      "normalized_url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+      "title_fingerprint": "what if your data analytics agent can learn in between requests",
+      "service_key": "github-blog",
+      "title": "What if your data analytics agent can learn in between requests?",
+      "article_doc_path": "docs/services/github-blog/2026-12-what-if-your-data-analytics-agent-can-learn-in-between-requests-a4b0cfc6.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T18:12:04.844319Z",
+      "candidate_score": 42.0
+    },
+    "55fe23636d6382f573530d0427933e4fa1b1720bec9b6658b310e25a820681c2": {
+      "normalized_url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
+      "title_fingerprint": "highlights from git 2 98",
+      "service_key": "github-blog",
+      "title": "Highlights from Git 2.98",
+      "article_doc_path": "docs/services/github-blog/2026-12-highlights-from-git-2-98-55fe2363.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T18:12:04.844356Z",
+      "candidate_score": 35.0
+    },
+    "570a1880712614bb46bf076f66aa0016c0cf60214e4ce57b7ca6c669997ddd4e": {
+      "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents",
+      "title_fingerprint": "bringing real time security oversight to ai agents",
+      "service_key": "google-blog",
+      "title": "Bringing real-time security oversight to AI agents",
+      "article_doc_path": "docs/services/google-blog/2026-12-bringing-real-time-security-oversight-to-ai-agents-570a1880.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T18:12:04.844364Z",
+      "candidate_score": 50.0
+    },
+    "c05100c725de54f9b1826a2f7d4820c88113b28c9deaceea4b9e53c6c7e56ade": {
+      "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+      "title_fingerprint": "google got gemini back to the frontier",
+      "service_key": "hacker-news",
+      "title": "Google got Gemini back to the frontier",
+      "article_doc_path": "docs/services/hacker-news/2026-12-google-got-gemini-back-to-the-frontier-c05100c7.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T18:12:04.844370Z",
+      "candidate_score": 65.0
+    },
+    "f18b22b215bb0ed7d4f45f06ad1b2b543953cb65861cd5e5c2b069dd1a7ebbed": {
+      "normalized_url": "https://github.com/anomalyco/blood",
+      "title_fingerprint": "the blood programming language",
+      "service_key": "hacker-news",
+      "title": "The Blood programming language",
+      "article_doc_path": "docs/services/hacker-news/2026-12-the-blood-programming-language-f18b22b2.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T18:12:04.844374Z",
+      "candidate_score": 60.0
+    },
+    "7de1d1a9e2b79462279c2ac3125b9407e8746197921230f00c3ad9ae8dcbf6f8": {
+      "normalized_url": "https://openrouter.ai/blog/announcements/verified-zdr",
+      "title_fingerprint": "openrouter introduces verified zdr",
+      "service_key": "hacker-news",
+      "title": "OpenRouter Introduces \"Verified ZDR\"",
+      "article_doc_path": "docs/services/hacker-news/2026-12-openrouter-introduces-verified-zdr-7de1d1a9.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T18:12:04.844379Z",
+      "candidate_score": 60.0
+    },
+    "dd3a5bb2e1da0ec789bacc4c9dbf6ce630db55d9a52e719729ef8ce36d54ed5d": {
+      "normalized_url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "title_fingerprint": "starship caught",
+      "service_key": "hacker-news",
+      "title": "Starship Caught",
+      "article_doc_path": "docs/services/hacker-news/2026-12-starship-caught-dd3a5bb2.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T18:12:04.844383Z",
+      "candidate_score": 60.0
+    },
+    "485b3725f878d0a2ea3e616c21dc54c943f5e826eea4820477d087db0ee87d58": {
+      "normalized_url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "title_fingerprint": "the new chatgpt for financial services gets smarter with gpt 6 3 astra",
+      "service_key": "openai-blog",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "article_doc_path": "docs/services/openai-blog/2026-12-the-new-chatgpt-for-financial-services-gets-smarter-with-gpt-6-3-astra-485b3725.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T18:12:04.844388Z",
+      "candidate_score": 39.0
     }
   }
 }
