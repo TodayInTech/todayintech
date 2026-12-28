@@ -1,0 +1,124 @@
+{
+  "generated_at": "2026-12-28T18:36:39.073181+00:00",
+  "generated_for": "2026-12-25",
+  "stage": "writer",
+  "status": "success",
+  "agent": "openai",
+  "git_sha": "46e8e522dbdbc1b7c92eb1b7a473ca5b9dd94418",
+  "github_run_id": "52359251301",
+  "decision_count": 5,
+  "decision_counts": {
+    "skipped": 2,
+    "published": 3
+  },
+  "decisions": [
+    {
+      "candidate_id": "google-blog:c9b9055a5b4c9d15",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "title": "Here’s how we help cities time traffic lights to cut emissions.",
+      "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video",
+      "article_doc_path": "docs/services/google-blog/2026-12-here-s-how-we-help-cities-time-traffic-lights-to-cut-emissions-c9b9055a.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "기술 정책",
+      "importance_level": "낮음",
+      "confidence_score": 0.97,
+      "summary_scope": "feed_metadata_only",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "기존 Green Light 이니셔티브를 소개하는 영상 공지로, 피드에는 새로운 기술 변화나 구체적인 성과가 확인되지 않아 기술 독자를 위한 기사로 구성하기에 정보가 부족합니다.",
+      "evidence_basis_ko": [
+        "title",
+        "feed_summary",
+        "tags"
+      ],
+      "candidate_score": 30.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:ba7dd503c22ae71f",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "normalized_url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "article_doc_path": "docs/services/hacker-news/2026-12-backdoor-in-upstream-anacron-since-dec-2025-ba7dd503.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "보안",
+      "importance_level": "높음",
+      "confidence_score": 0.98,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "anacron의 다수 버전에 영향을 주는 공급망 백도어로, 삽입 경위와 실행 조건, 검증 결과가 구체적으로 공개돼 기술 독자의 확인 가치가 높습니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0002"
+      ],
+      "candidate_score": 69.6,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:fd9eeb21f7a3e12f",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "normalized_url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "article_doc_path": "docs/services/hacker-news/2026-12-jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-fd9eeb21.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI",
+      "importance_level": "high",
+      "confidence_score": 0.91,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "엔비디아가 오픈 모델과 파트너의 후속 학습을 중심으로 밝힌 AI 모델 전략과 칩 통제 방침은 기술 독자에게 중요한 변화다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 65.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:8aa6203422530566",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "normalized_url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+      "article_doc_path": "docs/services/hacker-news/2026-12-the-cia-station-in-mexico-the-last-jfk-assassination-records-secrets-8aa62034.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "역사·정보기관",
+      "importance_level": "낮음",
+      "confidence_score": 0.99,
+      "summary_scope": "chunk_selection",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "CIA의 멕시코 비밀공작과 역사 기록 공개를 다룬 기사로, 기술 독자를 위한 직접적인 기술 변화나 산업 관련성이 부족합니다.",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0005"
+      ],
+      "candidate_score": 60.4,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:a38c0f5271e59745",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Tell HN: Merry Christmas",
+      "normalized_url": "https://news.ycombinator.com/item?id=51039205",
+      "article_doc_path": "docs/services/hacker-news/2026-12-tell-hn-merry-christmas-a38c0f52.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "하드웨어",
+      "importance_level": "보통",
+      "confidence_score": 0.91,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "1980년대 멜로디 칩의 음표 인코딩과 주파수 생성 방식을 구체적인 ROM 재구성으로 보여줘 기술 독자에게 흥미로운 사례입니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 60.0,
+      "error_message": null
+    }
+  ]
+}
