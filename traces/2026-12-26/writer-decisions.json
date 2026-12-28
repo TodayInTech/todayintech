@@ -1,0 +1,129 @@
+{
+  "generated_at": "2026-12-28T18:43:36.489140+00:00",
+  "generated_for": "2026-12-26",
+  "stage": "writer",
+  "status": "success",
+  "agent": "openai",
+  "git_sha": "4054b487cc511b5dc8dee1e2ea0574cc74329c20",
+  "github_run_id": "52360548898",
+  "decision_count": 5,
+  "decision_counts": {
+    "skipped": 3,
+    "published": 2
+  },
+  "decisions": [
+    {
+      "candidate_id": "google-blog:c9b9055a5b4c9d15",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "title": "Here’s how we help cities time traffic lights to cut emissions.",
+      "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video",
+      "article_doc_path": "docs/services/google-blog/2026-12-here-s-how-we-help-cities-time-traffic-lights-to-cut-emissions-c9b9055a.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "기술 동향",
+      "importance_level": "낮음",
+      "confidence_score": 0.97,
+      "summary_scope": "feed_metadata_only",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "피드에는 도시의 신호등 시간 조정을 통한 배출량 감축을 설명하는 영상이라는 주제만 제시돼 있습니다. 구체적인 기술 변화나 성과가 확인되지 않아 기술 독자를 위한 독립 기사로는 정보가 부족합니다.",
+      "evidence_basis_ko": [
+        "title",
+        "feed_summary"
+      ],
+      "candidate_score": 29.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:1259f653ad5863e4",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "normalized_url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "article_doc_path": "docs/services/hacker-news/2026-12-anthropic-employee-confirms-opus-5-6-s-paranoia-about-rules-and-guardrai-1259f653.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "AI",
+      "importance_level": "low",
+      "confidence_score": 0.96,
+      "summary_scope": "feed_metadata_only",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "제목 외에 발언의 내용과 맥락을 확인할 근거가 없어 기술 독자에게 유용한 브리핑을 작성하기 어렵습니다.",
+      "evidence_basis_ko": [
+        "title",
+        "feed_summary",
+        "metadata.hn_points",
+        "metadata.hn_comments"
+      ],
+      "candidate_score": 61.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:122c968d7950af2b",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Freenet 1.0",
+      "normalized_url": "https://freenet.org/about/news/freenet-1-0",
+      "article_doc_path": "docs/services/hacker-news/2026-12-freenet-1-0-122c968d.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "개발",
+      "importance_level": "medium",
+      "confidence_score": 0.98,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "분산 애플리케이션 플랫폼의 1.0 출시와 기존 계약에 대한 호환성 약속은 개발자가 플랫폼의 안정성과 도입 시점을 판단하는 데 유용하다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 60.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:d71b1494e47c5cb5",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "normalized_url": "https://news.ycombinator.com/item?id=51053147",
+      "article_doc_path": "docs/services/hacker-news/2026-12-ask-hn-what-fiction-books-have-you-been-reading-in-2026-d71b1494.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "커뮤니티",
+      "importance_level": "낮음",
+      "confidence_score": 0.99,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "소설 독서 경험을 묻는 커뮤니티 게시물로, 기술 독자를 위한 뉴스나 실무 정보가 없어 게시 가치가 낮습니다.",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 55.6,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:c84cd62b2429dd7b",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Challenging projects every programmer should try (2019)",
+      "normalized_url": "https://austinhenley.com/blog/challengingprojects.html",
+      "article_doc_path": "docs/services/hacker-news/2026-12-challenging-projects-every-programmer-should-try-2019-c84cd62b.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "개발",
+      "importance_level": "보통",
+      "confidence_score": 0.98,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "오래된 글이지만 텍스트 편집기와 컴파일러 등을 직접 구현하며 배울 수 있는 구체적인 설계 문제를 다뤄 개발자에게 실용적이다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002",
+        "title",
+        "metadata.hn_points",
+        "metadata.hn_comments"
+      ],
+      "candidate_score": 50.6,
+      "error_message": null
+    }
+  ]
+}
