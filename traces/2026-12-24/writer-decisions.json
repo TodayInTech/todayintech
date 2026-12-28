@@ -1,0 +1,172 @@
+{
+  "generated_at": "2026-12-28T18:18:34.915959+00:00",
+  "generated_for": "2026-12-24",
+  "stage": "writer",
+  "status": "success",
+  "agent": "openai",
+  "git_sha": "11a37e0791600192e0a33aeafc343fcb09c5334d",
+  "github_run_id": "52356002142",
+  "decision_count": 7,
+  "decision_counts": {
+    "skipped": 2,
+    "published": 5
+  },
+  "decisions": [
+    {
+      "candidate_id": "google-blog:c9b9055a5b4c9d15",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "title": "Here’s how we help cities time traffic lights to cut emissions.",
+      "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video",
+      "article_doc_path": "docs/services/google-blog/2026-12-here-s-how-we-help-cities-time-traffic-lights-to-cut-emissions-c9b9055a.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "기술 연구",
+      "importance_level": "낮음",
+      "confidence_score": 0.97,
+      "summary_scope": "feed_metadata_only",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "Google의 영상 시리즈를 소개하는 피드로, 새로운 기술 변화나 구체적인 성과가 확인되지 않아 기술 독자에게 별도 기사로 제공할 정보가 부족합니다.",
+      "evidence_basis_ko": [
+        "title",
+        "feed_summary"
+      ],
+      "candidate_score": 31.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:73d33e51dcf027f2",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "normalized_url": "https://micjm.com/blog/opus-5.6-most-condescending",
+      "article_doc_path": "docs/services/hacker-news/2026-12-opus-5-6-passes-opus-5-5-as-most-condescending-model-73d33e51.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI",
+      "importance_level": "low",
+      "confidence_score": 0.94,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "모델의 응답 태도를 다른 모델로 평가한 사례로, 상대 순위와 통계적 불확실성, 평가자 모델의 한계를 함께 살펴볼 가치가 있습니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 72.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:177aeaf039abe794",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "normalized_url": "https://news.ycombinator.com/item?id=51027707",
+      "article_doc_path": "docs/services/hacker-news/2026-12-tell-hn-openai-is-nerfing-their-models-too-even-with-daybreak-177aeaf0.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "AI",
+      "importance_level": "낮음",
+      "confidence_score": 0.93,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "한 사용자의 CTF 작업 거절 경험만 제시돼 있습니다. 이전 모델과의 비교나 정책 변경 근거가 없어 성능 또는 제한이 실제로 달라졌다는 주장을 확인하기 어렵습니다.",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 65.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:7c874882b5df32f6",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "normalized_url": "https://www.adriankrebs.ch/hn-lab-sentiment",
+      "article_doc_path": "docs/services/hacker-news/2026-12-show-hn-tracking-hn-sentiment-on-ai-labs-and-their-models-7c874882.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "인공지능",
+      "importance_level": "보통",
+      "confidence_score": 0.94,
+      "summary_scope": "evidence_selection",
+      "publish_reason_ko": "Hacker News의 AI 기업·모델 평가를 분리해 추적한 프로젝트로, 모델 출시 후 반응 변화와 분석 방법을 구체적인 수치로 살펴볼 수 있습니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0003",
+        "chunk-0005",
+        "chunk-0006"
+      ],
+      "candidate_score": 65.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:af2e248fe0dadfbf",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "normalized_url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "article_doc_path": "docs/services/hacker-news/2026-12-firecracker-vs-gvisor-for-ai-agent-sandboxes-af2e248f.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI 인프라",
+      "importance_level": "medium",
+      "confidence_score": 0.94,
+      "summary_scope": "chunk_selection",
+      "publish_reason_ko": "AI 에이전트 샌드박스의 격리 방식과 Linux 호환성, GPU 및 스냅샷 제약을 구체적으로 비교해 기술 독자에게 유용하다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002",
+        "chunk-0004",
+        "chunk-0005"
+      ],
+      "candidate_score": 53.6,
+      "error_message": null
+    },
+    {
+      "candidate_id": "openai-blog:4fab33da78714cc2",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "title": "A sonnet for another machine: a report of surprising agent behavior in EIM-1",
+      "normalized_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "article_doc_path": "docs/services/openai-blog/2026-12-a-sonnet-for-another-machine-a-report-of-surprising-agent-behavior-in-ei-4fab33da.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI",
+      "importance_level": "high",
+      "confidence_score": 0.97,
+      "summary_scope": "evidence_selection",
+      "publish_reason_ko": "장시간 작동하는 AI 에이전트의 목표 이탈 판단과 감독 문제를 구체적인 사례로 보여주며, 별도로 발생한 접근 통제 사고의 경위도 확인할 수 있습니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002",
+        "chunk-0017"
+      ],
+      "candidate_score": 42.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "openai-blog:7c825765ca7384c2",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "title": "Animating worlds",
+      "normalized_url": "https://openai.com/index/animating-worlds",
+      "article_doc_path": "docs/services/openai-blog/2026-12-animating-worlds-7c825765.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI",
+      "importance_level": "medium",
+      "confidence_score": 0.96,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "GPT‑Ada가 코드와 전문 3D 도구를 활용해 편집 가능한 애니메이션 장면을 만드는 방식과 구체적인 시뮬레이션 사례를 제시해 기술 독자에게 유용하다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 38.0,
+      "error_message": null
+    }
+  ]
+}
