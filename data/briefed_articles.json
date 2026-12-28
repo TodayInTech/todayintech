@@ -17090,6 +17090,26 @@
       "status": "published",
       "briefed_at": "2026-12-28T19:17:08.210667Z",
       "candidate_score": 65.0
+    },
+    "7daf4610eadb4a1442d63b88807edc56e84aaff5c3785d88175c99b3c276331f": {
+      "normalized_url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "title_fingerprint": "new stool test detects 90 of colorectal cancer cases",
+      "service_key": "hacker-news",
+      "title": "New stool test detects 90% of colorectal cancer cases",
+      "article_doc_path": "docs/services/hacker-news/2026-12-new-stool-test-detects-90-of-colorectal-cancer-cases-7daf4610.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T19:28:40.796980Z",
+      "candidate_score": 65.0
+    },
+    "65057e1f46fe3d55e7801fdc5c5f70431d99475635fadc8a415f5f47ad9e31ae": {
+      "normalized_url": "http://chunkofcoal.com/posts/gpu-json",
+      "title_fingerprint": "json huang an algorithm for parsing json on gpus",
+      "service_key": "hacker-news",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "article_doc_path": "docs/services/hacker-news/2026-12-json-huang-an-algorithm-for-parsing-json-on-gpus-65057e1f.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T19:28:40.797023Z",
+      "candidate_score": 60.0
     }
   }
 }

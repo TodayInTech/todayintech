@@ -1,5 +1,5 @@
 {
-  "generated_for": "2026-12-27",
+  "generated_for": "2026-12-28",
   "services": {
     "anthropic-blog": "Anthropic Blog",
     "github-blog": "GitHub Blog",
@@ -1803,6 +1803,19 @@
       "new": false
     },
     {
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-frontier-ai-arrives-in-laptop-sized-open-models-approximately-11-months-45cdc552.md",
+      "status": "published",
+      "score": 65.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-26",
+      "excerpt": "Epoch AI 분석에 따르면 400억 파라미터 미만 오픈 가중치 모델이 전체 최상위 모델의 성능 추세를 따라잡는 데 평균 11.2개월이 걸렸다. 다만 코딩·추론과 사실 회상 사이의 격차는 크게 달랐다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -3597,15 +3610,15 @@
       "new": false
     },
     {
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "title": "New stool test detects 90% of colorectal cancer cases",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-frontier-ai-arrives-in-laptop-sized-open-models-approximately-11-months-45cdc552.md",
+      "href": "./services/hacker-news/2026-12-new-stool-test-detects-90-of-colorectal-cancer-cases-7daf4610.md",
       "status": "published",
       "score": 65.0,
       "briefed_at": null,
-      "published_at": "2026-12-26",
-      "excerpt": "Epoch AI 분석에 따르면 400억 파라미터 미만 오픈 가중치 모델이 전체 최상위 모델의 성능 추세를 따라잡는 데 평균 11.2개월이 걸렸다. 다만 코딩·추론과 사실 회상 사이의 격차는 크게 달랐다.",
+      "published_at": "2026-12-27",
+      "excerpt": "제네바대 연구진이 대변 속 장내 세균을 아종 단위로 분석하는 머신러닝 모델을 개발해 대장암 사례의 90%를 탐지했다고 밝혔다. 탐지 가능한 암 단계와 병변을 확인할 임상시험이 준비 중이다.",
       "featured": false,
       "new": true
     },
@@ -9211,6 +9224,19 @@
       "excerpt": "피드 기준으로는 Anthropic이 ‘Fable 5’와 ‘Mythos 5’에 대한 접근을 중단하라는 미국 정부의 지시와 관련한 성명서를 공개한 것으로 보입니다. 해커뉴스에서 점수 2,188과 댓글 1,586개로 큰 반응을 일으키고 있습니다. 제공된 정보만 보면 성명서의 구체적 내용이나 정부 지시의 근거·범위는 명확하지…",
       "featured": false,
       "new": false
+    },
+    {
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-json-huang-an-algorithm-for-parsing-json-on-gpus-65057e1f.md",
+      "status": "published",
+      "score": 60.0,
+      "briefed_at": null,
+      "published_at": "2026-12-27",
+      "excerpt": "JSON Huang은 JSON 파싱을 GPU 병렬 연산으로 표현하는 알고리즘이다. 첫 단계에서는 상태 전이 함수와 병렬 접두 스캔을 조합해 이스케이프된 따옴표까지 고려하며 문자열 내부를 판별한다.",
+      "featured": false,
+      "new": true
     },
     {
       "title": "Linux 7.1",
