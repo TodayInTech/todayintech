@@ -1,0 +1,126 @@
+{
+  "generated_at": "2026-12-28T17:45:47.018351+00:00",
+  "generated_for": "2026-12-21",
+  "stage": "writer",
+  "status": "success",
+  "agent": "openai",
+  "git_sha": "ef0db93481be27d9377f498067dce3b9c65c6ea6",
+  "github_run_id": "52350434421",
+  "decision_count": 5,
+  "decision_counts": {
+    "skipped": 3,
+    "published": 2
+  },
+  "decisions": [
+    {
+      "candidate_id": "google-blog:c9b9055a5b4c9d15",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "title": "Here’s how we help cities time traffic lights to cut emissions.",
+      "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video",
+      "article_doc_path": "docs/services/google-blog/2026-12-here-s-how-we-help-cities-time-traffic-lights-to-cut-emissions-c9b9055a.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "기술 동향",
+      "importance_level": "low",
+      "confidence_score": 0.96,
+      "summary_scope": "feed_metadata_only",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "기존 Green Light 이니셔티브를 소개하는 영상이라는 사실 외에 새로운 기술 변화나 구체적인 성과가 확인되지 않아 기술 독자를 위한 독립 브리핑으로는 정보가 부족합니다.",
+      "evidence_basis_ko": [
+        "title",
+        "feed_summary",
+        "tags"
+      ],
+      "candidate_score": 37.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "google-blog:78f8c504bb7bc87e",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "normalized_url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
+      "article_doc_path": "docs/services/google-blog/2026-12-try-the-new-google-finance-app-on-ios-for-real-time-market-data-and-inst-78f8c504.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "제품 출시",
+      "importance_level": "낮음",
+      "confidence_score": 0.91,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "Google Finance의 iOS 출시와 주요 기능을 알리는 짧은 소비자용 공지로, 기술 독자에게 유용한 구현 방식이나 새로운 기술적 변화에 관한 정보가 부족합니다.",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 33.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:cfe41e9e26c3a777",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "normalized_url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "article_doc_path": "docs/services/hacker-news/2026-12-i-got-a-live-feed-of-everyone-s-gemini-chat-titles-cfe41e9e.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "보안",
+      "importance_level": "높음",
+      "confidence_score": 0.97,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "Gemini의 대화 제목과 식별자가 인증되지 않은 구독으로 노출된 원인과 수정 후 검증 결과가 구체적으로 제시돼 있습니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002"
+      ],
+      "candidate_score": 65.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:49611ffbc6911667",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "normalized_url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "article_doc_path": "docs/services/hacker-news/2026-12-typescript-s-new-content-mapper-api-is-a-big-deal-49611ffb.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "개발 도구",
+      "importance_level": "high",
+      "confidence_score": 0.95,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "TypeScript 컴파일러와 편집기에 외부 파일 형식의 타입 검사를 연결하는 새 API로, 프레임워크와 개발 도구 사용자에게 직접적인 의미가 있습니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002"
+      ],
+      "candidate_score": 65.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:fdee3fd67833330c",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Ask HN: What are your predictions for 2027?",
+      "normalized_url": "https://news.ycombinator.com/item?id=50977627",
+      "article_doc_path": "docs/services/hacker-news/2026-12-ask-hn-what-are-your-predictions-for-2027-fdee3fd6.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "커뮤니티",
+      "importance_level": "낮음",
+      "confidence_score": 0.99,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "2027년 전망을 묻는 게시물과 과거 토론 링크만 제공되어 있습니다. 댓글의 실제 예측이나 기술적 근거가 없어 브리핑으로 구성하기에는 정보가 부족합니다.",
+      "evidence_basis_ko": [
+        "제목",
+        "chunk-0001"
+      ],
+      "candidate_score": 60.0,
+      "error_message": null
+    }
+  ]
+}
