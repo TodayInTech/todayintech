@@ -16520,6 +16520,76 @@
       "status": "published",
       "briefed_at": "2026-12-28T12:40:17.042490Z",
       "candidate_score": 39.0
+    },
+    "cf141fdc12f8c7b19cbcf64507cfe5ff563ea38aa496005d2a8c26f92cba0a45": {
+      "normalized_url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "title_fingerprint": "advancing the model hardware standard with arm",
+      "service_key": "anthropic-blog",
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "article_doc_path": "docs/services/anthropic-blog/2026-12-advancing-the-model-hardware-standard-with-arm-cf141fdc.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T13:27:57.240613Z",
+      "candidate_score": 40.0
+    },
+    "59bc889e8b95300072b5c59c9372646886efb24e4fc3e8613497e42a63c4465d": {
+      "normalized_url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
+      "title_fingerprint": "how to use evals to make github copilot more effective",
+      "service_key": "github-blog",
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "article_doc_path": "docs/services/github-blog/2026-12-how-to-use-evals-to-make-github-copilot-more-effective-59bc889e.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T13:27:57.240651Z",
+      "candidate_score": 37.0
+    },
+    "c876e3b0ceac1fe4b518e30c1426f4d4266c84d3291405edbb256d986edafb0c": {
+      "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
+      "title_fingerprint": "gemini decision 2 a frontier decision model",
+      "service_key": "google-blog",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "article_doc_path": "docs/services/google-blog/2026-12-gemini-decision-2-a-frontier-decision-model-c876e3b0.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T13:27:57.240659Z",
+      "candidate_score": 37.0
+    },
+    "624afa75f327c5f9ad8d2e783491e81f73af930faf70006385593f6ceb7175d9": {
+      "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+      "title_fingerprint": "advancing frontier cyber defense with gemini titanium",
+      "service_key": "google-blog",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "article_doc_path": "docs/services/google-blog/2026-12-advancing-frontier-cyber-defense-with-gemini-titanium-624afa75.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T13:27:57.240663Z",
+      "candidate_score": 34.0
+    },
+    "aca19848d698d837b3fd32cb684da0df581ed05ca41927ede1f84131ec9a2622": {
+      "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
+      "title_fingerprint": "gemini live 1 and gemini live duplex 1",
+      "service_key": "hacker-news",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "article_doc_path": "docs/services/hacker-news/2026-12-gemini-live-1-and-gemini-live-duplex-1-aca19848.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T13:27:57.240668Z",
+      "candidate_score": 66.0
+    },
+    "1b120732bd2e080f5d992432c1ef89283191dc8d7aa9dc3a74b7f86e8101d456": {
+      "normalized_url": "https://redis.io/blog/security-incident-redis-development-systems-122026",
+      "title_fingerprint": "redis confirms breach 8 4 mb of backups from 26 customer databases taken",
+      "service_key": "hacker-news",
+      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "article_doc_path": "docs/services/hacker-news/2026-12-redis-confirms-breach-8-4-mb-of-backups-from-26-customer-databases-taken-1b120732.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T13:27:57.240673Z",
+      "candidate_score": 64.8
+    },
+    "b9e09e746230010f2793a56022ca4a67674d8a5290fa90343a9b77e1a738c035": {
+      "normalized_url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "title_fingerprint": "how deutsche telekom turns conversation into connection",
+      "service_key": "openai-blog",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "article_doc_path": "docs/services/openai-blog/2026-12-how-deutsche-telekom-turns-conversation-into-connection-b9e09e74.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T13:27:57.240677Z",
+      "candidate_score": 43.0
     }
   }
 }

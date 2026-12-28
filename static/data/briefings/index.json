@@ -1,5 +1,5 @@
 {
-  "generated_for": "2026-12-16",
+  "generated_for": "2026-12-17",
   "services": {
     "anthropic-blog": "Anthropic Blog",
     "github-blog": "GitHub Blog",
@@ -295,6 +295,19 @@
       "new": false
     },
     {
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-we-call-upon-congress-to-protect-open-source-and-open-weight-a-i-fec49a11.md",
+      "status": "published",
+      "score": 70.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-16",
+      "excerpt": "미국 의회에 오픈소스·오픈 가중치 AI 보호를 촉구하는 공개서한이 나왔다. 서한은 TRACE 법안의 지정 외국산 모델 이용자 신원 수집 요구가 익명 연구와 지식 접근을 위축시킬 수 있다고 주장한다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -490,19 +503,6 @@
       "new": false
     },
     {
-      "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "service_key": "hacker-news",
-      "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-we-call-upon-congress-to-protect-open-source-and-open-weight-a-i-fec49a11.md",
-      "status": "published",
-      "score": 70.0,
-      "briefed_at": null,
-      "published_at": "2026-12-16",
-      "excerpt": "미국 의회에 오픈소스·오픈 가중치 AI 보호를 촉구하는 공개서한이 나왔다. 서한은 TRACE 법안의 지정 외국산 모델 이용자 신원 수집 요구가 익명 연구와 지식 접근을 위축시킬 수 있다고 주장한다.",
-      "featured": false,
-      "new": true
-    },
-    {
       "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -642,6 +642,19 @@
       "briefed_at": "2026-11-03",
       "published_at": "2026-11-02",
       "excerpt": "Momentic은 에이전트 기반 자동 QA 플랫폼 'Mo'를 정식 출시했다. 웹·iOS·Android를 직접 탐색해 버그를 재현·분류하고 자가 치유·트리아지와 PR/CI 연동, plain‑English YAML 테스트로 테스트 유지비를 낮추는 것이 핵심 변화입니다.",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "AI attack tools are making margin calls on tech debt",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-ai-attack-tools-are-making-margin-calls-on-tech-debt-54c34293.md",
+      "status": "published",
+      "score": 68.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-16",
+      "excerpt": "AI 공격 도구 ARTEX가 기존 취약점과 노출된 자격 증명을 빠르게 결합하면서 오래된 시스템의 보안 부채가 새로운 위험으로 떠올랐다. 보안업계는 패치 직후 공격과 짧은 시간에 집중되는 비정상 활동에 주목하고 있다.",
       "featured": false,
       "new": false
     },
@@ -826,19 +839,6 @@
       "excerpt": "저비용 오픈웨이트 모델인 GLM 5.2를 소규모 영국 회사의 분기별 부가가치세(VAT) 신고에 적용한 벤치마크는 실무적 의미가 큰 결과를 보여준다. 벤치마크 대상은 Vineyard Finance의 2026년 1분기 장부(59건)이며, 모델은 GCP 인스턴스에서 사전 인증된 CLI 도구를 통해 회계 소프트웨어에 거래를 입…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "AI attack tools are making margin calls on tech debt",
-      "service_key": "hacker-news",
-      "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-ai-attack-tools-are-making-margin-calls-on-tech-debt-54c34293.md",
-      "status": "published",
-      "score": 68.0,
-      "briefed_at": null,
-      "published_at": "2026-12-16",
-      "excerpt": "AI 공격 도구 ARTEX가 기존 취약점과 노출된 자격 증명을 빠르게 결합하면서 오래된 시스템의 보안 부채가 새로운 위험으로 떠올랐다. 보안업계는 패치 직후 공격과 짧은 시간에 집중되는 비정상 활동에 주목하고 있다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "Show HN: Gemini 4 Argon plays StarCraft",
@@ -1593,6 +1593,19 @@
       "excerpt": "피드 기준으로는 덴마크의 프라이버시 활동가 Lars Andersen이 경찰에 의해 급습되었다는 트윗이 유통되었고, 해당 소식이 Hacker News에서 활발히 공유되어 많은 토론을 촉발하고 있습니다. 제공된 정보는 트윗 원문 링크와 HN 토론 스레드 포인터, 2026-06-22 게시 시점, 그리고 HN 포인트(240)와…",
       "featured": false,
       "new": false
+    },
+    {
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-gemini-live-1-and-gemini-live-duplex-1-aca19848.md",
+      "status": "published",
+      "score": 66.0,
+      "briefed_at": null,
+      "published_at": "2026-12-16",
+      "excerpt": "Google이 실시간 대화 모델 Gemini Live 1과 음성·영상을 동시에 처리하는 Gemini Live Duplex 1을 공개했다. 두 모델은 Live Interactions API로 제공되며, 캐시된 입력 토큰에 95% 할인이 적용된다.",
+      "featured": false,
+      "new": true
     },
     {
       "title": "Tencent Releases and Open-Sources Tencent Hy4 Preview",
@@ -3478,6 +3491,19 @@
       "excerpt": "작성자는 13년째 NameCheap 고객으로, 자신 명의(이름·주소·전화)로 등록해 관리하던 동아리 .com 도메인에서 발생한 계정 탈취 사례를 설명한다. 리더 교체 과정에서 새 리더가 도메인의 호스팅사가 NameCheap임을 확인하고 비밀번호 초기화를 시도했고, 작성자는 비밀번호 재설정 이메일을 받고 즉시 “내가 요청…",
       "featured": false,
       "new": false
+    },
+    {
+      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-redis-confirms-breach-8-4-mb-of-backups-from-26-customer-databases-taken-1b120732.md",
+      "status": "published",
+      "score": 64.8,
+      "briefed_at": null,
+      "published_at": "2026-12-16",
+      "excerpt": "Redis가 개발 시스템 침해로 고객 데이터베이스 26개의 백업 8.4MB가 유출됐다고 밝혔습니다. packages.redis.io 사용자는 다음 설치나 업데이트 전에 교체된 서명 키를 설정해야 합니다.",
+      "featured": false,
+      "new": true
     },
     {
       "title": "Apple Watch Series 12",
@@ -10565,6 +10591,19 @@
       "new": false
     },
     {
+      "title": "A more helpful creative agent in Google Flow",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-12-a-more-helpful-creative-agent-in-google-flow-a1bd67d3.md",
+      "status": "published",
+      "score": 45.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-15",
+      "excerpt": "Google이 Flow에서 최대 60초 분량의 다중 숏 영상을 하나의 대화 스레드로 기획·생성·편집하는 에이전트를 선보였다. 적격 Google AI Ultra 구독자에게 먼저 제공하고 2027년 초 더 넓게 출시할 예정이다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "New updates to SynthID Detector",
       "service_key": "google-blog",
       "service_name": "Google Blog",
@@ -10693,19 +10732,6 @@
       "excerpt": "미 캘리포니아 반덴버그 우주군 기지에서 세 대의 추가 FireSat 위성이 성공적으로 발사되며 FireSat 프로그램이 확장됐다. 이 프로그램은 비영리 단체 Earth Fire Alliance(EFA)가 주도하는 글로벌 이니셔티브로, 소방 기관이 산불이 번지기 전에 감지할 수 있도록 연속적인 관측을 제공하는 목적형 성층…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "A more helpful creative agent in Google Flow",
-      "service_key": "google-blog",
-      "service_name": "Google Blog",
-      "href": "./services/google-blog/2026-12-a-more-helpful-creative-agent-in-google-flow-a1bd67d3.md",
-      "status": "published",
-      "score": 45.0,
-      "briefed_at": null,
-      "published_at": "2026-12-15",
-      "excerpt": "Google이 Flow에서 최대 60초 분량의 다중 숏 영상을 하나의 대화 스레드로 기획·생성·편집하는 에이전트를 선보였다. 적격 Google AI Ultra 구독자에게 먼저 제공하고 2027년 초 더 넓게 출시할 예정이다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "AI use is accelerating. So is the gap between companies.",
@@ -11241,6 +11267,19 @@
       "new": false
     },
     {
+      "title": "Dynamic Weird Machine Programming",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-12-dynamic-weird-machine-programming-e86aae62.md",
+      "status": "published",
+      "score": 43.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-15",
+      "excerpt": "OpenAI는 NGINX HTTP/2 취약점 시험에서 GPT-6 Cyber가 실행 중 대상 상태에 맞춰 공격 경로를 조정해, 기존 방식이 매번 실패한 조건에서 모든 시험에서 코드 실행에 성공했다고 밝혔다. 수정 버전은 NGINX Open Source 1.31.9와 1.30.7이다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "Introducing GPT‑6.3 Astra",
       "service_key": "openai-blog",
       "service_name": "OpenAI Blog",
@@ -11566,17 +11605,30 @@
       "new": false
     },
     {
-      "title": "Dynamic Weird Machine Programming",
+      "title": "How Deutsche Telekom turns conversation into connection",
       "service_key": "openai-blog",
       "service_name": "OpenAI Blog",
-      "href": "./services/openai-blog/2026-12-dynamic-weird-machine-programming-e86aae62.md",
+      "href": "./services/openai-blog/2026-12-how-deutsche-telekom-turns-conversation-into-connection-b9e09e74.md",
       "status": "published",
       "score": 43.0,
       "briefed_at": null,
-      "published_at": "2026-12-15",
-      "excerpt": "OpenAI는 NGINX HTTP/2 취약점 시험에서 GPT-6 Cyber가 실행 중 대상 상태에 맞춰 공격 경로를 조정해, 기존 방식이 매번 실패한 조건에서 모든 시험에서 코드 실행에 성공했다고 밝혔다. 수정 버전은 NGINX Open Source 1.31.9와 1.30.7이다.",
+      "published_at": "2026-12-16",
+      "excerpt": "도이체텔레콤이 OpenAI 모델을 통신망에 통합해 별도 앱이나 스마트폰 없이 이용할 수 있는 실시간 통화 번역 서비스를 출시했다. 개발팀은 Codex로 시험용 프로토타입을 빠르게 만들고 번역 범위를 벗어나는 모델 동작도 점검했다.",
       "featured": false,
       "new": true
+    },
+    {
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "href": "./services/github-blog/2026-12-how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks-e77b64fd.md",
+      "status": "published",
+      "score": 42.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-15",
+      "excerpt": "GitHub는 Terminal-Bench 4.1에서 Copilot Fusion Max가 당시 차순위인 Claude Code·Opus 5.5 Max보다 시도당 에너지를 41% 적게 사용한 것으로 추정했다. 직접 측정이 아닌 토큰 사용량 기반 추정치이며, 더 적은 전력을 쓴 오픈 웨이트 모델도 있었다.",
+      "featured": false,
+      "new": false
     },
     {
       "title": "Update on the May 2026 GitHub security incident",
@@ -12292,19 +12344,6 @@
       "excerpt": "피드 기준으로는 Preply가 OpenAI를 활용해 AI가 생성한 수업 요약을 도입했다고 합니다. 이 기능은 개인화된 피드백과 언어 학습 연습 문제를 함께 제공하는 것으로 요약되어 있습니다. 제공된 정보만 보면 인간 튜터와 AI를 결합해 학습 경험을 개인화하려는 사례로 보입니다. 다만 통합 방식과 기술적 세부사항은 피드…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-      "service_key": "github-blog",
-      "service_name": "GitHub Blog",
-      "href": "./services/github-blog/2026-12-how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks-e77b64fd.md",
-      "status": "published",
-      "score": 42.0,
-      "briefed_at": null,
-      "published_at": "2026-12-15",
-      "excerpt": "GitHub는 Terminal-Bench 4.1에서 Copilot Fusion Max가 당시 차순위인 Claude Code·Opus 5.5 Max보다 시도당 에너지를 41% 적게 사용한 것으로 추정했다. 직접 측정이 아닌 토큰 사용량 기반 추정치이며, 더 적은 전력을 쓴 오픈 웨이트 모델도 있었다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
@@ -13347,6 +13386,32 @@
       "new": false
     },
     {
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "service_key": "anthropic-blog",
+      "service_name": "Anthropic Blog",
+      "href": "./services/anthropic-blog/2026-12-advancing-the-model-hardware-standard-with-arm-cf141fdc.md",
+      "status": "published",
+      "score": 40.0,
+      "briefed_at": null,
+      "published_at": "2026-12-16",
+      "excerpt": "Anthropic이 Arm, HHMI Janelia와 함께 AI 에이전트의 물리 장비 제어 규격인 MHS를 센서와 로봇 등으로 확대하고 있다. 네트워크상 다수 장비 제어와 저전력 기기 지원을 추진하며 표준의 오픈소스화도 준비 중이다.",
+      "featured": false,
+      "new": true
+    },
+    {
+      "title": "The judgement bubble",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-12-the-judgement-bubble-4e15380e.md",
+      "status": "published",
+      "score": 39.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-15",
+      "excerpt": "Hemanth Asirvatham과 Elliott Mokski는 초지능 AI의 조언도 전달과 수용에 비용이 들기 때문에 인간의 판단을 모두 대체하지는 못한다는 견해를 제시했다. 업무가 비동기 산출물 중심인지 실시간 대응 중심인지에 따라 판단의 여지도 달라진다는 주장이다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "Investing in San Francisco",
       "service_key": "openai-blog",
       "service_name": "OpenAI Blog",
@@ -14359,19 +14424,6 @@
       "excerpt": "피드 기준으로는 GitHub가 대규모 비밀 스캐닝의 오탐을 줄이기 위해 검증 단계에 컨텍스트 인식 LLM 추론을 도입했다고 보고했습니다. 이 변화는 경보의 잡음을 줄여 신뢰성과 실행 가능성을 높이는 것을 목표로 합니다. 제공된 정보만 보면 구체적 구현·평가 수치 등 상세는 없으므로, 실무 적용이나 기술적 검토는 원문 확…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "The judgement bubble",
-      "service_key": "openai-blog",
-      "service_name": "OpenAI Blog",
-      "href": "./services/openai-blog/2026-12-the-judgement-bubble-4e15380e.md",
-      "status": "published",
-      "score": 39.0,
-      "briefed_at": null,
-      "published_at": "2026-12-15",
-      "excerpt": "Hemanth Asirvatham과 Elliott Mokski는 초지능 AI의 조언도 전달과 수용에 비용이 들기 때문에 인간의 판단을 모두 대체하지는 못한다는 견해를 제시했다. 업무가 비동기 산출물 중심인지 실시간 대응 중심인지에 따라 판단의 여지도 달라진다는 주장이다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "Honoring human rights defenders",
@@ -15932,6 +15984,32 @@
       "excerpt": "제공된 메타데이터에 따르면 GitHub는 Copilot CLI의 위임(delegation) 결정을 더 선택적으로 만들기 위한 개선을 발표했습니다. 피드 기준으로는 오케스트레이션 향상, 핸드오프 감소, 더 빠른 진행을 목표로 했고 새 설정(토글)은 추가하지 않았다고 요약됩니다. 해당 내용은 GitHub Copilot 사용…",
       "featured": false,
       "new": false
+    },
+    {
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "href": "./services/github-blog/2026-12-how-to-use-evals-to-make-github-copilot-more-effective-59bc889e.md",
+      "status": "published",
+      "score": 37.0,
+      "briefed_at": null,
+      "published_at": "2026-12-16",
+      "excerpt": "GitHub가 Copilot Evals로 스킬의 테스트 사례와 채점 기준을 만들고, 실패를 수정하며 모델별 품질과 비용을 비교하는 방법을 안내했습니다. 반복 실행과 채점 기준 검토를 통해 일회성 통과에 의존하지 않는 평가를 강조합니다.",
+      "featured": false,
+      "new": true
+    },
+    {
+      "title": "Gemini Decision 2: A frontier decision model",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-12-gemini-decision-2-a-frontier-decision-model-c876e3b0.md",
+      "status": "published",
+      "score": 37.0,
+      "briefed_at": null,
+      "published_at": "2026-12-15",
+      "excerpt": "Google이 텍스트·영상·음성 등을 입력받아 여러 판단을 한 번에 반환하는 Gemini Decision 2를 출시했다. 전작보다 빠르고 긴 맥락과 멀티모달 평가 정확도가 개선됐으며, API 입력 요금은 100만 토큰당 0.10달러다.",
+      "featured": false,
+      "new": true
     },
     {
       "title": "Preserving human understanding in the age of superintelligence",
@@ -18313,6 +18391,32 @@
       "new": false
     },
     {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-12-advancing-frontier-cyber-defense-with-gemini-titanium-624afa75.md",
+      "status": "published",
+      "score": 34.0,
+      "briefed_at": null,
+      "published_at": "2026-12-16",
+      "excerpt": "Google이 취약점 탐지와 패치, 침투 테스트 등을 위한 보안 특화 모델 Gemini Titanium을 공개했다. 승인된 파트너에게 새 Fairwind Beacon 등급을 통해 제공하며, API 가격과 단계적 출시 계획도 밝혔다.",
+      "featured": false,
+      "new": true
+    },
+    {
+      "title": "Introducing Lyria 4 in Google Flow Music",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-12-introducing-lyria-4-in-google-flow-music-7a6dc645.md",
+      "status": "published",
+      "score": 33.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-15",
+      "excerpt": "Google이 Flow Music에 음악 생성 모델 Lyria 4를 출시했다. 음성·악기 녹음을 참조해 곡을 만들고, 기존 멜로디를 유지하면서 특정 구간이나 가사, 개별 스템을 수정할 수 있다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
       "service_key": "openai-blog",
       "service_name": "OpenAI Blog",
@@ -18508,17 +18612,17 @@
       "new": false
     },
     {
-      "title": "Introducing Lyria 4 in Google Flow Music",
+      "title": "Announcing the first research projects selected for REPLIQA",
       "service_key": "google-blog",
       "service_name": "Google Blog",
-      "href": "./services/google-blog/2026-12-introducing-lyria-4-in-google-flow-music-7a6dc645.md",
+      "href": "./services/google-blog/2026-12-announcing-the-first-research-projects-selected-for-repliqa-902824ab.md",
       "status": "published",
-      "score": 33.0,
-      "briefed_at": null,
+      "score": 32.0,
+      "briefed_at": "2026-12-28",
       "published_at": "2026-12-15",
-      "excerpt": "Google이 Flow Music에 음악 생성 모델 Lyria 4를 출시했다. 음성·악기 녹음을 참조해 곡을 만들고, 기존 멜로디를 유지하면서 특정 구간이나 가사, 개별 스템을 수정할 수 있다.",
+      "excerpt": "Google과 5개 대학이 양자 기술을 생명과학에 접목하는 REPLIQA의 첫 연구 과제 7개를 선정했습니다. 양자 센서와 생물학적 영상, 뇌 오가노이드 등을 연구하며 Google.org는 신진 연구자 지원금 100만 달러를 추가합니다.",
       "featured": false,
-      "new": true
+      "new": false
     },
     {
       "title": "Creative coding from algoraves to quantum computing",
@@ -18716,17 +18820,17 @@
       "new": false
     },
     {
-      "title": "Announcing the first research projects selected for REPLIQA",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
       "service_key": "google-blog",
       "service_name": "Google Blog",
-      "href": "./services/google-blog/2026-12-announcing-the-first-research-projects-selected-for-repliqa-902824ab.md",
+      "href": "./services/google-blog/2026-12-how-gemini-4-is-helping-scientists-accelerate-their-research-a97f5886.md",
       "status": "published",
-      "score": 32.0,
-      "briefed_at": null,
+      "score": 31.0,
+      "briefed_at": "2026-12-28",
       "published_at": "2026-12-15",
-      "excerpt": "Google과 5개 대학이 양자 기술을 생명과학에 접목하는 REPLIQA의 첫 연구 과제 7개를 선정했습니다. 양자 센서와 생물학적 영상, 뇌 오가노이드 등을 연구하며 Google.org는 신진 연구자 지원금 100만 달러를 추가합니다.",
+      "excerpt": "Google이 Gemini와 에이전트 플랫폼 Antigravity를 활용한 과학 연구 사례를 공개했습니다. 단백질 구조 예측과 효소 실험 결과, 오픈소스 시뮬레이션 성능 개선 및 연구자 대상 무료 접근 현황을 제시했습니다.",
       "featured": false,
-      "new": true
+      "new": false
     },
     {
       "title": "Supporting the U.S. government's guidance on post-quantum cryptography",
@@ -18885,17 +18989,30 @@
       "new": false
     },
     {
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "service_key": "google-blog",
-      "service_name": "Google Blog",
-      "href": "./services/google-blog/2026-12-how-gemini-4-is-helping-scientists-accelerate-their-research-a97f5886.md",
+      "title": "Disrupting a deceptive recruitment operation",
+      "service_key": "anthropic-blog",
+      "service_name": "Anthropic Blog",
+      "href": "./services/anthropic-blog/2026-12-disrupting-a-deceptive-recruitment-operation-8613b98d.md",
       "status": "published",
-      "score": 31.0,
-      "briefed_at": null,
+      "score": 30.0,
+      "briefed_at": "2026-12-28",
       "published_at": "2026-12-15",
-      "excerpt": "Google이 Gemini와 에이전트 플랫폼 Antigravity를 활용한 과학 연구 사례를 공개했습니다. 단백질 구조 예측과 효소 실험 결과, 오픈소스 시뮬레이션 성능 개선 및 연구자 대상 무료 접근 현황을 제시했습니다.",
+      "excerpt": "Anthropic은 러시아군에 외국인을 기만적으로 모집한 조직이 Claude를 활용해 모집 관리 시스템과 감시 앱을 개발했다고 밝혔다. Meta와 OpenAI도 관련 활동을 적발하고 계정을 차단했다.",
       "featured": false,
-      "new": true
+      "new": false
+    },
+    {
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "service_key": "anthropic-blog",
+      "service_name": "Anthropic Blog",
+      "href": "./services/anthropic-blog/2026-12-policy-principles-for-embedding-independent-evaluators-in-frontier-ai-co-18c4d44b.md",
+      "status": "published",
+      "score": 30.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-15",
+      "excerpt": "Anthropic이 프런티어 AI 기업에 독립 평가자를 상주시키는 법률을 2027년에 도입하자고 제안했다. 내부 안전팀에 준하는 접근권과 독립적인 보고, 중대한 위험에 대한 정부 개입 권한이 핵심이다.",
+      "featured": false,
+      "new": false
     },
     {
       "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
@@ -19793,32 +19910,6 @@
       "excerpt": "피드 기준으로는 Anthropic이 타타 컨설턴시 서비스(TCS)와 파트너십을 발표했습니다. TCS는 전 세계 56개국의 약 50,000명 직원에게 Claude를 제공한다고 전해집니다. 제공된 정보만 보면 TCS는 금융, 의료, 공공 부문 등 규제가 많은 산업을 대상으로 Claude 기반 제품을 개발하고 Claude 파…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
-      "service_key": "anthropic-blog",
-      "service_name": "Anthropic Blog",
-      "href": "./services/anthropic-blog/2026-12-policy-principles-for-embedding-independent-evaluators-in-frontier-ai-co-18c4d44b.md",
-      "status": "published",
-      "score": 30.0,
-      "briefed_at": null,
-      "published_at": "2026-12-15",
-      "excerpt": "Anthropic이 프런티어 AI 기업에 독립 평가자를 상주시키는 법률을 2027년에 도입하자고 제안했다. 내부 안전팀에 준하는 접근권과 독립적인 보고, 중대한 위험에 대한 정부 개입 권한이 핵심이다.",
-      "featured": false,
-      "new": true
-    },
-    {
-      "title": "Disrupting a deceptive recruitment operation",
-      "service_key": "anthropic-blog",
-      "service_name": "Anthropic Blog",
-      "href": "./services/anthropic-blog/2026-12-disrupting-a-deceptive-recruitment-operation-8613b98d.md",
-      "status": "published",
-      "score": 30.0,
-      "briefed_at": null,
-      "published_at": "2026-12-15",
-      "excerpt": "Anthropic은 러시아군에 외국인을 기만적으로 모집한 조직이 Claude를 활용해 모집 관리 시스템과 감시 앱을 개발했다고 밝혔다. Meta와 OpenAI도 관련 활동을 적발하고 계정을 차단했다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "Our work with the Farm Bureau to support U.S. farmers",
