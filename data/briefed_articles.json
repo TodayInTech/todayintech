@@ -17060,6 +17060,26 @@
       "status": "published",
       "briefed_at": "2026-12-28T18:36:38.436275Z",
       "candidate_score": 60.0
+    },
+    "122c968d7950af2b5e42167eaa899f3ecdbcd4dd474e21744f3103f89c613cfc": {
+      "normalized_url": "https://freenet.org/about/news/freenet-1-0",
+      "title_fingerprint": "freenet 1 0",
+      "service_key": "hacker-news",
+      "title": "Freenet 1.0",
+      "article_doc_path": "docs/services/hacker-news/2026-12-freenet-1-0-122c968d.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T18:43:35.988801Z",
+      "candidate_score": 60.0
+    },
+    "c84cd62b2429dd7bf5482a8baedafea26498f2b1d9b13b34ac2c901d6c135318": {
+      "normalized_url": "https://austinhenley.com/blog/challengingprojects.html",
+      "title_fingerprint": "challenging projects every programmer should try 2019",
+      "service_key": "hacker-news",
+      "title": "Challenging projects every programmer should try (2019)",
+      "article_doc_path": "docs/services/hacker-news/2026-12-challenging-projects-every-programmer-should-try-2019-c84cd62b.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T18:43:35.988836Z",
+      "candidate_score": 50.6
     }
   }
 }

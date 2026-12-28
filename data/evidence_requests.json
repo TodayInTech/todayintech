@@ -7380,5 +7380,62 @@
     "recovered_at": null,
     "extraction_method": null,
     "token_count": 0
+  },
+  "https://twitter.com/_sholtodouglas/status/2136543791209455758": {
+    "candidate": {
+      "candidate_id": "hacker-news:1259f653ad5863e4",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "article": {
+        "source": "Hacker News",
+        "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+        "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+        "published_at": "2026-12-25T19:58:31Z",
+        "collected_at": "2026-12-26T02:00:46.314916Z",
+        "summary": "<p>Article URL: <a href=\"https://twitter.com/_sholtodouglas/status/2136543791209455758\">https://twitter.com/_sholtodouglas/status/2136543791209455758</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51053188\">https://news.ycombinator.com/item?id=51053188</a></p>\n<p>Points: 210</p>\n<p># Comments: 124</p>",
+        "authors": [
+          "enraged_camel"
+        ],
+        "tags": [],
+        "metadata": {
+          "rss_rank": 9,
+          "hn_points": 210,
+          "hn_comments": 124,
+          "hn_comments_url": "https://news.ycombinator.com/item?id=51053188"
+        }
+      },
+      "normalized_url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "url_hash": "1259f653ad5863e4995a21d168121dd4e6800cf6d3020a30c50d33e826d873a1",
+      "title_fingerprint": "anthropic employee confirms opus 5 6 s paranoia about rules and guardrails",
+      "feed_summary": "<p>Article URL: <a href=\"https://twitter.com/_sholtodouglas/status/2136543791209455758\">https://twitter.com/_sholtodouglas/status/2136543791209455758</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51053188\">https://news.ycombinator.com/item?id=51053188</a></p>\n<p>Points: 210</p>\n<p># Comments: 124</p>",
+      "suggested_doc_key": "2026-12-anthropic-employee-confirms-opus-5-6-s-paranoia-about-rules-and-guardrai-1259f653",
+      "suggested_article_path": "docs/services/hacker-news/2026-12-anthropic-employee-confirms-opus-5-6-s-paranoia-about-rules-and-guardrai-1259f653.md",
+      "candidate_score": 61.0,
+      "ranking_signals": {
+        "source_priority": 5,
+        "age_days": 0,
+        "freshness_score": 20.0,
+        "high_signal_count": 0,
+        "low_signal_count": 0,
+        "hn_points_score": 20.0,
+        "hn_comments_score": 15.0,
+        "rss_rank_score": 1.0
+      },
+      "ranking_reasons_ko": [
+        "서비스 기본 가중치 5점을 적용했습니다.",
+        "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+        "Hacker News 점수 210점을 반응 신호로 반영했습니다.",
+        "Hacker News 댓글 124개를 토론 신호로 반영했습니다.",
+        "RSS 순위 9위를 우선순위 신호로 반영했습니다."
+      ],
+      "excluded_reason": null
+    },
+    "status": "pending",
+    "attempts": 0,
+    "next_attempt_at": "2026-12-27T02:00:50.817632Z",
+    "last_failure": "thin_content",
+    "recovered_at": null,
+    "extraction_method": null,
+    "token_count": 0
   }
 }

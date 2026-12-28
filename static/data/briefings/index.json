@@ -1,5 +1,5 @@
 {
-  "generated_for": "2026-12-25",
+  "generated_for": "2026-12-26",
   "services": {
     "anthropic-blog": "Anthropic Blog",
     "github-blog": "GitHub Blog",
@@ -548,11 +548,11 @@
       "href": "./services/hacker-news/2026-12-backdoor-in-upstream-anacron-since-dec-2025-ba7dd503.md",
       "status": "published",
       "score": 69.6,
-      "briefed_at": null,
+      "briefed_at": "2026-12-28",
       "published_at": "2026-12-24",
       "excerpt": "Google 보안 연구진이 Debian 패키지 감사 중 anacron 2.3-46부터 2.3-53까지 영향을 주는 백도어를 발견했습니다. 특정 해시와 일치하는 4KB 페이로드를 루트 권한으로 실행하도록 숨겨졌지만, 실제 페이로드는 확인되지 않았습니다.",
       "featured": false,
-      "new": true
+      "new": false
     },
     {
       "title": "Muse Glimmer 1.5",
@@ -1799,6 +1799,19 @@
       "briefed_at": "2026-06-29",
       "published_at": "2026-06-29",
       "excerpt": "인터넷이 강력한 소통 도구임에도 불구하고 그 기반 인프라가 사용자 데이터 수집과 주의력 착취로 활용돼 왔다는 문제의식에서 출발한다는 점을 Human-Centered Computing Foundation(HCCF)이 제기한다. HCCF는 웹을 위한 대안적 아키텍처를 만들겠다는 비전을 제시하며, 인간 중심적 기술 원칙을 전…",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-fd9eeb21.md",
+      "status": "published",
+      "score": 65.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-24",
+      "excerpt": "젠슨 황 엔비디아 CEO가 여러 분야에서 최전선 AI 모델을 개발하겠다고 밝혔다. 언어 모델은 파트너가 후속 학습해 전문화하는 전략을 제시했고, 칩 통제를 위해 일부 공급망에서는 판매 대신 임대하겠다는 구상도 공개했다.",
       "featured": false,
       "new": false
     },
@@ -3582,19 +3595,6 @@
       "excerpt": "피드 기준으로는 원문 전문이 제공되지 않습니다. 제목 'There is a shadow hanging over this Fable thing'은 Fable 관련 사안에 문제 제기나 우려가 있다는 인상을 줍니다. 이 글은 Hacker News에서 높은 관심을 받았습니다(포인트 216, 댓글 190). 자세한 주장과 근거는…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "service_key": "hacker-news",
-      "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-fd9eeb21.md",
-      "status": "published",
-      "score": 65.0,
-      "briefed_at": null,
-      "published_at": "2026-12-24",
-      "excerpt": "젠슨 황 엔비디아 CEO가 여러 분야에서 최전선 AI 모델을 개발하겠다고 밝혔다. 언어 모델은 파트너가 후속 학습해 전문화하는 전략을 제시했고, 칩 통제를 위해 일부 공급망에서는 판매 대신 임대하겠다는 구상도 공개했다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
@@ -5699,6 +5699,19 @@
       "briefed_at": "2026-10-13",
       "published_at": "2026-10-12",
       "excerpt": "Agent37은 AI 에이전트를 위한 '저비용 샌드박스'를 표방하며 호스트당 평균 비용을 업계의 10% 이하로 낮췄다고 소개한다. 창업자 비슈누는 고객당 평균 지출을 월 $0.37로 제시하고, 무료 플랜의 인프라 비용은 사용자당 월 $0.05~$0.10 수준이라고 밝힌다. 초기에는 OpenClaw 래퍼로 시작했으나 다양…",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "Tell HN: Merry Christmas",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-tell-hn-merry-christmas-a38c0f52.md",
+      "status": "published",
+      "score": 60.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-24",
+      "excerpt": "Hacker News에 1980년대 멜로디 칩 UM66T의 가상 ROM 재구성 자료가 공개됐습니다. 6비트 음표 인코딩과 LFSR 시프트 횟수를 이용한 음계 주파수 계산을 보여줍니다.",
       "featured": false,
       "new": false
     },
@@ -9174,15 +9187,15 @@
       "new": false
     },
     {
-      "title": "Tell HN: Merry Christmas",
+      "title": "Freenet 1.0",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-tell-hn-merry-christmas-a38c0f52.md",
+      "href": "./services/hacker-news/2026-12-freenet-1-0-122c968d.md",
       "status": "published",
       "score": 60.0,
       "briefed_at": null,
-      "published_at": "2026-12-24",
-      "excerpt": "Hacker News에 1980년대 멜로디 칩 UM66T의 가상 ROM 재구성 자료가 공개됐습니다. 6비트 음표 인코딩과 LFSR 시프트 횟수를 이용한 음계 주파수 계산을 보여줍니다.",
+      "published_at": "2026-12-25",
+      "excerpt": "분산 애플리케이션 플랫폼 Freenet이 네트워크 운영 1년 만에 1.0을 출시했다. 프로젝트는 기존에 배포된 계약과의 호환성을 유지하겠다고 약속하면서도 플랫폼이 여전히 실험적이라고 밝혔다.",
       "featured": false,
       "new": true
     },
@@ -10121,6 +10134,19 @@
       "excerpt": "F*는 의존형 타입의 표현력과 SMT 기반 자동 증명 및 전술 기반 상호작용적 정리 증명을 결합한 범용 증명지향 프로그래밍 언어로, 순수 함수형과 효과 지향 프로그래밍을 모두 지원합니다. 기본적으로 OCaml로 컴파일되지만, F#·C·Wasm(KaRaMeL)·어셈블리(Vale) 등 다양한 대상로 추출할 수 있는 점과 L…",
       "featured": false,
       "new": false
+    },
+    {
+      "title": "Challenging projects every programmer should try (2019)",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-challenging-projects-every-programmer-should-try-2019-c84cd62b.md",
+      "status": "published",
+      "score": 50.6,
+      "briefed_at": null,
+      "published_at": "2026-12-25",
+      "excerpt": "2019년에 소개된 개발 학습용 프로젝트들이 Hacker News에서 다시 주목받고 있다. 텍스트 편집기와 컴파일러 등을 직접 만들며 자료구조와 언어 처리의 실제 문제를 익히는 접근이다.",
+      "featured": false,
+      "new": true
     },
     {
       "title": "Bringing real-time security oversight to AI agents",
