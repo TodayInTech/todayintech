@@ -1,5 +1,5 @@
 {
-  "generated_for": "2026-12-20",
+  "generated_for": "2026-12-21",
   "services": {
     "anthropic-blog": "Anthropic Blog",
     "github-blog": "GitHub Blog",
@@ -139,6 +139,19 @@
       "new": false
     },
     {
+      "title": "Don't Pay Claude API Rates",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-don-t-pay-claude-api-rates-c26f7d3e.md",
+      "status": "published",
+      "score": 73.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-19",
+      "excerpt": "한 개발자가 Artificial Analysis의 Intelligence Index를 분석해 Claude API의 작업당 비용이 경쟁 모델보다 높다고 주장했습니다. 토큰 단가가 같아도 작업에 쓰는 토큰 수에 따라 실제 비용이 크게 달라질 수 있다는 분석입니다.",
+      "featured": true,
+      "new": false
+    },
+    {
       "title": "Launch HN: Speko (YC S26) – OpenRouter for Voice AI",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -150,19 +163,6 @@
       "excerpt": "Speko는 STT(음성인식), LLM, TTS로 구성되는 음성 에이전트 스택에서 최적의 모델 조합을 찾아주는 라우터형 플랫폼을 표방한다. 창업자가 현장 경험으로 반복해온 '신모델 도입 시 네이티브 평가자 모집→벤치마크→교체' 과정을 API로 자동화한다는 점을 핵심 가치로 제시한다. 사용자는 정확도·지연·비용·균형 등…",
       "featured": true,
       "new": false
-    },
-    {
-      "title": "Don't Pay Claude API Rates",
-      "service_key": "hacker-news",
-      "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-don-t-pay-claude-api-rates-c26f7d3e.md",
-      "status": "published",
-      "score": 73.0,
-      "briefed_at": null,
-      "published_at": "2026-12-19",
-      "excerpt": "한 개발자가 Artificial Analysis의 Intelligence Index를 분석해 Claude API의 작업당 비용이 경쟁 모델보다 높다고 주장했습니다. 토큰 단가가 같아도 작업에 쓰는 토큰 수에 따라 실제 비용이 크게 달라질 수 있다는 분석입니다.",
-      "featured": true,
-      "new": true
     },
     {
       "title": "Launch HN: Adam (YC W25) – Open-Source AI CAD",
@@ -685,6 +685,19 @@
       "new": false
     },
     {
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-tell-hn-opus-5-5-refuses-to-work-on-any-biology-adjacent-code-74ceec1c.md",
+      "status": "published",
+      "score": 68.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-19",
+      "excerpt": "한 생의학 연구자가 Opus 5.5가 혈액 세포 데이터 분석 코드와 생물정보학 연구비 제안서 작업을 거부했다고 밝혔다. 다른 모델인 Fable 5.2는 계속 작동했다고 주장했다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "AI attack tools are making margin calls on tech debt",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -878,19 +891,6 @@
       "excerpt": "저비용 오픈웨이트 모델인 GLM 5.2를 소규모 영국 회사의 분기별 부가가치세(VAT) 신고에 적용한 벤치마크는 실무적 의미가 큰 결과를 보여준다. 벤치마크 대상은 Vineyard Finance의 2026년 1분기 장부(59건)이며, 모델은 GCP 인스턴스에서 사전 인증된 CLI 도구를 통해 회계 소프트웨어에 거래를 입…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "service_key": "hacker-news",
-      "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-tell-hn-opus-5-5-refuses-to-work-on-any-biology-adjacent-code-74ceec1c.md",
-      "status": "published",
-      "score": 68.0,
-      "briefed_at": null,
-      "published_at": "2026-12-19",
-      "excerpt": "한 생의학 연구자가 Opus 5.5가 혈액 세포 데이터 분석 코드와 생물정보학 연구비 제안서 작업을 거부했다고 밝혔다. 다른 모델인 Fable 5.2는 계속 작동했다고 주장했다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "Show HN: Gemini 4 Argon plays StarCraft",
@@ -3506,6 +3506,32 @@
       "new": false
     },
     {
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-i-got-a-live-feed-of-everyone-s-gemini-chat-titles-cfe41e9e.md",
+      "status": "published",
+      "score": 65.0,
+      "briefed_at": null,
+      "published_at": "2026-12-20",
+      "excerpt": "Gemini의 작업 알림에서 다른 계정의 대화 제목과 식별자가 로그인 없이 노출되는 취약점이 발견됐습니다. Google이 수정을 표시한 뒤 연구자의 재검증에서는 더 이상 대화 이벤트가 전달되지 않았습니다.",
+      "featured": false,
+      "new": true
+    },
+    {
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-typescript-s-new-content-mapper-api-is-a-big-deal-49611ffb.md",
+      "status": "published",
+      "score": 65.0,
+      "briefed_at": null,
+      "published_at": "2026-12-20",
+      "excerpt": "TypeScript 7.1의 Content Mapper API는 SQL·CSS 등 외부 파일을 가상 TypeScript 모듈로 변환해 타입 검사와 편집기 기능에 연결합니다. 런타임 처리는 여전히 별도의 번들러 플러그인이나 로더가 필요합니다.",
+      "featured": false,
+      "new": true
+    },
+    {
       "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -5595,6 +5621,19 @@
       "briefed_at": "2026-10-13",
       "published_at": "2026-10-12",
       "excerpt": "Agent37은 AI 에이전트를 위한 '저비용 샌드박스'를 표방하며 호스트당 평균 비용을 업계의 10% 이하로 낮췄다고 소개한다. 창업자 비슈누는 고객당 평균 지출을 월 $0.37로 제시하고, 무료 플랜의 인프라 비용은 사용자당 월 $0.05~$0.10 수준이라고 밝힌다. 초기에는 OpenClaw 래퍼로 시작했으나 다양…",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-self-hosting-your-own-media-considered-harmful-according-to-youtube-2025-946100f6.md",
+      "status": "published",
+      "score": 60.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-19",
+      "excerpt": "유튜브가 라즈베리 파이 5에서 LibreELEC로 개인 미디어를 재생하는 방법을 소개한 영상을 유해 콘텐츠 정책 위반으로 삭제했다가 복구했다. 제작자는 유료 콘텐츠 무단 접근을 안내하지 않았다고 밝혔다.",
       "featured": false,
       "new": false
     },
@@ -9003,19 +9042,6 @@
       "excerpt": "피드 기준으로는 Anthropic이 ‘Fable 5’와 ‘Mythos 5’에 대한 접근을 중단하라는 미국 정부의 지시와 관련한 성명서를 공개한 것으로 보입니다. 해커뉴스에서 점수 2,188과 댓글 1,586개로 큰 반응을 일으키고 있습니다. 제공된 정보만 보면 성명서의 구체적 내용이나 정부 지시의 근거·범위는 명확하지…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
-      "service_key": "hacker-news",
-      "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-self-hosting-your-own-media-considered-harmful-according-to-youtube-2025-946100f6.md",
-      "status": "published",
-      "score": 60.0,
-      "briefed_at": null,
-      "published_at": "2026-12-19",
-      "excerpt": "유튜브가 라즈베리 파이 5에서 LibreELEC로 개인 미디어를 재생하는 방법을 소개한 영상을 유해 콘텐츠 정책 위반으로 삭제했다가 복구했다. 제작자는 유료 콘텐츠 무단 접근을 안내하지 않았다고 밝혔다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "Linux 7.1",
@@ -17403,6 +17429,19 @@
       "new": false
     },
     {
+      "title": "Expanding our safeguards on AI research",
+      "service_key": "anthropic-blog",
+      "service_name": "Anthropic Blog",
+      "href": "./services/anthropic-blog/2026-12-expanding-our-safeguards-on-ai-research-d6aa18c5.md",
+      "status": "published",
+      "score": 35.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-19",
+      "excerpt": "Anthropic이 차기 Opus부터 LLM 사전학습 연구를 차단하고, 공개 모델의 AI 연구개발 능력 향상도 학습 단계에서 늦춘다. 차단된 작업은 이전 Claude 모델로 전환할 수 있다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "Inside our project to curb stop-and-go traffic",
       "service_key": "google-blog",
       "service_name": "Google Blog",
@@ -18259,19 +18298,6 @@
       "excerpt": "제공된 정보만 보면, GitHub는 2026년 5월에 서비스 성능 저하를 초래한 9건의 사고를 겪었다고 보고했습니다. 이 내용은 GitHub Blog의 ‘GitHub availability report: May 2026’ 게시물에 올라왔습니다. 피드 기준으로는 사고별 세부 타임라인이나 근본 원인, 대응 조치 등은 포함되…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "Expanding our safeguards on AI research",
-      "service_key": "anthropic-blog",
-      "service_name": "Anthropic Blog",
-      "href": "./services/anthropic-blog/2026-12-expanding-our-safeguards-on-ai-research-d6aa18c5.md",
-      "status": "published",
-      "score": 35.0,
-      "briefed_at": null,
-      "published_at": "2026-12-19",
-      "excerpt": "Anthropic이 차기 Opus부터 LLM 사전학습 연구를 차단하고, 공개 모델의 AI 연구개발 능력 향상도 학습 단계에서 늦춘다. 차단된 작업은 이전 Claude 모델로 전환할 수 있다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "Advancing frontier cyber defense with Gemini Titanium",

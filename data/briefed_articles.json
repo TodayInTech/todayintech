@@ -16790,6 +16790,26 @@
       "status": "published",
       "briefed_at": "2026-12-28T17:33:45.245047Z",
       "candidate_score": 60.0
+    },
+    "cfe41e9e26c3a7774de3b25488f159f6e5569c23a3ea6922043e77ecdbc80c13": {
+      "normalized_url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "title_fingerprint": "i got a live feed of everyone s gemini chat titles",
+      "service_key": "hacker-news",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "article_doc_path": "docs/services/hacker-news/2026-12-i-got-a-live-feed-of-everyone-s-gemini-chat-titles-cfe41e9e.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T17:45:46.588816Z",
+      "candidate_score": 65.0
+    },
+    "49611ffbc69116670410c0dbeab53d51150cffa34d4315438b0d16498aabd29d": {
+      "normalized_url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "title_fingerprint": "typescript s new content mapper api is a big deal",
+      "service_key": "hacker-news",
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "article_doc_path": "docs/services/hacker-news/2026-12-typescript-s-new-content-mapper-api-is-a-big-deal-49611ffb.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T17:45:46.588852Z",
+      "candidate_score": 65.0
     }
   }
 }
