@@ -17080,6 +17080,16 @@
       "status": "published",
       "briefed_at": "2026-12-28T18:43:35.988836Z",
       "candidate_score": 50.6
+    },
+    "45cdc552181d9f317c42d7422941c75759eb3f33e685e0a8037a56cf0970e42c": {
+      "normalized_url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "title_fingerprint": "frontier ai arrives in laptop sized open models approximately 11 months later",
+      "service_key": "hacker-news",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "article_doc_path": "docs/services/hacker-news/2026-12-frontier-ai-arrives-in-laptop-sized-open-models-approximately-11-months-45cdc552.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T19:17:08.210667Z",
+      "candidate_score": 65.0
     }
   }
 }

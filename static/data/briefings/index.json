@@ -1,5 +1,5 @@
 {
-  "generated_for": "2026-12-26",
+  "generated_for": "2026-12-27",
   "services": {
     "anthropic-blog": "Anthropic Blog",
     "github-blog": "GitHub Blog",
@@ -3597,6 +3597,19 @@
       "new": false
     },
     {
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-frontier-ai-arrives-in-laptop-sized-open-models-approximately-11-months-45cdc552.md",
+      "status": "published",
+      "score": 65.0,
+      "briefed_at": null,
+      "published_at": "2026-12-26",
+      "excerpt": "Epoch AI 분석에 따르면 400억 파라미터 미만 오픈 가중치 모델이 전체 최상위 모델의 성능 추세를 따라잡는 데 평균 11.2개월이 걸렸다. 다만 코딩·추론과 사실 회상 사이의 격차는 크게 달랐다.",
+      "featured": false,
+      "new": true
+    },
+    {
       "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -5699,6 +5712,19 @@
       "briefed_at": "2026-10-13",
       "published_at": "2026-10-12",
       "excerpt": "Agent37은 AI 에이전트를 위한 '저비용 샌드박스'를 표방하며 호스트당 평균 비용을 업계의 10% 이하로 낮췄다고 소개한다. 창업자 비슈누는 고객당 평균 지출을 월 $0.37로 제시하고, 무료 플랜의 인프라 비용은 사용자당 월 $0.05~$0.10 수준이라고 밝힌다. 초기에는 OpenClaw 래퍼로 시작했으나 다양…",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "Freenet 1.0",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-freenet-1-0-122c968d.md",
+      "status": "published",
+      "score": 60.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-25",
+      "excerpt": "분산 애플리케이션 플랫폼 Freenet이 네트워크 운영 1년 만에 1.0을 출시했다. 프로젝트는 기존에 배포된 계약과의 호환성을 유지하겠다고 약속하면서도 플랫폼이 여전히 실험적이라고 밝혔다.",
       "featured": false,
       "new": false
     },
@@ -9187,19 +9213,6 @@
       "new": false
     },
     {
-      "title": "Freenet 1.0",
-      "service_key": "hacker-news",
-      "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-freenet-1-0-122c968d.md",
-      "status": "published",
-      "score": 60.0,
-      "briefed_at": null,
-      "published_at": "2026-12-25",
-      "excerpt": "분산 애플리케이션 플랫폼 Freenet이 네트워크 운영 1년 만에 1.0을 출시했다. 프로젝트는 기존에 배포된 계약과의 호환성을 유지하겠다고 약속하면서도 플랫폼이 여전히 실험적이라고 밝혔다.",
-      "featured": false,
-      "new": true
-    },
-    {
       "title": "Linux 7.1",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -10123,6 +10136,19 @@
       "new": false
     },
     {
+      "title": "Challenging projects every programmer should try (2019)",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-challenging-projects-every-programmer-should-try-2019-c84cd62b.md",
+      "status": "published",
+      "score": 50.6,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-25",
+      "excerpt": "2019년에 소개된 개발 학습용 프로젝트들이 Hacker News에서 다시 주목받고 있다. 텍스트 편집기와 컴파일러 등을 직접 만들며 자료구조와 언어 처리의 실제 문제를 익히는 접근이다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "F*: A general-purpose proof-oriented programming language",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
@@ -10134,19 +10160,6 @@
       "excerpt": "F*는 의존형 타입의 표현력과 SMT 기반 자동 증명 및 전술 기반 상호작용적 정리 증명을 결합한 범용 증명지향 프로그래밍 언어로, 순수 함수형과 효과 지향 프로그래밍을 모두 지원합니다. 기본적으로 OCaml로 컴파일되지만, F#·C·Wasm(KaRaMeL)·어셈블리(Vale) 등 다양한 대상로 추출할 수 있는 점과 L…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "Challenging projects every programmer should try (2019)",
-      "service_key": "hacker-news",
-      "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-challenging-projects-every-programmer-should-try-2019-c84cd62b.md",
-      "status": "published",
-      "score": 50.6,
-      "briefed_at": null,
-      "published_at": "2026-12-25",
-      "excerpt": "2019년에 소개된 개발 학습용 프로젝트들이 Hacker News에서 다시 주목받고 있다. 텍스트 편집기와 컴파일러 등을 직접 만들며 자료구조와 언어 처리의 실제 문제를 익히는 접근이다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "Bringing real-time security oversight to AI agents",
