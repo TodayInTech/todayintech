@@ -16750,6 +16750,46 @@
       "status": "published",
       "briefed_at": "2026-12-28T17:22:02.744810Z",
       "candidate_score": 37.0
+    },
+    "d6aa18c5f02ff355fee80d7ced14b5579d5b3ec1c3d093a06dc3f05f060300a2": {
+      "normalized_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "title_fingerprint": "expanding our safeguards on ai research",
+      "service_key": "anthropic-blog",
+      "title": "Expanding our safeguards on AI research",
+      "article_doc_path": "docs/services/anthropic-blog/2026-12-expanding-our-safeguards-on-ai-research-d6aa18c5.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T17:33:45.244963Z",
+      "candidate_score": 35.0
+    },
+    "c26f7d3e6897d4dc0687ade74583e26ded589366be5a73d321993251c0054382": {
+      "normalized_url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "title_fingerprint": "don t pay claude api rates",
+      "service_key": "hacker-news",
+      "title": "Don't Pay Claude API Rates",
+      "article_doc_path": "docs/services/hacker-news/2026-12-don-t-pay-claude-api-rates-c26f7d3e.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T17:33:45.245020Z",
+      "candidate_score": 73.0
+    },
+    "74ceec1c306f237acc37c7da7d9c96b0b8fd815228a8e5a78e622c67418f1b8b": {
+      "normalized_url": "https://news.ycombinator.com/item?id=50968353",
+      "title_fingerprint": "tell hn opus 5 5 refuses to work on any biology adjacent code",
+      "service_key": "hacker-news",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "article_doc_path": "docs/services/hacker-news/2026-12-tell-hn-opus-5-5-refuses-to-work-on-any-biology-adjacent-code-74ceec1c.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T17:33:45.245037Z",
+      "candidate_score": 68.0
+    },
+    "946100f682f1d1b9200a3795f89f440d3c28abb1f0d7b1f493f1acf7108621a5": {
+      "normalized_url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated",
+      "title_fingerprint": "self hosting your own media considered harmful according to youtube 2025",
+      "service_key": "hacker-news",
+      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
+      "article_doc_path": "docs/services/hacker-news/2026-12-self-hosting-your-own-media-considered-harmful-according-to-youtube-2025-946100f6.md",
+      "status": "published",
+      "briefed_at": "2026-12-28T17:33:45.245047Z",
+      "candidate_score": 60.0
     }
   }
 }
