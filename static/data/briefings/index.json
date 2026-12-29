@@ -1,5 +1,5 @@
 {
-  "generated_for": "2026-12-28",
+  "generated_for": "2026-12-29",
   "services": {
     "anthropic-blog": "Anthropic Blog",
     "github-blog": "GitHub Blog",
@@ -1799,6 +1799,19 @@
       "briefed_at": "2026-06-29",
       "published_at": "2026-06-29",
       "excerpt": "인터넷이 강력한 소통 도구임에도 불구하고 그 기반 인프라가 사용자 데이터 수집과 주의력 착취로 활용돼 왔다는 문제의식에서 출발한다는 점을 Human-Centered Computing Foundation(HCCF)이 제기한다. HCCF는 웹을 위한 대안적 아키텍처를 만들겠다는 비전을 제시하며, 인간 중심적 기술 원칙을 전…",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "New stool test detects 90% of colorectal cancer cases",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-new-stool-test-detects-90-of-colorectal-cancer-cases-7daf4610.md",
+      "status": "published",
+      "score": 65.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-27",
+      "excerpt": "제네바대 연구진이 대변 속 장내 세균을 아종 단위로 분석하는 머신러닝 모델을 개발해 대장암 사례의 90%를 탐지했다고 밝혔다. 탐지 가능한 암 단계와 병변을 확인할 임상시험이 준비 중이다.",
       "featured": false,
       "new": false
     },
@@ -3608,19 +3621,6 @@
       "excerpt": "피드 기준으로는 원문 전문이 제공되지 않습니다. 제목 'There is a shadow hanging over this Fable thing'은 Fable 관련 사안에 문제 제기나 우려가 있다는 인상을 줍니다. 이 글은 Hacker News에서 높은 관심을 받았습니다(포인트 216, 댓글 190). 자세한 주장과 근거는…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "New stool test detects 90% of colorectal cancer cases",
-      "service_key": "hacker-news",
-      "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-new-stool-test-detects-90-of-colorectal-cancer-cases-7daf4610.md",
-      "status": "published",
-      "score": 65.0,
-      "briefed_at": null,
-      "published_at": "2026-12-27",
-      "excerpt": "제네바대 연구진이 대변 속 장내 세균을 아종 단위로 분석하는 머신러닝 모델을 개발해 대장암 사례의 90%를 탐지했다고 밝혔다. 탐지 가능한 암 단계와 병변을 확인할 임상시험이 준비 중이다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
@@ -5725,6 +5725,19 @@
       "briefed_at": "2026-10-13",
       "published_at": "2026-10-12",
       "excerpt": "Agent37은 AI 에이전트를 위한 '저비용 샌드박스'를 표방하며 호스트당 평균 비용을 업계의 10% 이하로 낮췄다고 소개한다. 창업자 비슈누는 고객당 평균 지출을 월 $0.37로 제시하고, 무료 플랜의 인프라 비용은 사용자당 월 $0.05~$0.10 수준이라고 밝힌다. 초기에는 OpenClaw 래퍼로 시작했으나 다양…",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-json-huang-an-algorithm-for-parsing-json-on-gpus-65057e1f.md",
+      "status": "published",
+      "score": 60.0,
+      "briefed_at": "2026-12-28",
+      "published_at": "2026-12-27",
+      "excerpt": "JSON Huang은 JSON 파싱을 GPU 병렬 연산으로 표현하는 알고리즘이다. 첫 단계에서는 상태 전이 함수와 병렬 접두 스캔을 조합해 이스케이프된 따옴표까지 고려하며 문자열 내부를 판별한다.",
       "featured": false,
       "new": false
     },
@@ -9226,15 +9239,41 @@
       "new": false
     },
     {
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-json-huang-an-algorithm-for-parsing-json-on-gpus-65057e1f.md",
+      "href": "./services/hacker-news/2026-12-check-if-claude-desktop-s-hidden-device-check-ran-on-your-computer-0032b466.md",
       "status": "published",
       "score": 60.0,
       "briefed_at": null,
-      "published_at": "2026-12-27",
-      "excerpt": "JSON Huang은 JSON 파싱을 GPU 병렬 연산으로 표현하는 알고리즘이다. 첫 단계에서는 상태 전이 함수와 병렬 접두 스캔을 조합해 이스케이프된 따옴표까지 고려하며 문자열 내부를 판별한다.",
+      "published_at": "2026-12-28",
+      "excerpt": "Claude Desktop에 포함됐던 기기 점검 모듈의 실행 흔적을 로컬 기록에서 찾는 독립 스크립트가 공개됐다. 영향 버전을 사용했더라도 실행이 확정되는 것은 아니며, 흔적이 없어도 실행 가능성을 완전히 배제할 수는 없다.",
+      "featured": false,
+      "new": true
+    },
+    {
+      "title": "Time to DeClaude",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-time-to-declaude-663f61c0.md",
+      "status": "published",
+      "score": 60.0,
+      "briefed_at": null,
+      "published_at": "2026-12-28",
+      "excerpt": "Claude 구독 취소와 대안 이동을 독려하는 DeClaude 캠페인이 Anthropic의 사전학습 연구 제한을 둘러싼 반발을 모으고 있다. 제한 대상 요청은 앱에서 구형 모델로 넘어가며, API에서는 개발자가 대체 동작을 선택해야 한다.",
+      "featured": false,
+      "new": true
+    },
+    {
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-linux-man-pages-are-no-longer-maintained-due-to-lack-of-funding-37875950.md",
+      "status": "published",
+      "score": 60.0,
+      "briefed_at": null,
+      "published_at": "2026-12-28",
+      "excerpt": "Linux man-pages 유지보수자 Alejandro Colomar가 후원 감소를 이유로 man-pages와 shadow 프로젝트 작업을 무기한 중단한다고 밝혔습니다. 프로젝트 전체의 유지보수 중단 여부는 확인되지 않았습니다.",
       "featured": false,
       "new": true
     },
@@ -16610,6 +16649,19 @@
       "new": false
     },
     {
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "href": "./services/github-blog/2026-12-re-architecting-github-s-dns-building-a-simpler-more-resilient-stack-c84e675b.md",
+      "status": "published",
+      "score": 37.0,
+      "briefed_at": null,
+      "published_at": "2026-12-28",
+      "excerpt": "GitHub가 내부 DNS를 PowerDNS 기반 Excelsior로 재구성하고, Azure Blob Storage를 통한 상태 복제와 호스트별 로컬 응답 방식을 도입했습니다. 전환 전에는 실제 DNS 질의를 복제해 기존 시스템과 응답 및 성능을 비교했습니다.",
+      "featured": false,
+      "new": true
+    },
+    {
       "title": "These are the Copilot skills GitHub employees use every day",
       "service_key": "github-blog",
       "service_name": "GitHub Blog",
@@ -20588,6 +20640,19 @@
       "new": false
     },
     {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-12-an-update-on-openai-s-approach-to-safety-cases-bcb138e2.md",
+      "status": "published",
+      "score": 30.0,
+      "briefed_at": null,
+      "published_at": "2026-12-22",
+      "excerpt": "OpenAI가 추론을 포함한 모든 연구 작업에 승인된 안전성 사례를 요구하고, 정렬·격리·모니터링을 검토하는 절차를 공개했다. 대규모 에이전트 실험 중단과 학습 중 자동 중지 기준도 소개했다.",
+      "featured": false,
+      "new": true
+    },
+    {
       "title": "Our work with the Farm Bureau to support U.S. farmers",
       "service_key": "google-blog",
       "service_name": "Google Blog",
@@ -21639,6 +21704,19 @@
       "excerpt": "피드 기준으로는 OpenAI 크리에이티브 팀이 Codex를 내부 협업 파트너로 삼아 맞춤형 창작 도구를 개발하고, 문맥을 인식하는 AI를 통해 아이디어 발굴과 프로토타이핑 속도를 높였다는 내용이다. 제공된 요약은 Codex가 팀 워크플로우에 통합되어 반복적인 시제품 제작과 아이디어 스케치 단계에서 시간을 단축하는 목적로…",
       "featured": false,
       "new": false
+    },
+    {
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-12-hebbia-gets-the-right-answer-in-40-fewer-steps-with-gpt-6-3-8d12fe1f.md",
+      "status": "published",
+      "score": 23.0,
+      "briefed_at": null,
+      "published_at": "2026-12-21",
+      "excerpt": "Hebbia는 GPT-6.3 Astra를 금융 문서 분석에 적용한 결과, 일부 분석에서 정답에 이르는 단계가 기존 OpenAI 모델의 약 9단계에서 5단계로 줄었다고 밝혔다. 대출 계약과 수정 조항을 함께 검토하는 사례도 소개했다.",
+      "featured": false,
+      "new": true
     },
     {
       "title": "Introducing Intelligence Age",

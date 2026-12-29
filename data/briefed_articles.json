@@ -17110,6 +17110,66 @@
       "status": "published",
       "briefed_at": "2026-12-28T19:28:40.797023Z",
       "candidate_score": 60.0
+    },
+    "c84e675bae6bdab66b196d865d2ddae05533160fa031979b87d0e47aa7bbeb6f": {
+      "normalized_url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
+      "title_fingerprint": "re architecting github s dns building a simpler more resilient stack",
+      "service_key": "github-blog",
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "article_doc_path": "docs/services/github-blog/2026-12-re-architecting-github-s-dns-building-a-simpler-more-resilient-stack-c84e675b.md",
+      "status": "published",
+      "briefed_at": "2026-12-29T04:10:27.333533Z",
+      "candidate_score": 37.0
+    },
+    "0032b46613aaad4dca2cde6ad2fc1d0202acfbc72db82f09f4b31c1a6c52f43b": {
+      "normalized_url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "title_fingerprint": "check if claude desktop s hidden device check ran on your computer",
+      "service_key": "hacker-news",
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "article_doc_path": "docs/services/hacker-news/2026-12-check-if-claude-desktop-s-hidden-device-check-ran-on-your-computer-0032b466.md",
+      "status": "published",
+      "briefed_at": "2026-12-29T04:10:27.333576Z",
+      "candidate_score": 60.0
+    },
+    "663f61c0cb8fbb450a9c7297adea8334c23c899add3a8c7358cda456082691d1": {
+      "normalized_url": "https://de-claude.net/",
+      "title_fingerprint": "time to declaude",
+      "service_key": "hacker-news",
+      "title": "Time to DeClaude",
+      "article_doc_path": "docs/services/hacker-news/2026-12-time-to-declaude-663f61c0.md",
+      "status": "published",
+      "briefed_at": "2026-12-29T04:10:27.333585Z",
+      "candidate_score": 60.0
+    },
+    "37875950b85f527a7406b1b1fe8eacdae4598f4e8791282c1c9945eff4e681ab": {
+      "normalized_url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan",
+      "title_fingerprint": "linux man pages are no longer maintained due to lack of funding",
+      "service_key": "hacker-news",
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "article_doc_path": "docs/services/hacker-news/2026-12-linux-man-pages-are-no-longer-maintained-due-to-lack-of-funding-37875950.md",
+      "status": "published",
+      "briefed_at": "2026-12-29T04:10:27.333591Z",
+      "candidate_score": 60.0
+    },
+    "bcb138e2775990be6991134609da10ff5fd28a9a6e2fe1ffd80cf02ee21f8f94": {
+      "normalized_url": "https://openai.com/index/openai-safety-cases-update",
+      "title_fingerprint": "an update on openai s approach to safety cases",
+      "service_key": "openai-blog",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "article_doc_path": "docs/services/openai-blog/2026-12-an-update-on-openai-s-approach-to-safety-cases-bcb138e2.md",
+      "status": "published",
+      "briefed_at": "2026-12-29T04:10:27.333597Z",
+      "candidate_score": 30.0
+    },
+    "8d12fe1fc95325c9ac779a82c7bd648a4ca2ab4ace7dea8f1c24b7b5dba52770": {
+      "normalized_url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "title_fingerprint": "hebbia gets the right answer in 40 fewer steps with gpt 6 3",
+      "service_key": "openai-blog",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "article_doc_path": "docs/services/openai-blog/2026-12-hebbia-gets-the-right-answer-in-40-fewer-steps-with-gpt-6-3-8d12fe1f.md",
+      "status": "published",
+      "briefed_at": "2026-12-29T04:10:27.333602Z",
+      "candidate_score": 23.0
     }
   }
 }

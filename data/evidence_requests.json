@@ -743,13 +743,13 @@
       ],
       "excluded_reason": null
     },
-    "status": "pending",
-    "attempts": 3,
-    "next_attempt_at": "2026-11-26T02:55:42.408895Z",
-    "last_failure": "access_denied",
-    "recovered_at": null,
-    "extraction_method": null,
-    "token_count": 0
+    "status": "ready",
+    "attempts": 4,
+    "next_attempt_at": "2027-01-05T04:08:30.822429Z",
+    "last_failure": null,
+    "recovered_at": "2026-12-29T04:08:30.822429Z",
+    "extraction_method": "precision",
+    "token_count": 2041
   },
   "https://openai.com/index/fanatics-streamline-fan-experience": {
     "candidate": {
@@ -794,13 +794,13 @@
       ],
       "excluded_reason": null
     },
-    "status": "pending",
-    "attempts": 3,
-    "next_attempt_at": "2026-11-27T02:48:50.081252Z",
-    "last_failure": "access_denied",
-    "recovered_at": null,
-    "extraction_method": null,
-    "token_count": 0
+    "status": "ready",
+    "attempts": 4,
+    "next_attempt_at": "2027-01-05T04:08:30.822429Z",
+    "last_failure": null,
+    "recovered_at": "2026-12-29T04:08:30.822429Z",
+    "extraction_method": "precision",
+    "token_count": 417
   },
   "https://arkm.com/explorer/entity/21a94755-f604-45e5-9501-6542e23005e8": {
     "candidate": {
@@ -852,9 +852,9 @@
       "excluded_reason": null
     },
     "status": "pending",
-    "attempts": 3,
-    "next_attempt_at": "2026-11-27T02:48:50.081252Z",
-    "last_failure": "access_denied",
+    "attempts": 4,
+    "next_attempt_at": "2027-01-05T04:08:30.822429Z",
+    "last_failure": "title_mismatch",
     "recovered_at": null,
     "extraction_method": null,
     "token_count": 0
@@ -909,8 +909,8 @@
       "excluded_reason": null
     },
     "status": "pending",
-    "attempts": 3,
-    "next_attempt_at": "2026-11-27T02:48:50.081252Z",
+    "attempts": 4,
+    "next_attempt_at": "2027-01-05T04:08:30.822429Z",
     "last_failure": "access_denied",
     "recovered_at": null,
     "extraction_method": null,
@@ -6019,8 +6019,8 @@
       "excluded_reason": null
     },
     "status": "pending",
-    "attempts": 0,
-    "next_attempt_at": "2026-11-26T04:45:47.168898Z",
+    "attempts": 1,
+    "next_attempt_at": "2026-12-31T04:08:30.822429Z",
     "last_failure": "policy_rejected",
     "recovered_at": null,
     "extraction_method": null,
@@ -7548,6 +7548,63 @@
     "attempts": 0,
     "next_attempt_at": "2026-12-28T01:09:56.451098Z",
     "last_failure": "access_denied",
+    "recovered_at": null,
+    "extraction_method": null,
+    "token_count": 0
+  },
+  "https://edison-land.github.io/fraude?lang=en": {
+    "candidate": {
+      "candidate_id": "hacker-news:c19d15a226293268",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "article": {
+        "source": "Hacker News",
+        "title": "Fraude – Anthropic Wall of Shame",
+        "url": "https://edison-land.github.io/fraude/?lang=en",
+        "published_at": "2026-12-28T20:39:57Z",
+        "collected_at": "2026-12-29T04:08:26.412138Z",
+        "summary": "<p>Article URL: <a href=\"https://edison-land.github.io/fraude/?lang=en\">https://edison-land.github.io/fraude/?lang=en</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51093899\">https://news.ycombinator.com/item?id=51093899</a></p>\n<p>Points: 452</p>\n<p># Comments: 93</p>",
+        "authors": [
+          "hdjY28"
+        ],
+        "tags": [],
+        "metadata": {
+          "rss_rank": 12,
+          "hn_points": 452,
+          "hn_comments": 93,
+          "hn_comments_url": "https://news.ycombinator.com/item?id=51093899"
+        }
+      },
+      "normalized_url": "https://edison-land.github.io/fraude?lang=en",
+      "url_hash": "c19d15a226293268ce8d028d51f31b6d87a8d6ea8c36547bf7cf3d49f27b35b9",
+      "title_fingerprint": "fraude anthropic wall of shame",
+      "feed_summary": "<p>Article URL: <a href=\"https://edison-land.github.io/fraude/?lang=en\">https://edison-land.github.io/fraude/?lang=en</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51093899\">https://news.ycombinator.com/item?id=51093899</a></p>\n<p>Points: 452</p>\n<p># Comments: 93</p>",
+      "suggested_doc_key": "2026-12-fraude-anthropic-wall-of-shame-c19d15a2",
+      "suggested_article_path": "docs/services/hacker-news/2026-12-fraude-anthropic-wall-of-shame-c19d15a2.md",
+      "candidate_score": 60.0,
+      "ranking_signals": {
+        "source_priority": 5,
+        "age_days": 0,
+        "freshness_score": 20.0,
+        "high_signal_count": 0,
+        "low_signal_count": 0,
+        "hn_points_score": 20.0,
+        "hn_comments_score": 15.0,
+        "rss_rank_score": 0.0
+      },
+      "ranking_reasons_ko": [
+        "서비스 기본 가중치 5점을 적용했습니다.",
+        "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+        "Hacker News 점수 452점을 반응 신호로 반영했습니다.",
+        "Hacker News 댓글 93개를 토론 신호로 반영했습니다.",
+        "RSS 순위 12위를 우선순위 신호로 반영했습니다."
+      ],
+      "excluded_reason": null
+    },
+    "status": "pending",
+    "attempts": 0,
+    "next_attempt_at": "2026-12-30T04:08:30.820115Z",
+    "last_failure": "extraction_failed",
     "recovered_at": null,
     "extraction_method": null,
     "token_count": 0
