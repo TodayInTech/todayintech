@@ -1,0 +1,358 @@
+{
+  "generated_at": "2026-12-29T04:07:10.666174+00:00",
+  "generated_for": "2026-12-29",
+  "stage": "preprocessing",
+  "status": "success",
+  "git_sha": "9a383b103c2b7d5cc0e4771325b9c08f0718b5bb",
+  "github_run_id": "52446016813",
+  "service_count": 5,
+  "duration_ms": 10,
+  "raw_count": 120,
+  "candidate_count": 20,
+  "excluded_count": 100,
+  "step_metrics": [
+    {
+      "step_name": "validation",
+      "input_count": 0,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 0,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "url_normalization",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 2,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "candidate_identity",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 1,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "run_deduplication",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 0,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "briefed_article_filter",
+      "input_count": 120,
+      "output_count": 43,
+      "excluded_count": 77,
+      "duration_ms": 5,
+      "reason_counts": {
+        "already_briefed": 77
+      }
+    },
+    {
+      "step_name": "candidate_scoring",
+      "input_count": 43,
+      "output_count": 43,
+      "excluded_count": 0,
+      "duration_ms": 1,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "candidate_quality_gate",
+      "input_count": 43,
+      "output_count": 30,
+      "excluded_count": 13,
+      "duration_ms": 0,
+      "reason_counts": {
+        "low_quality": 13
+      }
+    },
+    {
+      "step_name": "candidate_limiting",
+      "input_count": 30,
+      "output_count": 20,
+      "excluded_count": 10,
+      "duration_ms": 0,
+      "reason_counts": {
+        "service_candidate_limit": 10
+      }
+    }
+  ],
+  "services": [
+    {
+      "service_key": "anthropic-blog",
+      "service_name": "Anthropic Blog",
+      "raw_count": 20,
+      "candidate_count": 0,
+      "excluded_count": 20,
+      "top_candidates": [],
+      "excluded_reasons": {
+        "already_briefed": 20
+      }
+    },
+    {
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "raw_count": 10,
+      "candidate_count": 1,
+      "excluded_count": 9,
+      "top_candidates": [
+        {
+          "candidate_id": "github-blog:c84e675bae6bdab6",
+          "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+          "normalized_url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
+          "url_hash": "c84e675bae6bdab66b196d865d2ddae05533160fa031979b87d0e47aa7bbeb6f",
+          "suggested_doc_key": "2026-12-re-architecting-github-s-dns-building-a-simpler-more-resilient-stack-c84e675b",
+          "suggested_article_path": "docs/services/github-blog/2026-12-re-architecting-github-s-dns-building-a-simpler-more-resilient-stack-c84e675b.md",
+          "candidate_score": 37.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 8점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "RSS 순위 1위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "already_briefed": 9
+      }
+    },
+    {
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "raw_count": 20,
+      "candidate_count": 3,
+      "excluded_count": 17,
+      "top_candidates": [
+        {
+          "candidate_id": "google-blog:2962f1a0774c099d",
+          "title": "6 ways to stick to your 2027 resolutions with Search",
+          "normalized_url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
+          "url_hash": "2962f1a0774c099d51eb5fc6b880f252fc90aaf34aebdd73c380dbfb1f3943b5",
+          "suggested_doc_key": "2026-12-6-ways-to-stick-to-your-2027-resolutions-with-search-2962f1a0",
+          "suggested_article_path": "docs/services/google-blog/2026-12-6-ways-to-stick-to-your-2027-resolutions-with-search-2962f1a0.md",
+          "candidate_score": 36.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "RSS 순위 1위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "google-blog:c9b9055a5b4c9d15",
+          "title": "Here’s how we help cities time traffic lights to cut emissions.",
+          "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video",
+          "url_hash": "c9b9055a5b4c9d154877fe302a14e235bea1d4e9dcb4e65ec781ac323f447cf8",
+          "suggested_doc_key": "2026-12-here-s-how-we-help-cities-time-traffic-lights-to-cut-emissions-c9b9055a",
+          "suggested_article_path": "docs/services/google-blog/2026-12-here-s-how-we-help-cities-time-traffic-lights-to-cut-emissions-c9b9055a.md",
+          "candidate_score": 25.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 11일이 지난 글로 최신성 9점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "RSS 순위 6위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "google-blog:78f8c504bb7bc87e",
+          "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+          "normalized_url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
+          "url_hash": "78f8c504bb7bc87e0a2761dad1ef2fb445399ccbf573531d7b95bd787ed818bb",
+          "suggested_doc_key": "2026-12-try-the-new-google-finance-app-on-ios-for-real-time-market-data-and-inst-78f8c504",
+          "suggested_article_path": "docs/services/google-blog/2026-12-try-the-new-google-finance-app-on-ios-for-real-time-market-data-and-inst-78f8c504.md",
+          "candidate_score": 22.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 11일이 지난 글로 최신성 9점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "RSS 순위 9위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "already_briefed": 12,
+        "low_quality": 5
+      }
+    },
+    {
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "raw_count": 20,
+      "candidate_count": 10,
+      "excluded_count": 10,
+      "top_candidates": [
+        {
+          "candidate_id": "hacker-news:c19d15a226293268",
+          "title": "Fraude – Anthropic Wall of Shame",
+          "normalized_url": "https://edison-land.github.io/fraude?lang=en",
+          "url_hash": "c19d15a226293268ce8d028d51f31b6d87a8d6ea8c36547bf7cf3d49f27b35b9",
+          "suggested_doc_key": "2026-12-fraude-anthropic-wall-of-shame-c19d15a2",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-fraude-anthropic-wall-of-shame-c19d15a2.md",
+          "candidate_score": 60.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 452점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 93개를 토론 신호로 반영했습니다.",
+            "RSS 순위 12위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:0032b46613aaad4d",
+          "title": "Check if Claude Desktop's hidden device check ran on your computer",
+          "normalized_url": "https://github.com/LayoutXML/Umber-Finch-check",
+          "url_hash": "0032b46613aaad4dca2cde6ad2fc1d0202acfbc72db82f09f4b31c1a6c52f43b",
+          "suggested_doc_key": "2026-12-check-if-claude-desktop-s-hidden-device-check-ran-on-your-computer-0032b466",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-check-if-claude-desktop-s-hidden-device-check-ran-on-your-computer-0032b466.md",
+          "candidate_score": 60.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 773점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 271개를 토론 신호로 반영했습니다.",
+            "RSS 순위 13위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:663f61c0cb8fbb45",
+          "title": "Time to DeClaude",
+          "normalized_url": "https://de-claude.net/",
+          "url_hash": "663f61c0cb8fbb450a9c7297adea8334c23c899add3a8c7358cda456082691d1",
+          "suggested_doc_key": "2026-12-time-to-declaude-663f61c0",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-time-to-declaude-663f61c0.md",
+          "candidate_score": 60.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 1385점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 305개를 토론 신호로 반영했습니다.",
+            "RSS 순위 15위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:37875950b85f527a",
+          "title": "Linux man-pages are no longer maintained due to lack of funding",
+          "normalized_url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan",
+          "url_hash": "37875950b85f527a7406b1b1fe8eacdae4598f4e8791282c1c9945eff4e681ab",
+          "suggested_doc_key": "2026-12-linux-man-pages-are-no-longer-maintained-due-to-lack-of-funding-37875950",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-linux-man-pages-are-no-longer-maintained-due-to-lack-of-funding-37875950.md",
+          "candidate_score": 60.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 684점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 331개를 토론 신호로 반영했습니다.",
+            "RSS 순위 17위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:098daeb30475237d",
+          "title": "The Mind of a DeepSeek Engineer",
+          "normalized_url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+          "url_hash": "098daeb30475237df4602884fb9f0d66de04a45d9a6f025fe0f87a7fadbfd354",
+          "suggested_doc_key": "2026-12-the-mind-of-a-deepseek-engineer-098daeb3",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-the-mind-of-a-deepseek-engineer-098daeb3.md",
+          "candidate_score": 60.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 353점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 196개를 토론 신호로 반영했습니다.",
+            "RSS 순위 18위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "service_candidate_limit": 10
+      }
+    },
+    {
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "raw_count": 50,
+      "candidate_count": 6,
+      "excluded_count": 44,
+      "top_candidates": [
+        {
+          "candidate_id": "openai-blog:bcb138e2775990be",
+          "title": "An update on OpenAI’s approach to safety cases",
+          "normalized_url": "https://openai.com/index/openai-safety-cases-update",
+          "url_hash": "bcb138e2775990be6991134609da10ff5fd28a9a6e2fe1ffd80cf02ee21f8f94",
+          "suggested_doc_key": "2026-12-an-update-on-openai-s-approach-to-safety-cases-bcb138e2",
+          "suggested_article_path": "docs/services/openai-blog/2026-12-an-update-on-openai-s-approach-to-safety-cases-bcb138e2.md",
+          "candidate_score": 30.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 6일이 지난 글로 최신성 14점을 반영했습니다.",
+            "RSS 순위 4위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "openai-blog:f0d10c2831494cc6",
+          "title": "Opening an OpenAI Office in Canada",
+          "normalized_url": "https://openai.com/index/opening-an-openai-office-in-canada",
+          "url_hash": "f0d10c2831494cc6f6aca0519122e5f3c7f2b5e8c8aa8a4f5951100695989330",
+          "suggested_doc_key": "2026-12-opening-an-openai-office-in-canada-f0d10c28",
+          "suggested_article_path": "docs/services/openai-blog/2026-12-opening-an-openai-office-in-canada-f0d10c28.md",
+          "candidate_score": 28.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 7일이 지난 글로 최신성 13점을 반영했습니다.",
+            "RSS 순위 5위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "openai-blog:8d12fe1fc95325c9",
+          "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+          "normalized_url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+          "url_hash": "8d12fe1fc95325c9ac779a82c7bd648a4ca2ab4ace7dea8f1c24b7b5dba52770",
+          "suggested_doc_key": "2026-12-hebbia-gets-the-right-answer-in-40-fewer-steps-with-gpt-6-3-8d12fe1f",
+          "suggested_article_path": "docs/services/openai-blog/2026-12-hebbia-gets-the-right-answer-in-40-fewer-steps-with-gpt-6-3-8d12fe1f.md",
+          "candidate_score": 23.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 8일이 지난 글로 최신성 12점을 반영했습니다.",
+            "RSS 순위 9위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "openai-blog:a9e79e8ade0e8634",
+          "title": "PerfectTed is making AI everyone’s advantage",
+          "normalized_url": "https://openai.com/business/customer-stories/perfectted",
+          "url_hash": "a9e79e8ade0e86345d99eb7803b195db109bd2bc6d873d25e1fa7caacd4c4258",
+          "suggested_doc_key": "2026-12-perfectted-is-making-ai-everyone-s-advantage-a9e79e8a",
+          "suggested_article_path": "docs/services/openai-blog/2026-12-perfectted-is-making-ai-everyone-s-advantage-a9e79e8a.md",
+          "candidate_score": 23.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 12일이 지난 글로 최신성 8점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "RSS 순위 19위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "openai-blog:620dd4cd8a62a45f",
+          "title": "How Brex is testing Daybreak to speed up security reviews",
+          "normalized_url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+          "url_hash": "620dd4cd8a62a45fc01006286f8cbbdfb502631e50be7feae1d5b4421f284360",
+          "suggested_doc_key": "2026-12-how-brex-is-testing-daybreak-to-speed-up-security-reviews-620dd4cd",
+          "suggested_article_path": "docs/services/openai-blog/2026-12-how-brex-is-testing-daybreak-to-speed-up-security-reviews-620dd4cd.md",
+          "candidate_score": 22.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 13일이 지난 글로 최신성 7점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "RSS 순위 21위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "already_briefed": 36,
+        "low_quality": 8
+      }
+    }
+  ]
+}
