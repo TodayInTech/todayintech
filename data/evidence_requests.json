@@ -961,13 +961,13 @@
       ],
       "excluded_reason": null
     },
-    "status": "pending",
-    "attempts": 3,
-    "next_attempt_at": "2026-11-27T02:48:50.081252Z",
-    "last_failure": "access_denied",
-    "recovered_at": null,
-    "extraction_method": null,
-    "token_count": 0
+    "status": "ready",
+    "attempts": 4,
+    "next_attempt_at": "2027-01-06T02:23:12.571482Z",
+    "last_failure": null,
+    "recovered_at": "2026-12-30T02:23:12.571482Z",
+    "extraction_method": "precision",
+    "token_count": 3885
   },
   "https://openai.com/index/updated-model-spec": {
     "candidate": {
@@ -6076,8 +6076,8 @@
       "excluded_reason": null
     },
     "status": "pending",
-    "attempts": 0,
-    "next_attempt_at": "2026-11-27T03:54:38.494257Z",
+    "attempts": 1,
+    "next_attempt_at": "2027-01-01T02:23:12.571482Z",
     "last_failure": "empty_content",
     "recovered_at": null,
     "extraction_method": null,
@@ -6133,13 +6133,13 @@
       ],
       "excluded_reason": null
     },
-    "status": "pending",
-    "attempts": 0,
-    "next_attempt_at": "2026-11-27T03:54:38.494257Z",
-    "last_failure": "thin_content",
-    "recovered_at": null,
-    "extraction_method": null,
-    "token_count": 0
+    "status": "ready",
+    "attempts": 1,
+    "next_attempt_at": "2027-01-01T02:23:12.571482Z",
+    "last_failure": null,
+    "recovered_at": "2026-12-30T02:23:12.571482Z",
+    "extraction_method": "precision",
+    "token_count": 151
   },
   "https://news.ycombinator.com/item?id=50655664": {
     "candidate": {
@@ -6191,8 +6191,8 @@
       "excluded_reason": null
     },
     "status": "pending",
-    "attempts": 0,
-    "next_attempt_at": "2026-11-28T03:55:43.519391Z",
+    "attempts": 1,
+    "next_attempt_at": "2027-01-01T02:23:12.571482Z",
     "last_failure": "thin_content",
     "recovered_at": null,
     "extraction_method": null,
@@ -6249,8 +6249,8 @@
       "excluded_reason": null
     },
     "status": "pending",
-    "attempts": 0,
-    "next_attempt_at": "2026-11-30T02:46:51.961942Z",
+    "attempts": 1,
+    "next_attempt_at": "2027-01-01T02:23:12.571482Z",
     "last_failure": "thin_content",
     "recovered_at": null,
     "extraction_method": null,
@@ -7605,6 +7605,59 @@
     "attempts": 0,
     "next_attempt_at": "2026-12-30T04:08:30.820115Z",
     "last_failure": "extraction_failed",
+    "recovered_at": null,
+    "extraction_method": null,
+    "token_count": 0
+  },
+  "https://openai.com/business/learn/firmware-vulnerability-research-with-codex": {
+    "candidate": {
+      "candidate_id": "openai-blog:cb335a570ca5c6d2",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "article": {
+        "source": "OpenAI Blog",
+        "title": "Firmware Vulnerability Research With Codex",
+        "url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+        "published_at": "2026-12-10T00:00:00Z",
+        "collected_at": "2026-12-30T02:23:09.704334Z",
+        "summary": "<p>Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they’re authorized to test.</p>",
+        "authors": [],
+        "tags": [
+          "Guides"
+        ],
+        "metadata": {
+          "rss_rank": 39
+        }
+      },
+      "normalized_url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+      "url_hash": "cb335a570ca5c6d21bff245f554975de7686ad2978fb85277f6ef5ba272ad946",
+      "title_fingerprint": "firmware vulnerability research with codex",
+      "feed_summary": "<p>Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they’re authorized to test.</p>",
+      "suggested_doc_key": "2026-12-firmware-vulnerability-research-with-codex-cb335a57",
+      "suggested_article_path": "docs/services/openai-blog/2026-12-firmware-vulnerability-research-with-codex-cb335a57.md",
+      "candidate_score": 20.0,
+      "ranking_signals": {
+        "source_priority": 10,
+        "age_days": 20,
+        "freshness_score": 0.0,
+        "high_signal_count": 2,
+        "low_signal_count": 0,
+        "hn_points_score": null,
+        "hn_comments_score": null,
+        "rss_rank_score": 0.0
+      },
+      "ranking_reasons_ko": [
+        "서비스 기본 가중치 10점을 적용했습니다.",
+        "발행 후 20일이 지난 글로 최신성 0점을 반영했습니다.",
+        "중요 키워드 2개를 감지해 가산했습니다.",
+        "RSS 순위 39위를 우선순위 신호로 반영했습니다."
+      ],
+      "excluded_reason": null
+    },
+    "status": "pending",
+    "attempts": 0,
+    "next_attempt_at": "2026-12-31T02:23:12.569464Z",
+    "last_failure": "thin_content",
     "recovered_at": null,
     "extraction_method": null,
     "token_count": 0

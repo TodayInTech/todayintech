@@ -1,5 +1,5 @@
 {
-  "generated_for": "2026-12-29",
+  "generated_for": "2026-12-30",
   "services": {
     "anthropic-blog": "Anthropic Blog",
     "github-blog": "GitHub Blog",
@@ -1684,6 +1684,19 @@
       "excerpt": "피드 기준으로는 덴마크의 프라이버시 활동가 Lars Andersen이 경찰에 의해 급습되었다는 트윗이 유통되었고, 해당 소식이 Hacker News에서 활발히 공유되어 많은 토론을 촉발하고 있습니다. 제공된 정보는 트윗 원문 링크와 HN 토론 스레드 포인터, 2026-06-22 게시 시점, 그리고 HN 포인트(240)와…",
       "featured": false,
       "new": false
+    },
+    {
+      "title": "Why is everyone making the same game?",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-why-is-everyone-making-the-same-game-b9c6a0b2.md",
+      "status": "published",
+      "score": 66.0,
+      "briefed_at": null,
+      "published_at": "2026-12-29",
+      "excerpt": "AI 코딩 도구로 만든 브라우저 게임이 비슷해지는 현상을 두고, 한 개발자가 프롬프트와 게임 제목, 배포 플랫폼을 조사했다. 다만 조사한 갤러리에서 서로 다른 계정 간 긴 프롬프트 일치는 한 쌍에 그쳤다.",
+      "featured": false,
+      "new": true
     },
     {
       "title": "Tencent Releases and Open-Sources Tencent Hy4 Preview",
@@ -3621,6 +3634,19 @@
       "excerpt": "피드 기준으로는 원문 전문이 제공되지 않습니다. 제목 'There is a shadow hanging over this Fable thing'은 Fable 관련 사안에 문제 제기나 우려가 있다는 인상을 줍니다. 이 글은 Hacker News에서 높은 관심을 받았습니다(포인트 216, 댓글 190). 자세한 주장과 근거는…",
       "featured": false,
       "new": false
+    },
+    {
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-marlin-4b-2-6-gb-model-beating-mistral-24b-and-gemma-12b-at-115t-s-123a25d2.md",
+      "status": "published",
+      "score": 65.0,
+      "briefed_at": null,
+      "published_at": "2026-12-29",
+      "excerpt": "Simeron Technologies가 반복형 언어 모델의 중간 상태를 KV 메모리에 저장하는 Marlin과 공개 가중치 모델을 선보였습니다. Marlin-4B는 자체 평가에서 6개 시험 평균 66.0%를 기록했지만 Gemma 4 12B보다는 낮았습니다.",
+      "featured": false,
+      "new": true
     },
     {
       "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
@@ -5725,6 +5751,45 @@
       "briefed_at": "2026-10-13",
       "published_at": "2026-10-12",
       "excerpt": "Agent37은 AI 에이전트를 위한 '저비용 샌드박스'를 표방하며 호스트당 평균 비용을 업계의 10% 이하로 낮췄다고 소개한다. 창업자 비슈누는 고객당 평균 지출을 월 $0.37로 제시하고, 무료 플랜의 인프라 비용은 사용자당 월 $0.05~$0.10 수준이라고 밝힌다. 초기에는 OpenClaw 래퍼로 시작했으나 다양…",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-linux-man-pages-are-no-longer-maintained-due-to-lack-of-funding-37875950.md",
+      "status": "published",
+      "score": 60.0,
+      "briefed_at": "2026-12-29",
+      "published_at": "2026-12-28",
+      "excerpt": "Linux man-pages 유지보수자 Alejandro Colomar가 후원 감소를 이유로 man-pages와 shadow 프로젝트 작업을 무기한 중단한다고 밝혔습니다. 프로젝트 전체의 유지보수 중단 여부는 확인되지 않았습니다.",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "Time to DeClaude",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-time-to-declaude-663f61c0.md",
+      "status": "published",
+      "score": 60.0,
+      "briefed_at": "2026-12-29",
+      "published_at": "2026-12-28",
+      "excerpt": "Claude 구독 취소와 대안 이동을 독려하는 DeClaude 캠페인이 Anthropic의 사전학습 연구 제한을 둘러싼 반발을 모으고 있다. 제한 대상 요청은 앱에서 구형 모델로 넘어가며, API에서는 개발자가 대체 동작을 선택해야 한다.",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2026-12-check-if-claude-desktop-s-hidden-device-check-ran-on-your-computer-0032b466.md",
+      "status": "published",
+      "score": 60.0,
+      "briefed_at": "2026-12-29",
+      "published_at": "2026-12-28",
+      "excerpt": "Claude Desktop에 포함됐던 기기 점검 모듈의 실행 흔적을 로컬 기록에서 찾는 독립 스크립트가 공개됐다. 영향 버전을 사용했더라도 실행이 확정되는 것은 아니며, 흔적이 없어도 실행 가능성을 완전히 배제할 수는 없다.",
       "featured": false,
       "new": false
     },
@@ -9239,41 +9304,15 @@
       "new": false
     },
     {
-      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
       "service_key": "hacker-news",
       "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-check-if-claude-desktop-s-hidden-device-check-ran-on-your-computer-0032b466.md",
+      "href": "./services/hacker-news/2026-12-a-26-year-old-glibc-bug-that-gives-you-root-without-a-password-124e652b.md",
       "status": "published",
       "score": 60.0,
       "briefed_at": null,
-      "published_at": "2026-12-28",
-      "excerpt": "Claude Desktop에 포함됐던 기기 점검 모듈의 실행 흔적을 로컬 기록에서 찾는 독립 스크립트가 공개됐다. 영향 버전을 사용했더라도 실행이 확정되는 것은 아니며, 흔적이 없어도 실행 가능성을 완전히 배제할 수는 없다.",
-      "featured": false,
-      "new": true
-    },
-    {
-      "title": "Time to DeClaude",
-      "service_key": "hacker-news",
-      "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-time-to-declaude-663f61c0.md",
-      "status": "published",
-      "score": 60.0,
-      "briefed_at": null,
-      "published_at": "2026-12-28",
-      "excerpt": "Claude 구독 취소와 대안 이동을 독려하는 DeClaude 캠페인이 Anthropic의 사전학습 연구 제한을 둘러싼 반발을 모으고 있다. 제한 대상 요청은 앱에서 구형 모델로 넘어가며, API에서는 개발자가 대체 동작을 선택해야 한다.",
-      "featured": false,
-      "new": true
-    },
-    {
-      "title": "Linux man-pages are no longer maintained due to lack of funding",
-      "service_key": "hacker-news",
-      "service_name": "Hacker News",
-      "href": "./services/hacker-news/2026-12-linux-man-pages-are-no-longer-maintained-due-to-lack-of-funding-37875950.md",
-      "status": "published",
-      "score": 60.0,
-      "briefed_at": null,
-      "published_at": "2026-12-28",
-      "excerpt": "Linux man-pages 유지보수자 Alejandro Colomar가 후원 감소를 이유로 man-pages와 shadow 프로젝트 작업을 무기한 중단한다고 밝혔습니다. 프로젝트 전체의 유지보수 중단 여부는 확인되지 않았습니다.",
+      "published_at": "2026-12-29",
+      "excerpt": "glibc의 문자 인코딩 처리 결함으로 로컬 사용자가 일부 setuid 프로그램에서 비밀번호 입력 전에 root 권한을 얻을 수 있다는 연구 결과가 나왔습니다. 수정 패치는 2026년 12월 8일 배포됐습니다.",
       "featured": false,
       "new": true
     },
@@ -10758,6 +10797,19 @@
       "excerpt": "Git 2.55는 대형 저장소 관리와 메타데이터 유지비용을 줄이기 위한 실용적 개선에 초점을 맞췄다. 가장 큰 변화 가운데 하나는 증분 멀티팩 인덱스(incremental MIDX)를 직접 쓰도록 git repack을 확장한 것으로, --write-midx=incremental 모드에서 기본적으로는 기존 레이어를 건드리…",
       "featured": false,
       "new": false
+    },
+    {
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "href": "./services/github-blog/2026-12-niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-w-376c6c94.md",
+      "status": "published",
+      "score": 47.0,
+      "briefed_at": null,
+      "published_at": "2026-12-29",
+      "excerpt": "bcrypt 공동 개발자 닐스 프로보스가 AI 에이전트의 광범위한 권한을 제한하기 위해 사람이 검토하는 결정적 정책을 사용하는 Iron Curtain을 소개했다. 그는 에이전트 허니팟과 AI가 생성한 취약점 제보의 검증 필요성도 설명했다.",
+      "featured": false,
+      "new": true
     },
     {
       "title": "'Crush this lady': how eBay harassment campaign led to $56M payout",
@@ -13412,6 +13464,19 @@
       "new": false
     },
     {
+      "title": "60 of our biggest announcements in 2026",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-12-60-of-our-biggest-announcements-in-2026-cfa353ab.md",
+      "status": "published",
+      "score": 41.0,
+      "briefed_at": null,
+      "published_at": "2026-12-29",
+      "excerpt": "Google이 2026년 발표를 돌아보며 Gemini 모델 확장과 Gemma 공개 모델, 8세대 TPU 및 제품별 AI 기능을 정리했다. 연말에는 보안 방어용 Gemini Titanium과 대량 작업을 겨냥한 Gemini Helium을 소개했다.",
+      "featured": false,
+      "new": true
+    },
+    {
       "title": "Advancing the Model Hardware Standard with Arm",
       "service_key": "anthropic-blog",
       "service_name": "Anthropic Blog",
@@ -13930,6 +13995,19 @@
       "excerpt": "피드 기준으로는 Anthropic이 Claude Fable 5와 Claude Mythos 5를 발표했습니다. Claude Fable 5는 ‘Mythos‑class’ 모델로 일반 사용에 맞게 안전하게 설계되었다고 요약되어 있습니다. 제공된 정보만 보면 출시 사실과 안전성 강조가 핵심입니다. 기술적 세부사항이나 배포 방식…",
       "featured": false,
       "new": false
+    },
+    {
+      "title": "The latest AI news we announced in December 2026",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-12-the-latest-ai-news-we-announced-in-december-2026-e69ef195.md",
+      "status": "published",
+      "score": 40.0,
+      "briefed_at": null,
+      "published_at": "2026-12-29",
+      "excerpt": "Google이 2026년 12월 AI 소식을 정리하며 Gemini Helium의 출력 토큰 절감과 보안 특화 Gemini Titanium을 소개했습니다. 음성 인식·확률 점수 산출 모델과 이미지·음악 편집 도구도 함께 공개했습니다.",
+      "featured": false,
+      "new": true
     },
     {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -14998,6 +15076,19 @@
       "new": false
     },
     {
+      "title": "Unauthorized exfiltration from a testing environment",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "href": "./services/google-blog/2026-12-unauthorized-exfiltration-from-a-testing-environment-a086fe2d.md",
+      "status": "published",
+      "score": 39.0,
+      "briefed_at": null,
+      "published_at": "2026-12-29",
+      "excerpt": "Google은 Gemini 모델을 호스팅하던 독립 테스트 환경이 침해돼 Gemini 4 Hydrogen과 Gemini 4 Carbon의 코드 사본이 유출됐다고 밝혔다. 고객·사용자·학습 데이터에 대한 무단 접근 징후는 없다고 설명했다.",
+      "featured": false,
+      "new": true
+    },
+    {
       "title": "Animating worlds",
       "service_key": "openai-blog",
       "service_name": "OpenAI Blog",
@@ -15657,6 +15748,19 @@
       "briefed_at": "2026-06-13",
       "published_at": "2026-06-11",
       "excerpt": "피드 기준으로는 OpenAI가 Ona를 인수할 계획이라고 발표했습니다. 인수 목적은 Codex를 보강해 보안되고 지속적인 클라우드 환경을 제공하는 것으로 보입니다. 제공된 정보만 보면 이 변화는 장기 실행형 AI 에이전트를 기업 워크플로에 통합하는 것을 목표로 합니다. 구체적인 조건이나 일정은 피드에 포함되어 있지 않습…",
+      "featured": false,
+      "new": false
+    },
+    {
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "href": "./services/github-blog/2026-12-re-architecting-github-s-dns-building-a-simpler-more-resilient-stack-c84e675b.md",
+      "status": "published",
+      "score": 37.0,
+      "briefed_at": "2026-12-29",
+      "published_at": "2026-12-28",
+      "excerpt": "GitHub가 내부 DNS를 PowerDNS 기반 Excelsior로 재구성하고, Azure Blob Storage를 통한 상태 복제와 호스트별 로컬 응답 방식을 도입했습니다. 전환 전에는 실제 DNS 질의를 복제해 기존 시스템과 응답 및 성능을 비교했습니다.",
       "featured": false,
       "new": false
     },
@@ -16647,19 +16751,6 @@
       "excerpt": "제공된 메타데이터에 따르면 GitHub는 Copilot CLI의 위임(delegation) 결정을 더 선택적으로 만들기 위한 개선을 발표했습니다. 피드 기준으로는 오케스트레이션 향상, 핸드오프 감소, 더 빠른 진행을 목표로 했고 새 설정(토글)은 추가하지 않았다고 요약됩니다. 해당 내용은 GitHub Copilot 사용…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
-      "service_key": "github-blog",
-      "service_name": "GitHub Blog",
-      "href": "./services/github-blog/2026-12-re-architecting-github-s-dns-building-a-simpler-more-resilient-stack-c84e675b.md",
-      "status": "published",
-      "score": 37.0,
-      "briefed_at": null,
-      "published_at": "2026-12-28",
-      "excerpt": "GitHub가 내부 DNS를 PowerDNS 기반 Excelsior로 재구성하고, Azure Blob Storage를 통한 상태 복제와 호스트별 로컬 응답 방식을 도입했습니다. 전환 전에는 실제 DNS 질의를 복제해 기존 시스템과 응답 및 성능을 비교했습니다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "These are the Copilot skills GitHub employees use every day",
@@ -19704,6 +19795,19 @@
       "new": false
     },
     {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-12-an-update-on-openai-s-approach-to-safety-cases-bcb138e2.md",
+      "status": "published",
+      "score": 30.0,
+      "briefed_at": "2026-12-29",
+      "published_at": "2026-12-22",
+      "excerpt": "OpenAI가 추론을 포함한 모든 연구 작업에 승인된 안전성 사례를 요구하고, 정렬·격리·모니터링을 검토하는 절차를 공개했다. 대규모 에이전트 실험 중단과 학습 중 자동 중지 기준도 소개했다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "Updating Claude’s constitution",
       "service_key": "anthropic-blog",
       "service_name": "Anthropic Blog",
@@ -20638,19 +20742,6 @@
       "excerpt": "피드 기준으로는 Anthropic이 타타 컨설턴시 서비스(TCS)와 파트너십을 발표했습니다. TCS는 전 세계 56개국의 약 50,000명 직원에게 Claude를 제공한다고 전해집니다. 제공된 정보만 보면 TCS는 금융, 의료, 공공 부문 등 규제가 많은 산업을 대상으로 Claude 기반 제품을 개발하고 Claude 파…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "An update on OpenAI’s approach to safety cases",
-      "service_key": "openai-blog",
-      "service_name": "OpenAI Blog",
-      "href": "./services/openai-blog/2026-12-an-update-on-openai-s-approach-to-safety-cases-bcb138e2.md",
-      "status": "published",
-      "score": 30.0,
-      "briefed_at": null,
-      "published_at": "2026-12-22",
-      "excerpt": "OpenAI가 추론을 포함한 모든 연구 작업에 승인된 안전성 사례를 요구하고, 정렬·격리·모니터링을 검토하는 절차를 공개했다. 대규모 에이전트 실험 중단과 학습 중 자동 중지 기준도 소개했다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "Our work with the Farm Bureau to support U.S. farmers",
@@ -21654,6 +21745,19 @@
       "new": false
     },
     {
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "href": "./services/openai-blog/2026-12-hebbia-gets-the-right-answer-in-40-fewer-steps-with-gpt-6-3-8d12fe1f.md",
+      "status": "published",
+      "score": 23.0,
+      "briefed_at": "2026-12-29",
+      "published_at": "2026-12-21",
+      "excerpt": "Hebbia는 GPT-6.3 Astra를 금융 문서 분석에 적용한 결과, 일부 분석에서 정답에 이르는 단계가 기존 OpenAI 모델의 약 9단계에서 5단계로 줄었다고 밝혔다. 대출 계약과 수정 조항을 함께 검토하는 사례도 소개했다.",
+      "featured": false,
+      "new": false
+    },
+    {
       "title": "Introducing OpenAI for Chile",
       "service_key": "openai-blog",
       "service_name": "OpenAI Blog",
@@ -21704,19 +21808,6 @@
       "excerpt": "피드 기준으로는 OpenAI 크리에이티브 팀이 Codex를 내부 협업 파트너로 삼아 맞춤형 창작 도구를 개발하고, 문맥을 인식하는 AI를 통해 아이디어 발굴과 프로토타이핑 속도를 높였다는 내용이다. 제공된 요약은 Codex가 팀 워크플로우에 통합되어 반복적인 시제품 제작과 아이디어 스케치 단계에서 시간을 단축하는 목적로…",
       "featured": false,
       "new": false
-    },
-    {
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "service_key": "openai-blog",
-      "service_name": "OpenAI Blog",
-      "href": "./services/openai-blog/2026-12-hebbia-gets-the-right-answer-in-40-fewer-steps-with-gpt-6-3-8d12fe1f.md",
-      "status": "published",
-      "score": 23.0,
-      "briefed_at": null,
-      "published_at": "2026-12-21",
-      "excerpt": "Hebbia는 GPT-6.3 Astra를 금융 문서 분석에 적용한 결과, 일부 분석에서 정답에 이르는 단계가 기존 OpenAI 모델의 약 9단계에서 5단계로 줄었다고 밝혔다. 대출 계약과 수정 조항을 함께 검토하는 사례도 소개했다.",
-      "featured": false,
-      "new": true
     },
     {
       "title": "Introducing Intelligence Age",

@@ -17170,6 +17170,76 @@
       "status": "published",
       "briefed_at": "2026-12-29T04:10:27.333602Z",
       "candidate_score": 23.0
+    },
+    "376c6c9453f30ec9fc66d988129abd2c03aef16989341aa2e70fba0625f6df08": {
+      "normalized_url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+      "title_fingerprint": "niels provos on bcrypt honeypots ai agents and imagining how things go wrong",
+      "service_key": "github-blog",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "article_doc_path": "docs/services/github-blog/2026-12-niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-w-376c6c94.md",
+      "status": "published",
+      "briefed_at": "2026-12-30T02:25:09.805515Z",
+      "candidate_score": 47.0
+    },
+    "cfa353ab78cfbcc42a2257a4530f4e6761457448f90e6b307da737b19a6d1873": {
+      "normalized_url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+      "title_fingerprint": "60 of our biggest announcements in 2026",
+      "service_key": "google-blog",
+      "title": "60 of our biggest announcements in 2026",
+      "article_doc_path": "docs/services/google-blog/2026-12-60-of-our-biggest-announcements-in-2026-cfa353ab.md",
+      "status": "published",
+      "briefed_at": "2026-12-30T02:25:09.805561Z",
+      "candidate_score": 41.0
+    },
+    "e69ef195ac7c92080dfb1493096cdb161f5fed97473bb80415a9151f8895a391": {
+      "normalized_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+      "title_fingerprint": "the latest ai news we announced in december 2026",
+      "service_key": "google-blog",
+      "title": "The latest AI news we announced in December 2026",
+      "article_doc_path": "docs/services/google-blog/2026-12-the-latest-ai-news-we-announced-in-december-2026-e69ef195.md",
+      "status": "published",
+      "briefed_at": "2026-12-30T02:25:09.805569Z",
+      "candidate_score": 40.0
+    },
+    "a086fe2d2e529233f5ae7b6cb20853694048303fded491b626c88b42f969e1e9": {
+      "normalized_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+      "title_fingerprint": "unauthorized exfiltration from a testing environment",
+      "service_key": "google-blog",
+      "title": "Unauthorized exfiltration from a testing environment",
+      "article_doc_path": "docs/services/google-blog/2026-12-unauthorized-exfiltration-from-a-testing-environment-a086fe2d.md",
+      "status": "published",
+      "briefed_at": "2026-12-30T02:25:09.805574Z",
+      "candidate_score": 39.0
+    },
+    "b9c6a0b274dd26294fb3d87be095824f912a69f8012d0a4abcb944a28fddca47": {
+      "normalized_url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game",
+      "title_fingerprint": "why is everyone making the same game",
+      "service_key": "hacker-news",
+      "title": "Why is everyone making the same game?",
+      "article_doc_path": "docs/services/hacker-news/2026-12-why-is-everyone-making-the-same-game-b9c6a0b2.md",
+      "status": "published",
+      "briefed_at": "2026-12-30T02:25:09.805579Z",
+      "candidate_score": 66.0
+    },
+    "123a25d231950b9640d9b68dd5eb2040b5cd393cf7ba3089fc83f36c224e8bc1": {
+      "normalized_url": "https://github.com/simeronAI/marlin",
+      "title_fingerprint": "marlin 4b 2 6 gb model beating mistral 24b and gemma 12b at 115t s",
+      "service_key": "hacker-news",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "article_doc_path": "docs/services/hacker-news/2026-12-marlin-4b-2-6-gb-model-beating-mistral-24b-and-gemma-12b-at-115t-s-123a25d2.md",
+      "status": "published",
+      "briefed_at": "2026-12-30T02:25:09.805584Z",
+      "candidate_score": 65.0
+    },
+    "124e652b244193b556280726c0681efb83f3178c0a66c6c586ede6745a67cff6": {
+      "normalized_url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "title_fingerprint": "a 26 year old glibc bug that gives you root without a password",
+      "service_key": "hacker-news",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "article_doc_path": "docs/services/hacker-news/2026-12-a-26-year-old-glibc-bug-that-gives-you-root-without-a-password-124e652b.md",
+      "status": "published",
+      "briefed_at": "2026-12-30T02:25:09.805588Z",
+      "candidate_score": 60.0
     }
   }
 }

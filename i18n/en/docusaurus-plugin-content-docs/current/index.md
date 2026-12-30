@@ -5,7 +5,7 @@ sidebar_label: Today in Tech
 
 # Today in Tech
 
-<DateCard value="2026-12-29" label="Updated" />
+<DateCard value="2026-12-30" label="Updated" />
 
 ## Recommended Articles
 
