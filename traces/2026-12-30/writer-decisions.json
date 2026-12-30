@@ -1,0 +1,300 @@
+{
+  "generated_at": "2026-12-30T02:25:10.267638+00:00",
+  "generated_for": "2026-12-30",
+  "stage": "writer",
+  "status": "success",
+  "agent": "openai",
+  "git_sha": "668d81e654c61b30f1dfb6435e1f7a2411385350",
+  "github_run_id": "52662168070",
+  "decision_count": 13,
+  "decision_counts": {
+    "published": 7,
+    "skipped": 6
+  },
+  "decisions": [
+    {
+      "candidate_id": "github-blog:376c6c9453f30ec9",
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "normalized_url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+      "article_doc_path": "docs/services/github-blog/2026-12-niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-w-376c6c94.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "보안",
+      "importance_level": "medium",
+      "confidence_score": 0.96,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "AI 에이전트의 권한 통제와 프롬프트 인젝션, 취약점 제보 검증을 연결한 구체적인 보안 설계 사례가 기술 독자에게 유용합니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002"
+      ],
+      "candidate_score": 47.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "google-blog:cfa353ab78cfbcc4",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "title": "60 of our biggest announcements in 2026",
+      "normalized_url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+      "article_doc_path": "docs/services/google-blog/2026-12-60-of-our-biggest-announcements-in-2026-cfa353ab.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI",
+      "importance_level": "medium",
+      "confidence_score": 0.95,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "Google의 2026년 발표를 모델, AI 인프라와 제품 적용이라는 관점에서 정리할 수 있다. 개별 발표의 기술적 세부사항은 제한적이지만 연간 변화의 흐름은 확인할 수 있다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002"
+      ],
+      "candidate_score": 41.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "google-blog:e69ef195ac7c9208",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "title": "The latest AI news we announced in December 2026",
+      "normalized_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+      "article_doc_path": "docs/services/google-blog/2026-12-the-latest-ai-news-we-announced-in-december-2026-e69ef195.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI",
+      "importance_level": "high",
+      "confidence_score": 0.96,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "Google이 새 모델의 효율성, 멀티모달 처리 방식과 제공 범위를 구체적으로 공개해 개발자와 기술 독자에게 유용합니다. 주요 성능 수치는 자체 평가라는 점을 구분해 전달할 가치가 있습니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002"
+      ],
+      "candidate_score": 40.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "google-blog:a086fe2d2e529233",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "title": "Unauthorized exfiltration from a testing environment",
+      "normalized_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+      "article_doc_path": "docs/services/google-blog/2026-12-unauthorized-exfiltration-from-a-testing-environment-a086fe2d.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "보안",
+      "importance_level": "high",
+      "confidence_score": 0.99,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "Google의 Gemini 모델 테스트 환경 침해와 코드 유출은 AI 시스템 보안에 중요한 사건이며, 회사가 확인한 피해 범위와 대응 내용을 직접 설명했다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 39.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "google-blog:2962f1a0774c099d",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "normalized_url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
+      "article_doc_path": "docs/services/google-blog/2026-12-6-ways-to-stick-to-your-2027-resolutions-with-search-2962f1a0.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "제품 활용 팁",
+      "importance_level": "낮음",
+      "confidence_score": 0.98,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "Google 검색과 관련 서비스를 새해 목표에 활용하는 소비자용 안내로, 새로운 기능 발표나 기술적 변화가 확인되지 않아 기술 독자를 위한 게시 가치가 낮습니다.",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 32.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:b9c6a0b274dd2629",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Why is everyone making the same game?",
+      "normalized_url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game",
+      "article_doc_path": "docs/services/hacker-news/2026-12-why-is-everyone-making-the-same-game-b9c6a0b2.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI·개발",
+      "importance_level": "medium",
+      "confidence_score": 0.93,
+      "summary_scope": "chunk_selection",
+      "publish_reason_ko": "AI 코딩 도구로 만든 브라우저 게임의 유사성을 프롬프트 표본과 게임 플랫폼 조사로 살펴본 분석이다. 관찰 결과와 인과관계의 한계가 함께 제시돼 기술 독자에게 유용하다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002"
+      ],
+      "candidate_score": 66.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:123a25d231950b96",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "normalized_url": "https://github.com/simeronAI/marlin",
+      "article_doc_path": "docs/services/hacker-news/2026-12-marlin-4b-2-6-gb-model-beating-mistral-24b-and-gemma-12b-at-115t-s-123a25d2.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI 모델",
+      "importance_level": "높음",
+      "confidence_score": 0.91,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "소형 공개 가중치 모델의 성능과 실행 속도뿐 아니라 반복형 모델의 메모리 방식, 평가 조건, 로컬 실행 요건까지 공개해 기술 독자에게 유용합니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002",
+        "chunk-0003",
+        "chunk-0004"
+      ],
+      "candidate_score": 65.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:5f58fa730940db2c",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Ask HN: Best short but information dense books?",
+      "normalized_url": "https://news.ycombinator.com/item?id=51109767",
+      "article_doc_path": "docs/services/hacker-news/2026-12-ask-hn-best-short-but-information-dense-books-5f58fa73.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "커뮤니티",
+      "importance_level": "낮음",
+      "confidence_score": 0.99,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "짧고 정보 밀도가 높은 책을 추천해 달라는 질문으로, 확인 가능한 추천 목록이나 기술 뉴스로 발전시킬 만한 내용이 부족합니다.",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 64.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:124e652b244193b5",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "normalized_url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "article_doc_path": "docs/services/hacker-news/2026-12-a-26-year-old-glibc-bug-that-gives-you-root-without-a-password-124e652b.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "보안",
+      "importance_level": "높음",
+      "confidence_score": 0.96,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "주요 리눅스 배포판에 영향을 주는 로컬 권한 상승 취약점으로, 발생 원인과 배포판별 조건, 수정 방법까지 구체적으로 확인할 수 있습니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002",
+        "chunk-0003"
+      ],
+      "candidate_score": 60.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "openai-blog:f0d10c2831494cc6",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "title": "Opening an OpenAI Office in Canada",
+      "normalized_url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "article_doc_path": "docs/services/openai-blog/2026-12-opening-an-openai-office-in-canada-f0d10c28.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "기업",
+      "importance_level": "낮음",
+      "confidence_score": 0.94,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "토론토 사무소 개설과 기존 고객 사례를 소개하는 기업 공지로, 기술적 변화나 구체적인 제품·도입 정보가 부족해 기술 독자를 위한 독립 기사로서의 가치가 낮습니다.",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 27.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "openai-blog:a9e79e8ade0e8634",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "normalized_url": "https://openai.com/business/customer-stories/perfectted",
+      "article_doc_path": "docs/services/openai-blog/2026-12-perfectted-is-making-ai-everyone-s-advantage-a9e79e8a.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "AI 활용 사례",
+      "importance_level": "낮음",
+      "confidence_score": 0.91,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "OpenAI의 고객 홍보 사례로, API 에이전트와 Codex 연동의 구체적인 구현 방식이나 성과 측정 기준이 제시되지 않아 기술 독자에게 제공할 새로운 정보가 제한적입니다.",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 22.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "openai-blog:620dd4cd8a62a45f",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "normalized_url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "article_doc_path": "docs/services/openai-blog/2026-12-how-brex-is-testing-daybreak-to-speed-up-security-reviews-620dd4cd.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "보안",
+      "importance_level": "낮음",
+      "confidence_score": 0.96,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "Brex의 초기 도구 시험 사례지만 정확도나 오탐 감소 수치, 탐지 방식 등 기술적 근거가 없어 독립적인 보안 브리핑으로서 정보 가치가 낮습니다.",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 21.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "openai-blog:cb335a570ca5c6d2",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "title": "Firmware Vulnerability Research With Codex",
+      "normalized_url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+      "article_doc_path": "docs/services/openai-blog/2026-12-firmware-vulnerability-research-with-codex-cb335a57.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "보안",
+      "importance_level": "낮음",
+      "confidence_score": 0.96,
+      "summary_scope": "feed_metadata_only",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "피드에는 Codex를 활용한 펌웨어 취약점 연구 안내라는 주제만 제시되어 있습니다. 구체적인 연구 결과나 기술적 변화가 없어 독자에게 유용한 브리핑을 작성하기에는 정보가 부족합니다.",
+      "evidence_basis_ko": [
+        "title",
+        "feed_summary",
+        "tags"
+      ],
+      "candidate_score": 20.0,
+      "error_message": null
+    }
+  ]
+}

@@ -1,0 +1,377 @@
+{
+  "generated_at": "2026-12-30T02:23:00.620788+00:00",
+  "generated_for": "2026-12-30",
+  "stage": "preprocessing",
+  "status": "success",
+  "git_sha": "668d81e654c61b30f1dfb6435e1f7a2411385350",
+  "github_run_id": "52662168070",
+  "service_count": 5,
+  "duration_ms": 9,
+  "raw_count": 120,
+  "candidate_count": 21,
+  "excluded_count": 99,
+  "step_metrics": [
+    {
+      "step_name": "validation",
+      "input_count": 0,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 0,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "url_normalization",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 2,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "candidate_identity",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 1,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "run_deduplication",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 0,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "briefed_article_filter",
+      "input_count": 120,
+      "output_count": 43,
+      "excluded_count": 77,
+      "duration_ms": 4,
+      "reason_counts": {
+        "already_briefed": 77
+      }
+    },
+    {
+      "step_name": "candidate_scoring",
+      "input_count": 43,
+      "output_count": 43,
+      "excluded_count": 0,
+      "duration_ms": 1,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "candidate_quality_gate",
+      "input_count": 43,
+      "output_count": 31,
+      "excluded_count": 12,
+      "duration_ms": 0,
+      "reason_counts": {
+        "low_quality": 12
+      }
+    },
+    {
+      "step_name": "candidate_limiting",
+      "input_count": 31,
+      "output_count": 21,
+      "excluded_count": 10,
+      "duration_ms": 0,
+      "reason_counts": {
+        "service_candidate_limit": 10
+      }
+    }
+  ],
+  "services": [
+    {
+      "service_key": "anthropic-blog",
+      "service_name": "Anthropic Blog",
+      "raw_count": 20,
+      "candidate_count": 0,
+      "excluded_count": 20,
+      "top_candidates": [],
+      "excluded_reasons": {
+        "already_briefed": 20
+      }
+    },
+    {
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "raw_count": 10,
+      "candidate_count": 1,
+      "excluded_count": 9,
+      "top_candidates": [
+        {
+          "candidate_id": "github-blog:376c6c9453f30ec9",
+          "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+          "normalized_url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+          "url_hash": "376c6c9453f30ec9fc66d988129abd2c03aef16989341aa2e70fba0625f6df08",
+          "suggested_doc_key": "2026-12-niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-w-376c6c94",
+          "suggested_article_path": "docs/services/github-blog/2026-12-niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-w-376c6c94.md",
+          "candidate_score": 47.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 8점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 2개를 감지해 가산했습니다.",
+            "RSS 순위 1위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "already_briefed": 9
+      }
+    },
+    {
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "raw_count": 20,
+      "candidate_count": 6,
+      "excluded_count": 14,
+      "top_candidates": [
+        {
+          "candidate_id": "google-blog:cfa353ab78cfbcc4",
+          "title": "60 of our biggest announcements in 2026",
+          "normalized_url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+          "url_hash": "cfa353ab78cfbcc42a2257a4530f4e6761457448f90e6b307da737b19a6d1873",
+          "suggested_doc_key": "2026-12-60-of-our-biggest-announcements-in-2026-cfa353ab",
+          "suggested_article_path": "docs/services/google-blog/2026-12-60-of-our-biggest-announcements-in-2026-cfa353ab.md",
+          "candidate_score": 41.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "RSS 순위 1위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "google-blog:e69ef195ac7c9208",
+          "title": "The latest AI news we announced in December 2026",
+          "normalized_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+          "url_hash": "e69ef195ac7c92080dfb1493096cdb161f5fed97473bb80415a9151f8895a391",
+          "suggested_doc_key": "2026-12-the-latest-ai-news-we-announced-in-december-2026-e69ef195",
+          "suggested_article_path": "docs/services/google-blog/2026-12-the-latest-ai-news-we-announced-in-december-2026-e69ef195.md",
+          "candidate_score": 40.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "RSS 순위 2위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "google-blog:a086fe2d2e529233",
+          "title": "Unauthorized exfiltration from a testing environment",
+          "normalized_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+          "url_hash": "a086fe2d2e529233f5ae7b6cb20853694048303fded491b626c88b42f969e1e9",
+          "suggested_doc_key": "2026-12-unauthorized-exfiltration-from-a-testing-environment-a086fe2d",
+          "suggested_article_path": "docs/services/google-blog/2026-12-unauthorized-exfiltration-from-a-testing-environment-a086fe2d.md",
+          "candidate_score": 39.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "RSS 순위 3위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "google-blog:2962f1a0774c099d",
+          "title": "6 ways to stick to your 2027 resolutions with Search",
+          "normalized_url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
+          "url_hash": "2962f1a0774c099d51eb5fc6b880f252fc90aaf34aebdd73c380dbfb1f3943b5",
+          "suggested_doc_key": "2026-12-6-ways-to-stick-to-your-2027-resolutions-with-search-2962f1a0",
+          "suggested_article_path": "docs/services/google-blog/2026-12-6-ways-to-stick-to-your-2027-resolutions-with-search-2962f1a0.md",
+          "candidate_score": 32.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 1일이 지난 글로 최신성 19점을 반영했습니다.",
+            "RSS 순위 4위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "google-blog:c9b9055a5b4c9d15",
+          "title": "Here’s how we help cities time traffic lights to cut emissions.",
+          "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video",
+          "url_hash": "c9b9055a5b4c9d154877fe302a14e235bea1d4e9dcb4e65ec781ac323f447cf8",
+          "suggested_doc_key": "2026-12-here-s-how-we-help-cities-time-traffic-lights-to-cut-emissions-c9b9055a",
+          "suggested_article_path": "docs/services/google-blog/2026-12-here-s-how-we-help-cities-time-traffic-lights-to-cut-emissions-c9b9055a.md",
+          "candidate_score": 21.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 12일이 지난 글로 최신성 8점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "RSS 순위 9위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "already_briefed": 10,
+        "low_quality": 4
+      }
+    },
+    {
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "raw_count": 20,
+      "candidate_count": 10,
+      "excluded_count": 10,
+      "top_candidates": [
+        {
+          "candidate_id": "hacker-news:b9c6a0b274dd2629",
+          "title": "Why is everyone making the same game?",
+          "normalized_url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game",
+          "url_hash": "b9c6a0b274dd26294fb3d87be095824f912a69f8012d0a4abcb944a28fddca47",
+          "suggested_doc_key": "2026-12-why-is-everyone-making-the-same-game-b9c6a0b2",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-why-is-everyone-making-the-same-game-b9c6a0b2.md",
+          "candidate_score": 66.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 298점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 219개를 토론 신호로 반영했습니다.",
+            "RSS 순위 4위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:123a25d231950b96",
+          "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+          "normalized_url": "https://github.com/simeronAI/marlin",
+          "url_hash": "123a25d231950b9640d9b68dd5eb2040b5cd393cf7ba3089fc83f36c224e8bc1",
+          "suggested_doc_key": "2026-12-marlin-4b-2-6-gb-model-beating-mistral-24b-and-gemma-12b-at-115t-s-123a25d2",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-marlin-4b-2-6-gb-model-beating-mistral-24b-and-gemma-12b-at-115t-s-123a25d2.md",
+          "candidate_score": 65.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "Hacker News 점수 457점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 115개를 토론 신호로 반영했습니다.",
+            "RSS 순위 17위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:5f58fa730940db2c",
+          "title": "Ask HN: Best short but information dense books?",
+          "normalized_url": "https://news.ycombinator.com/item?id=51109767",
+          "url_hash": "5f58fa730940db2cd01edd00871d2477a0b758329679a022cd2243829c4b764b",
+          "suggested_doc_key": "2026-12-ask-hn-best-short-but-information-dense-books-5f58fa73",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-ask-hn-best-short-but-information-dense-books-5f58fa73.md",
+          "candidate_score": 64.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 302점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 237개를 토론 신호로 반영했습니다.",
+            "RSS 순위 6위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:124e652b244193b5",
+          "title": "A 26-year-old glibc bug that gives you root without a password",
+          "normalized_url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+          "url_hash": "124e652b244193b556280726c0681efb83f3178c0a66c6c586ede6745a67cff6",
+          "suggested_doc_key": "2026-12-a-26-year-old-glibc-bug-that-gives-you-root-without-a-password-124e652b",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-a-26-year-old-glibc-bug-that-gives-you-root-without-a-password-124e652b.md",
+          "candidate_score": 60.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 756점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 291개를 토론 신호로 반영했습니다.",
+            "RSS 순위 10위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:b632104c08e37fb8",
+          "title": "Europe's Electricity, Live",
+          "normalized_url": "https://380kv.eu/",
+          "url_hash": "b632104c08e37fb8886a90dfdb5ac78d5f8fb8501393f1a2333e6f823ebe4987",
+          "suggested_doc_key": "2026-12-europe-s-electricity-live-b632104c",
+          "suggested_article_path": "docs/services/hacker-news/2026-12-europe-s-electricity-live-b632104c.md",
+          "candidate_score": 60.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 595점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 241개를 토론 신호로 반영했습니다.",
+            "RSS 순위 15위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "service_candidate_limit": 10
+      }
+    },
+    {
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "raw_count": 50,
+      "candidate_count": 4,
+      "excluded_count": 46,
+      "top_candidates": [
+        {
+          "candidate_id": "openai-blog:f0d10c2831494cc6",
+          "title": "Opening an OpenAI Office in Canada",
+          "normalized_url": "https://openai.com/index/opening-an-openai-office-in-canada",
+          "url_hash": "f0d10c2831494cc6f6aca0519122e5f3c7f2b5e8c8aa8a4f5951100695989330",
+          "suggested_doc_key": "2026-12-opening-an-openai-office-in-canada-f0d10c28",
+          "suggested_article_path": "docs/services/openai-blog/2026-12-opening-an-openai-office-in-canada-f0d10c28.md",
+          "candidate_score": 27.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 8일이 지난 글로 최신성 12점을 반영했습니다.",
+            "RSS 순위 5위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "openai-blog:a9e79e8ade0e8634",
+          "title": "PerfectTed is making AI everyone’s advantage",
+          "normalized_url": "https://openai.com/business/customer-stories/perfectted",
+          "url_hash": "a9e79e8ade0e86345d99eb7803b195db109bd2bc6d873d25e1fa7caacd4c4258",
+          "suggested_doc_key": "2026-12-perfectted-is-making-ai-everyone-s-advantage-a9e79e8a",
+          "suggested_article_path": "docs/services/openai-blog/2026-12-perfectted-is-making-ai-everyone-s-advantage-a9e79e8a.md",
+          "candidate_score": 22.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 13일이 지난 글로 최신성 7점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "RSS 순위 19위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "openai-blog:620dd4cd8a62a45f",
+          "title": "How Brex is testing Daybreak to speed up security reviews",
+          "normalized_url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+          "url_hash": "620dd4cd8a62a45fc01006286f8cbbdfb502631e50be7feae1d5b4421f284360",
+          "suggested_doc_key": "2026-12-how-brex-is-testing-daybreak-to-speed-up-security-reviews-620dd4cd",
+          "suggested_article_path": "docs/services/openai-blog/2026-12-how-brex-is-testing-daybreak-to-speed-up-security-reviews-620dd4cd.md",
+          "candidate_score": 21.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 14일이 지난 글로 최신성 6점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "RSS 순위 21위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "openai-blog:cb335a570ca5c6d2",
+          "title": "Firmware Vulnerability Research With Codex",
+          "normalized_url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+          "url_hash": "cb335a570ca5c6d21bff245f554975de7686ad2978fb85277f6ef5ba272ad946",
+          "suggested_doc_key": "2026-12-firmware-vulnerability-research-with-codex-cb335a57",
+          "suggested_article_path": "docs/services/openai-blog/2026-12-firmware-vulnerability-research-with-codex-cb335a57.md",
+          "candidate_score": 20.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 20일이 지난 글로 최신성 0점을 반영했습니다.",
+            "중요 키워드 2개를 감지해 가산했습니다.",
+            "RSS 순위 39위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "already_briefed": 38,
+        "low_quality": 8
+      }
+    }
+  ]
+}
