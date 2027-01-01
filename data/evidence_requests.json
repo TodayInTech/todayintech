@@ -1119,8 +1119,8 @@
       "excluded_reason": null
     },
     "status": "pending",
-    "attempts": 3,
-    "next_attempt_at": "2026-12-04T03:55:43.520130Z",
+    "attempts": 4,
+    "next_attempt_at": "2027-01-08T02:22:59.885057Z",
     "last_failure": "access_denied",
     "recovered_at": null,
     "extraction_method": null,
@@ -2234,8 +2234,8 @@
       "excluded_reason": null
     },
     "status": "pending",
-    "attempts": 2,
-    "next_attempt_at": "2026-12-03T02:46:51.962766Z",
+    "attempts": 3,
+    "next_attempt_at": "2027-01-08T02:22:59.885057Z",
     "last_failure": "title_mismatch",
     "recovered_at": null,
     "extraction_method": null,
@@ -2496,8 +2496,8 @@
       "excluded_reason": null
     },
     "status": "pending",
-    "attempts": 2,
-    "next_attempt_at": "2026-12-04T03:05:46.554538Z",
+    "attempts": 3,
+    "next_attempt_at": "2027-01-08T02:22:59.885057Z",
     "last_failure": "access_denied",
     "recovered_at": null,
     "extraction_method": null,
@@ -6361,8 +6361,8 @@
       "excluded_reason": null
     },
     "status": "pending",
-    "attempts": 0,
-    "next_attempt_at": "2026-12-02T10:20:59.984230Z",
+    "attempts": 1,
+    "next_attempt_at": "2027-01-03T02:22:59.885057Z",
     "last_failure": "policy_rejected",
     "recovered_at": null,
     "extraction_method": null,
@@ -6419,8 +6419,8 @@
       "excluded_reason": null
     },
     "status": "pending",
-    "attempts": 0,
-    "next_attempt_at": "2026-12-03T17:12:55.243537Z",
+    "attempts": 1,
+    "next_attempt_at": "2027-01-03T02:22:59.885057Z",
     "last_failure": "access_denied",
     "recovered_at": null,
     "extraction_method": null,
@@ -7658,6 +7658,63 @@
     "attempts": 0,
     "next_attempt_at": "2026-12-31T02:23:12.569464Z",
     "last_failure": "thin_content",
+    "recovered_at": null,
+    "extraction_method": null,
+    "token_count": 0
+  },
+  "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions": {
+    "candidate": {
+      "candidate_id": "hacker-news:6503424f519c35ec",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "article": {
+        "source": "Hacker News",
+        "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+        "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+        "published_at": "2026-12-31T22:05:10Z",
+        "collected_at": "2027-01-01T02:22:55.589881Z",
+        "summary": "<p>Article URL: <a href=\"https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions\">https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51139415\">https://news.ycombinator.com/item?id=51139415</a></p>\n<p>Points: 132</p>\n<p># Comments: 95</p>",
+        "authors": [
+          "EA-3167"
+        ],
+        "tags": [],
+        "metadata": {
+          "rss_rank": 15,
+          "hn_points": 132,
+          "hn_comments": 95,
+          "hn_comments_url": "https://news.ycombinator.com/item?id=51139415"
+        }
+      },
+      "normalized_url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "url_hash": "6503424f519c35ec7463388a024501547e54b259293a1a9093c0ffc727096cad",
+      "title_fingerprint": "honest errors or fraud ai audits of scientific papers raise host of questions",
+      "feed_summary": "<p>Article URL: <a href=\"https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions\">https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51139415\">https://news.ycombinator.com/item?id=51139415</a></p>\n<p>Points: 132</p>\n<p># Comments: 95</p>",
+      "suggested_doc_key": "2026-12-honest-errors-or-fraud-ai-audits-of-scientific-papers-raise-host-of-ques-6503424f",
+      "suggested_article_path": "docs/services/hacker-news/2026-12-honest-errors-or-fraud-ai-audits-of-scientific-papers-raise-host-of-ques-6503424f.md",
+      "candidate_score": 53.2,
+      "ranking_signals": {
+        "source_priority": 5,
+        "age_days": 0,
+        "freshness_score": 20.0,
+        "high_signal_count": 0,
+        "low_signal_count": 0,
+        "hn_points_score": 13.2,
+        "hn_comments_score": 15.0,
+        "rss_rank_score": 0.0
+      },
+      "ranking_reasons_ko": [
+        "서비스 기본 가중치 5점을 적용했습니다.",
+        "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+        "Hacker News 점수 132점을 반응 신호로 반영했습니다.",
+        "Hacker News 댓글 95개를 토론 신호로 반영했습니다.",
+        "RSS 순위 15위를 우선순위 신호로 반영했습니다."
+      ],
+      "excluded_reason": null
+    },
+    "status": "pending",
+    "attempts": 0,
+    "next_attempt_at": "2027-01-02T02:22:59.882493Z",
+    "last_failure": "access_denied",
     "recovered_at": null,
     "extraction_method": null,
     "token_count": 0
