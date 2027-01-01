@@ -1,0 +1,210 @@
+{
+  "generated_at": "2027-01-01T02:23:45.537641+00:00",
+  "generated_for": "2027-01-01",
+  "stage": "writer",
+  "status": "success",
+  "agent": "openai",
+  "git_sha": "fc571529df069ca6794263459e028de9c7de966b",
+  "github_run_id": "53075163413",
+  "decision_count": 9,
+  "decision_counts": {
+    "skipped": 9
+  },
+  "decisions": [
+    {
+      "candidate_id": "github-blog:832e0f2060f0ee0d",
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "normalized_url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+      "article_doc_path": "docs/services/github-blog/2026-12-coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026-832e0f20.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "개발 도구",
+      "importance_level": "low",
+      "confidence_score": 0.98,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "2026년 인기 글을 모은 연말 회고로, 새로운 발표나 기술적 내용을 독립적인 기사로 설명할 만큼의 구체적 근거가 부족합니다.",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 41.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "google-blog:2962f1a0774c099d",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "normalized_url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
+      "article_doc_path": "docs/services/google-blog/2026-12-6-ways-to-stick-to-your-2027-resolutions-with-search-2962f1a0.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "AI·검색",
+      "importance_level": "low",
+      "confidence_score": 0.97,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "새해 목표에 맞춰 Google 검색과 관련 서비스의 활용법을 소개하는 홍보성 모음입니다. 새로운 기능 출시나 기술적 변경이 확인되지 않아 기술 독자를 위한 독립 기사로서의 가치가 낮습니다.",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 30.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:352237b72561a0d1",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "normalized_url": "https://news.ycombinator.com/item?id=51139671",
+      "article_doc_path": "docs/services/hacker-news/2026-12-tattle-hn-opus-5-5-is-aggressivly-checking-licenses-352237b7.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "AI",
+      "importance_level": "낮음",
+      "confidence_score": 0.96,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "한 사용자의 재현 정보 없는 경험담으로, 모델이나 서비스의 실제 변경 여부와 라이선스 해석을 확인할 근거가 부족합니다. 커뮤니티 반응만으로 독립적인 기술 뉴스로 게시하기 어렵습니다.",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 65.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:6850f3a52bed8516",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "What Do People Do All Day?",
+      "normalized_url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day",
+      "article_doc_path": "docs/services/hacker-news/2026-12-what-do-people-do-all-day-6850f3a5.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "AI",
+      "importance_level": "low",
+      "confidence_score": 0.91,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "AI가 모든 일자리를 없앨 것이라는 주장에 반론을 제기하는 의견 글이지만, 구체적인 AI 기술 변화나 새로운 조사 결과가 없어 기술 독자를 위한 뉴스 브리핑으로는 근거가 부족합니다.",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 60.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:a9bb8718d103af4c",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Grok 5",
+      "normalized_url": "https://spacexsi.com/news/grok-5",
+      "article_doc_path": "docs/services/hacker-news/2026-12-grok-5-a9bb8718.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "AI",
+      "importance_level": "high",
+      "confidence_score": 0.96,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "Grok 5 출시와 성능을 주장하는 페이지가 x.ai 공식 도메인이 아닌 spacexsi.com에 있으며, 제공된 근거만으로 게시 주체나 발표의 진위를 확인하기 어렵습니다. 벤치마크와 학습 규모도 게시자의 주장에 그쳐 브리핑으로 다루기에는 신뢰성이 부족합니다.",
+      "evidence_basis_ko": [
+        "source_url",
+        "chunk-0001",
+        "chunk-0002"
+      ],
+      "candidate_score": 60.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:6503424f519c35ec",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "normalized_url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "article_doc_path": "docs/services/hacker-news/2026-12-honest-errors-or-fraud-ai-audits-of-scientific-papers-raise-host-of-ques-6503424f.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "인공지능",
+      "importance_level": "low",
+      "confidence_score": 0.97,
+      "summary_scope": "feed_metadata_only",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "제목 외에 구체적인 사례나 연구 결과가 없어 기술 독자에게 유용한 브리핑을 작성하기 어렵습니다.",
+      "evidence_basis_ko": [
+        "title",
+        "feed_summary"
+      ],
+      "candidate_score": 53.2,
+      "error_message": null
+    },
+    {
+      "candidate_id": "openai-blog:f0d10c2831494cc6",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "title": "Opening an OpenAI Office in Canada",
+      "normalized_url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "article_doc_path": "docs/services/openai-blog/2026-12-opening-an-openai-office-in-canada-f0d10c28.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "기업",
+      "importance_level": "낮음",
+      "confidence_score": 0.92,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "토론토 사무소 개설과 현지 채용을 알리는 기업 공지로, 기술 변화나 개발자에게 필요한 구체적인 정보가 부족합니다. 고객 활용 사례도 기존 도입 현황을 간략히 소개하는 수준입니다.",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 25.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "openai-blog:a9e79e8ade0e8634",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "normalized_url": "https://openai.com/business/customer-stories/perfectted",
+      "article_doc_path": "docs/services/openai-blog/2026-12-perfectted-is-making-ai-everyone-s-advantage-a9e79e8a.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "AI 도입 사례",
+      "importance_level": "낮음",
+      "confidence_score": 0.93,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "OpenAI 고객 홍보 사례로, 자동화 흐름과 시간 절감 주장은 있으나 구현·평가 방법이나 수치 산정 근거가 없어 기술 독자에게 제공할 새로운 정보가 제한적입니다.",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002"
+      ],
+      "candidate_score": 20.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "openai-blog:cb335a570ca5c6d2",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "title": "Firmware Vulnerability Research With Codex",
+      "normalized_url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+      "article_doc_path": "docs/services/openai-blog/2026-12-firmware-vulnerability-research-with-codex-cb335a57.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "보안",
+      "importance_level": "낮음",
+      "confidence_score": 0.95,
+      "summary_scope": "feed_metadata_only",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "피드에는 Codex를 활용한 펌웨어 취약점 연구의 주제만 소개돼 있으며, 구체적인 발견이나 기술적 결과가 없어 독립 기사로 다루기에는 정보가 부족합니다.",
+      "evidence_basis_ko": [
+        "title",
+        "feed_summary",
+        "tags"
+      ],
+      "candidate_score": 20.0,
+      "error_message": null
+    }
+  ]
+}
