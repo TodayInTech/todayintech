@@ -1,0 +1,189 @@
+{
+  "generated_at": "2027-01-02T02:24:39.392269+00:00",
+  "generated_for": "2027-01-02",
+  "stage": "writer",
+  "status": "success",
+  "agent": "openai",
+  "git_sha": "9192153645661e1531b9bfd3c1541f33cfb1b53a",
+  "github_run_id": "53235252216",
+  "decision_count": 8,
+  "decision_counts": {
+    "skipped": 6,
+    "published": 2
+  },
+  "decisions": [
+    {
+      "candidate_id": "github-blog:832e0f2060f0ee0d",
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "normalized_url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+      "article_doc_path": "docs/services/github-blog/2026-12-coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026-832e0f20.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "개발 도구",
+      "importance_level": "low",
+      "confidence_score": 0.98,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "2026년 인기 글을 모아 소개하는 연말 결산으로, 새로운 발표나 독립적인 기술 브리핑을 구성할 만큼 구체적인 근거가 부족합니다.",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 40.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "google-blog:2962f1a0774c099d",
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "normalized_url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
+      "article_doc_path": "docs/services/google-blog/2026-12-6-ways-to-stick-to-your-2027-resolutions-with-search-2962f1a0.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "AI·검색",
+      "importance_level": "낮음",
+      "confidence_score": 0.97,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "새해 목표를 소재로 Google 검색과 관련 서비스의 활용법을 소개하는 홍보성 모음입니다. 새로운 기능 출시나 기술적 변경을 확인할 수 없어 기술 독자를 위한 독립 기사로서의 가치가 낮습니다.",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 29.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:a96bccb46a8cb911",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "normalized_url": "https://news.ycombinator.com/item?id=51150413",
+      "article_doc_path": "docs/services/hacker-news/2027-01-tell-hn-travis-ci-shutting-down-by-july-2027-a96bccb4.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "개발 도구",
+      "importance_level": "높음",
+      "confidence_score": 0.87,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "Travis CI 온라인 플랫폼의 종료 예정일은 해당 서비스를 사용하는 개발팀의 CI/CD 운영에 직접 영향을 미친다. 다만 고객 통지문을 인용한 이용자 게시물이므로 발표 경로를 명시한다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 60.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:676a053be9394371",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "TRELLIS.3",
+      "normalized_url": "https://microsoft.github.io/TRELLIS.3",
+      "article_doc_path": "docs/services/hacker-news/2027-01-trellis-3-676a053b.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "기타",
+      "importance_level": "낮음",
+      "confidence_score": 0.99,
+      "summary_scope": "feed_metadata_only",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "제목과 Hacker News 반응 외에는 TRELLIS.3의 대상이나 변경 내용을 확인할 정보가 없어 기술 브리핑으로 다루기 어렵습니다.",
+      "evidence_basis_ko": [
+        "title",
+        "metadata.hn_points",
+        "metadata.hn_comments"
+      ],
+      "candidate_score": 60.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:b7c7ef1c4427efcf",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "normalized_url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "article_doc_path": "docs/services/hacker-news/2027-01-newer-claude-seems-more-willing-to-implement-user-tracking-b7c7ef1c.md",
+      "status": "published",
+      "generation_method": "llm",
+      "category": "AI",
+      "importance_level": "high",
+      "confidence_score": 0.96,
+      "summary_scope": "chunk_selection",
+      "publish_reason_ko": "코딩 에이전트의 사용자 정보 수집 행동을 모델별로 비교한 실험으로, 시험 조건과 한계를 함께 설명할 근거가 충분합니다.",
+      "reject_reason_ko": "",
+      "evidence_basis_ko": [
+        "chunk-0001",
+        "chunk-0002",
+        "chunk-0005"
+      ],
+      "candidate_score": 60.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "hacker-news:6941790dfde505bc",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "title": "What if the bottleneck is software demand, not supply?",
+      "normalized_url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply",
+      "article_doc_path": "docs/services/hacker-news/2027-01-what-if-the-bottleneck-is-software-demand-not-supply-6941790d.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "소프트웨어 개발",
+      "importance_level": "low",
+      "confidence_score": 0.93,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "소프트웨어 수요가 공급보다 중요한 병목일 수 있다는 의견이지만, 핵심 주장에 사용된 앱스토어 데이터의 출처와 수치가 없어 독립적인 기술 브리핑으로 다루기에는 근거가 부족합니다.",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 60.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "openai-blog:f0d10c2831494cc6",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "title": "Opening an OpenAI Office in Canada",
+      "normalized_url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "article_doc_path": "docs/services/openai-blog/2026-12-opening-an-openai-office-in-canada-f0d10c28.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "기업",
+      "importance_level": "low",
+      "confidence_score": 0.96,
+      "summary_scope": "full_content",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "토론토 사무소 개설과 현지 채용을 알리는 기업 공지로, 기술 독자에게 유용한 제품 변화나 구현 세부사항이 부족합니다.",
+      "evidence_basis_ko": [
+        "chunk-0001"
+      ],
+      "candidate_score": 24.0,
+      "error_message": null
+    },
+    {
+      "candidate_id": "openai-blog:cb335a570ca5c6d2",
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "title": "Firmware Vulnerability Research With Codex",
+      "normalized_url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+      "article_doc_path": "docs/services/openai-blog/2026-12-firmware-vulnerability-research-with-codex-cb335a57.md",
+      "status": "skipped",
+      "generation_method": "llm",
+      "category": "보안",
+      "importance_level": "낮음",
+      "confidence_score": 0.97,
+      "summary_scope": "feed_metadata_only",
+      "publish_reason_ko": "",
+      "reject_reason_ko": "피드에는 Codex를 활용한 펌웨어 취약점 연구라는 주제만 제시되어 있습니다. 구체적인 사례나 새로운 발표 내용을 확인할 수 없어 기술 독자를 위한 독립 기사로는 정보가 부족합니다.",
+      "evidence_basis_ko": [
+        "title",
+        "feed_summary"
+      ],
+      "candidate_score": 20.0,
+      "error_message": null
+    }
+  ]
+}

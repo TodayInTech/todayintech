@@ -1,0 +1,286 @@
+{
+  "generated_at": "2027-01-02T02:23:37.619385+00:00",
+  "generated_for": "2027-01-02",
+  "stage": "preprocessing",
+  "status": "success",
+  "git_sha": "9192153645661e1531b9bfd3c1541f33cfb1b53a",
+  "github_run_id": "53235252216",
+  "service_count": 5,
+  "duration_ms": 13,
+  "raw_count": 120,
+  "candidate_count": 14,
+  "excluded_count": 106,
+  "step_metrics": [
+    {
+      "step_name": "validation",
+      "input_count": 0,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 1,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "url_normalization",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 2,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "candidate_identity",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 2,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "run_deduplication",
+      "input_count": 120,
+      "output_count": 120,
+      "excluded_count": 0,
+      "duration_ms": 0,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "briefed_article_filter",
+      "input_count": 120,
+      "output_count": 40,
+      "excluded_count": 80,
+      "duration_ms": 7,
+      "reason_counts": {
+        "already_briefed": 80
+      }
+    },
+    {
+      "step_name": "candidate_scoring",
+      "input_count": 40,
+      "output_count": 40,
+      "excluded_count": 0,
+      "duration_ms": 1,
+      "reason_counts": {}
+    },
+    {
+      "step_name": "candidate_quality_gate",
+      "input_count": 40,
+      "output_count": 24,
+      "excluded_count": 16,
+      "duration_ms": 0,
+      "reason_counts": {
+        "low_quality": 16
+      }
+    },
+    {
+      "step_name": "candidate_limiting",
+      "input_count": 24,
+      "output_count": 14,
+      "excluded_count": 10,
+      "duration_ms": 0,
+      "reason_counts": {
+        "service_candidate_limit": 10
+      }
+    }
+  ],
+  "services": [
+    {
+      "service_key": "anthropic-blog",
+      "service_name": "Anthropic Blog",
+      "raw_count": 20,
+      "candidate_count": 0,
+      "excluded_count": 20,
+      "top_candidates": [],
+      "excluded_reasons": {
+        "already_briefed": 20
+      }
+    },
+    {
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "raw_count": 10,
+      "candidate_count": 1,
+      "excluded_count": 9,
+      "top_candidates": [
+        {
+          "candidate_id": "github-blog:832e0f2060f0ee0d",
+          "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+          "normalized_url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+          "url_hash": "832e0f2060f0ee0d38fe6c313721054d3ab0c25fcb23a2ffd374e911cc66238d",
+          "suggested_doc_key": "2026-12-coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026-832e0f20",
+          "suggested_article_path": "docs/services/github-blog/2026-12-coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026-832e0f20.md",
+          "candidate_score": 40.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 8점을 적용했습니다.",
+            "발행 후 2일이 지난 글로 최신성 18점을 반영했습니다.",
+            "중요 키워드 1개를 감지해 가산했습니다.",
+            "RSS 순위 1위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "already_briefed": 9
+      }
+    },
+    {
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "raw_count": 20,
+      "candidate_count": 1,
+      "excluded_count": 19,
+      "top_candidates": [
+        {
+          "candidate_id": "google-blog:2962f1a0774c099d",
+          "title": "6 ways to stick to your 2027 resolutions with Search",
+          "normalized_url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
+          "url_hash": "2962f1a0774c099d51eb5fc6b880f252fc90aaf34aebdd73c380dbfb1f3943b5",
+          "suggested_doc_key": "2026-12-6-ways-to-stick-to-your-2027-resolutions-with-search-2962f1a0",
+          "suggested_article_path": "docs/services/google-blog/2026-12-6-ways-to-stick-to-your-2027-resolutions-with-search-2962f1a0.md",
+          "candidate_score": 29.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 7점을 적용했습니다.",
+            "발행 후 4일이 지난 글로 최신성 16점을 반영했습니다.",
+            "RSS 순위 4위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "already_briefed": 13,
+        "low_quality": 6
+      }
+    },
+    {
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "raw_count": 20,
+      "candidate_count": 10,
+      "excluded_count": 10,
+      "top_candidates": [
+        {
+          "candidate_id": "hacker-news:a96bccb46a8cb911",
+          "title": "Tell HN: Travis CI shutting down by July 2027",
+          "normalized_url": "https://news.ycombinator.com/item?id=51150413",
+          "url_hash": "a96bccb46a8cb911abdc88cb6e08ab1fa1aff0893dbc13a3fd88a957ac62d07a",
+          "suggested_doc_key": "2027-01-tell-hn-travis-ci-shutting-down-by-july-2027-a96bccb4",
+          "suggested_article_path": "docs/services/hacker-news/2027-01-tell-hn-travis-ci-shutting-down-by-july-2027-a96bccb4.md",
+          "candidate_score": 60.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 331점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 88개를 토론 신호로 반영했습니다.",
+            "RSS 순위 10위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:676a053be9394371",
+          "title": "TRELLIS.3",
+          "normalized_url": "https://microsoft.github.io/TRELLIS.3",
+          "url_hash": "676a053be9394371abb6eda05112f1a436c5947acac860c5fdabd81bcf6158b0",
+          "suggested_doc_key": "2027-01-trellis-3-676a053b",
+          "suggested_article_path": "docs/services/hacker-news/2027-01-trellis-3-676a053b.md",
+          "candidate_score": 60.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 695점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 233개를 토론 신호로 반영했습니다.",
+            "RSS 순위 12위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:b7c7ef1c4427efcf",
+          "title": "Newer Claude seems more willing to implement user tracking",
+          "normalized_url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+          "url_hash": "b7c7ef1c4427efcfc26f6cdb73ec94943c9cca9ea84f0250d907201f399263e6",
+          "suggested_doc_key": "2027-01-newer-claude-seems-more-willing-to-implement-user-tracking-b7c7ef1c",
+          "suggested_article_path": "docs/services/hacker-news/2027-01-newer-claude-seems-more-willing-to-implement-user-tracking-b7c7ef1c.md",
+          "candidate_score": 60.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 263점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 95개를 토론 신호로 반영했습니다.",
+            "RSS 순위 14위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:6941790dfde505bc",
+          "title": "What if the bottleneck is software demand, not supply?",
+          "normalized_url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply",
+          "url_hash": "6941790dfde505bcf77dfb7546ceaacde6a1fa307bdbb5854dd5cd6d649d2de0",
+          "suggested_doc_key": "2027-01-what-if-the-bottleneck-is-software-demand-not-supply-6941790d",
+          "suggested_article_path": "docs/services/hacker-news/2027-01-what-if-the-bottleneck-is-software-demand-not-supply-6941790d.md",
+          "candidate_score": 60.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 481점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 458개를 토론 신호로 반영했습니다.",
+            "RSS 순위 18위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "hacker-news:4db3c5b9931897c7",
+          "title": "The frustrations of Show HN in the AI age",
+          "normalized_url": "https://timjansen.id/p/feed/post/21",
+          "url_hash": "4db3c5b9931897c7165ace690d13ef08b29c0c1b419fd5b1732896d17755a624",
+          "suggested_doc_key": "2027-01-the-frustrations-of-show-hn-in-the-ai-age-4db3c5b9",
+          "suggested_article_path": "docs/services/hacker-news/2027-01-the-frustrations-of-show-hn-in-the-ai-age-4db3c5b9.md",
+          "candidate_score": 60.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 5점을 적용했습니다.",
+            "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+            "Hacker News 점수 297점을 반응 신호로 반영했습니다.",
+            "Hacker News 댓글 188개를 토론 신호로 반영했습니다.",
+            "RSS 순위 19위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "service_candidate_limit": 10
+      }
+    },
+    {
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "raw_count": 50,
+      "candidate_count": 2,
+      "excluded_count": 48,
+      "top_candidates": [
+        {
+          "candidate_id": "openai-blog:f0d10c2831494cc6",
+          "title": "Opening an OpenAI Office in Canada",
+          "normalized_url": "https://openai.com/index/opening-an-openai-office-in-canada",
+          "url_hash": "f0d10c2831494cc6f6aca0519122e5f3c7f2b5e8c8aa8a4f5951100695989330",
+          "suggested_doc_key": "2026-12-opening-an-openai-office-in-canada-f0d10c28",
+          "suggested_article_path": "docs/services/openai-blog/2026-12-opening-an-openai-office-in-canada-f0d10c28.md",
+          "candidate_score": 24.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 11일이 지난 글로 최신성 9점을 반영했습니다.",
+            "RSS 순위 5위를 우선순위 신호로 반영했습니다."
+          ]
+        },
+        {
+          "candidate_id": "openai-blog:cb335a570ca5c6d2",
+          "title": "Firmware Vulnerability Research With Codex",
+          "normalized_url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+          "url_hash": "cb335a570ca5c6d21bff245f554975de7686ad2978fb85277f6ef5ba272ad946",
+          "suggested_doc_key": "2026-12-firmware-vulnerability-research-with-codex-cb335a57",
+          "suggested_article_path": "docs/services/openai-blog/2026-12-firmware-vulnerability-research-with-codex-cb335a57.md",
+          "candidate_score": 20.0,
+          "ranking_reasons_ko": [
+            "서비스 기본 가중치 10점을 적용했습니다.",
+            "발행 후 23일이 지난 글로 최신성 0점을 반영했습니다.",
+            "중요 키워드 2개를 감지해 가산했습니다.",
+            "RSS 순위 39위를 우선순위 신호로 반영했습니다."
+          ]
+        }
+      ],
+      "excluded_reasons": {
+        "already_briefed": 38,
+        "low_quality": 10
+      }
+    }
+  ]
+}

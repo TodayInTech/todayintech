@@ -1,0 +1,71 @@
+{
+  "generated_at": "2027-01-02T02:23:37.364814+00:00",
+  "generated_for": "2027-01-02",
+  "stage": "collection",
+  "status": "success",
+  "git_sha": "9192153645661e1531b9bfd3c1541f33cfb1b53a",
+  "github_run_id": "53235252216",
+  "service_count": 5,
+  "failed_service_count": 0,
+  "partial_service_count": 0,
+  "warning_count": 0,
+  "total_article_count": 120,
+  "duration_ms": 4389,
+  "services": [
+    {
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "strategy": "rss",
+      "status": "success",
+      "article_count": 20,
+      "duration_ms": 494,
+      "avg_article_duration_ms": 24.7,
+      "warning_codes": [],
+      "error": null
+    },
+    {
+      "service_key": "github-blog",
+      "service_name": "GitHub Blog",
+      "strategy": "rss",
+      "status": "success",
+      "article_count": 10,
+      "duration_ms": 116,
+      "avg_article_duration_ms": 11.6,
+      "warning_codes": [],
+      "error": null
+    },
+    {
+      "service_key": "google-blog",
+      "service_name": "Google Blog",
+      "strategy": "rss",
+      "status": "success",
+      "article_count": 20,
+      "duration_ms": 267,
+      "avg_article_duration_ms": 13.35,
+      "warning_codes": [],
+      "error": null
+    },
+    {
+      "service_key": "openai-blog",
+      "service_name": "OpenAI Blog",
+      "strategy": "rss",
+      "status": "success",
+      "article_count": 50,
+      "duration_ms": 484,
+      "avg_article_duration_ms": 9.68,
+      "warning_codes": [],
+      "error": null
+    },
+    {
+      "service_key": "anthropic-blog",
+      "service_name": "Anthropic Blog",
+      "strategy": "sitemap",
+      "status": "success",
+      "article_count": 20,
+      "duration_ms": 3028,
+      "avg_article_duration_ms": 151.4,
+      "warning_codes": [],
+      "error": null
+    }
+  ]
+}
