@@ -17260,6 +17260,26 @@
       "status": "published",
       "briefed_at": "2026-12-31T02:08:20.177270Z",
       "candidate_score": 60.0
+    },
+    "a96bccb46a8cb911abdc88cb6e08ab1fa1aff0893dbc13a3fd88a957ac62d07a": {
+      "normalized_url": "https://news.ycombinator.com/item?id=51150413",
+      "title_fingerprint": "tell hn travis ci shutting down by july 2027",
+      "service_key": "hacker-news",
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "article_doc_path": "docs/services/hacker-news/2027-01-tell-hn-travis-ci-shutting-down-by-july-2027-a96bccb4.md",
+      "status": "published",
+      "briefed_at": "2027-01-02T02:24:38.774426Z",
+      "candidate_score": 60.0
+    },
+    "b7c7ef1c4427efcfc26f6cdb73ec94943c9cca9ea84f0250d907201f399263e6": {
+      "normalized_url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "title_fingerprint": "newer claude seems more willing to implement user tracking",
+      "service_key": "hacker-news",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "article_doc_path": "docs/services/hacker-news/2027-01-newer-claude-seems-more-willing-to-implement-user-tracking-b7c7ef1c.md",
+      "status": "published",
+      "briefed_at": "2027-01-02T02:24:38.774464Z",
+      "candidate_score": 60.0
     }
   }
 }

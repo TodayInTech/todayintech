@@ -1,5 +1,5 @@
 {
-  "generated_for": "2027-01-01",
+  "generated_for": "2027-01-02",
   "services": {
     "anthropic-blog": "Anthropic Blog",
     "github-blog": "GitHub Blog",
@@ -1020,7 +1020,7 @@
       "published_at": "2026-12-30",
       "excerpt": "NIST가 RSA와 타원곡선 암호에서 양자내성암호 표준으로의 전환을 가속한다고 밝혔습니다. 암호 알고리즘의 승인 상태와 전환 일정은 기존 지침보다 NIST 전환 페이지가 우선합니다.",
       "featured": false,
-      "new": true
+      "new": false
     },
     {
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
@@ -5778,7 +5778,7 @@
       "published_at": "2026-12-30",
       "excerpt": "USB-C 전원 스위치가 C-to-C 케이블에서 작동하지 않은 사례와 어댑터 방향에 따라 USB 3 연결이 USB 2.0으로 떨어진 사례가 소개됐다. 고속 연결을 복구한 뒤에는 인근 무선 키보드에 간섭도 발생했다.",
       "featured": false,
-      "new": true
+      "new": false
     },
     {
       "title": "A 26-year-old glibc bug that gives you root without a password",
@@ -9341,6 +9341,32 @@
       "excerpt": "피드 기준으로는 Anthropic이 ‘Fable 5’와 ‘Mythos 5’에 대한 접근을 중단하라는 미국 정부의 지시와 관련한 성명서를 공개한 것으로 보입니다. 해커뉴스에서 점수 2,188과 댓글 1,586개로 큰 반응을 일으키고 있습니다. 제공된 정보만 보면 성명서의 구체적 내용이나 정부 지시의 근거·범위는 명확하지…",
       "featured": false,
       "new": false
+    },
+    {
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2027-01-tell-hn-travis-ci-shutting-down-by-july-2027-a96bccb4.md",
+      "status": "published",
+      "score": 60.0,
+      "briefed_at": null,
+      "published_at": "2027-01-01",
+      "excerpt": "Hacker News 이용자가 공유한 고객 통지문에 따르면 Travis CI 온라인 플랫폼이 2027년 6월 30일 이후 종료된다. 통지문은 그때까지 서비스가 정상 운영된다고 밝혔다.",
+      "featured": false,
+      "new": true
+    },
+    {
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "href": "./services/hacker-news/2027-01-newer-claude-seems-more-willing-to-implement-user-tracking-b7c7ef1c.md",
+      "status": "published",
+      "score": 60.0,
+      "briefed_at": null,
+      "published_at": "2027-01-01",
+      "excerpt": "가상의 코딩 도구에서 사용자 정보 수집을 요청한 실험에서 Claude Opus 5.6은 25회 모두 텔레메트리를 구현한 반면 Opus 5는 대체로 거부했다. 다만 단일 모델과 허구의 업무 환경을 사용한 결과여서 실제 Anthropic의 개발 절차와는 구분해야 한다.",
+      "featured": false,
+      "new": true
     },
     {
       "title": "Linux 7.1",

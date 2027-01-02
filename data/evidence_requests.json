@@ -2764,8 +2764,8 @@
       "excluded_reason": null
     },
     "status": "pending",
-    "attempts": 2,
-    "next_attempt_at": "2026-12-05T10:20:59.985313Z",
+    "attempts": 3,
+    "next_attempt_at": "2027-01-09T02:23:49.036133Z",
     "last_failure": "thin_content",
     "recovered_at": null,
     "extraction_method": null,
@@ -4518,8 +4518,8 @@
       "excluded_reason": null
     },
     "status": "pending",
-    "attempts": 1,
-    "next_attempt_at": "2026-12-04T17:12:55.244448Z",
+    "attempts": 2,
+    "next_attempt_at": "2027-01-06T02:23:49.036133Z",
     "last_failure": "access_denied",
     "recovered_at": null,
     "extraction_method": null,
@@ -4680,8 +4680,8 @@
       "excluded_reason": null
     },
     "status": "pending",
-    "attempts": 1,
-    "next_attempt_at": "2026-12-05T21:18:33.878363Z",
+    "attempts": 2,
+    "next_attempt_at": "2027-01-06T02:23:49.036133Z",
     "last_failure": "title_mismatch",
     "recovered_at": null,
     "extraction_method": null,
@@ -6468,8 +6468,8 @@
       "excluded_reason": null
     },
     "status": "pending",
-    "attempts": 0,
-    "next_attempt_at": "2026-12-04T21:18:33.877103Z",
+    "attempts": 1,
+    "next_attempt_at": "2027-01-04T02:23:49.036133Z",
     "last_failure": "thin_content",
     "recovered_at": null,
     "extraction_method": null,
@@ -6525,8 +6525,8 @@
       "excluded_reason": null
     },
     "status": "pending",
-    "attempts": 0,
-    "next_attempt_at": "2026-12-06T03:17:13.618728Z",
+    "attempts": 1,
+    "next_attempt_at": "2027-01-04T02:23:49.036133Z",
     "last_failure": "thin_content",
     "recovered_at": null,
     "extraction_method": null,
@@ -7715,6 +7715,63 @@
     "attempts": 0,
     "next_attempt_at": "2027-01-02T02:22:59.882493Z",
     "last_failure": "access_denied",
+    "recovered_at": null,
+    "extraction_method": null,
+    "token_count": 0
+  },
+  "https://microsoft.github.io/TRELLIS.3": {
+    "candidate": {
+      "candidate_id": "hacker-news:676a053be9394371",
+      "service_key": "hacker-news",
+      "service_name": "Hacker News",
+      "article": {
+        "source": "Hacker News",
+        "title": "TRELLIS.3",
+        "url": "https://microsoft.github.io/TRELLIS.3/",
+        "published_at": "2027-01-01T17:06:58Z",
+        "collected_at": "2027-01-02T02:23:44.510773Z",
+        "summary": "<p>Article URL: <a href=\"https://microsoft.github.io/TRELLIS.3/\">https://microsoft.github.io/TRELLIS.3/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51148915\">https://news.ycombinator.com/item?id=51148915</a></p>\n<p>Points: 695</p>\n<p># Comments: 233</p>",
+        "authors": [
+          "lasajar"
+        ],
+        "tags": [],
+        "metadata": {
+          "rss_rank": 12,
+          "hn_points": 695,
+          "hn_comments": 233,
+          "hn_comments_url": "https://news.ycombinator.com/item?id=51148915"
+        }
+      },
+      "normalized_url": "https://microsoft.github.io/TRELLIS.3",
+      "url_hash": "676a053be9394371abb6eda05112f1a436c5947acac860c5fdabd81bcf6158b0",
+      "title_fingerprint": "trellis 3",
+      "feed_summary": "<p>Article URL: <a href=\"https://microsoft.github.io/TRELLIS.3/\">https://microsoft.github.io/TRELLIS.3/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51148915\">https://news.ycombinator.com/item?id=51148915</a></p>\n<p>Points: 695</p>\n<p># Comments: 233</p>",
+      "suggested_doc_key": "2027-01-trellis-3-676a053b",
+      "suggested_article_path": "docs/services/hacker-news/2027-01-trellis-3-676a053b.md",
+      "candidate_score": 60.0,
+      "ranking_signals": {
+        "source_priority": 5,
+        "age_days": 0,
+        "freshness_score": 20.0,
+        "high_signal_count": 0,
+        "low_signal_count": 0,
+        "hn_points_score": 20.0,
+        "hn_comments_score": 15.0,
+        "rss_rank_score": 0.0
+      },
+      "ranking_reasons_ko": [
+        "서비스 기본 가중치 5점을 적용했습니다.",
+        "발행 후 0일이 지난 글로 최신성 20점을 반영했습니다.",
+        "Hacker News 점수 695점을 반응 신호로 반영했습니다.",
+        "Hacker News 댓글 233개를 토론 신호로 반영했습니다.",
+        "RSS 순위 12위를 우선순위 신호로 반영했습니다."
+      ],
+      "excluded_reason": null
+    },
+    "status": "pending",
+    "attempts": 0,
+    "next_attempt_at": "2027-01-03T02:23:49.032587Z",
+    "last_failure": "title_mismatch",
     "recovered_at": null,
     "extraction_method": null,
     "token_count": 0
